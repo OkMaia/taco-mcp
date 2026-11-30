@@ -130,3 +130,11 @@ def test_custom_whey_brand_searches():
     assert {r.food_id for r in res_max} == {100107, 100113}
 
 
+
+
+def test_food_override_coffee():
+    db = get_db()
+    food = db.get_food(471)
+    assert food is not None
+    assert food.description == "Café coado (sem açúcar)"
+    assert food.per_100g.kcal == 1.0

@@ -25,6 +25,38 @@ from .schemas import (
 )
 
 
+# Ajustes sobre a TACO, aplicados ao gerar o SQLite e ao subir o servidor
+# (o Postgres só é preenchido uma vez). Cada valor diz a fonte.
+FOOD_OVERRIDES: dict[int, dict] = {
+    # TACO "Café, infusão 10%" (9 kcal/100 g) dava 14 kcal por xícara e parecia
+    # açúcar. Valores da USDA para café coado (FoodData Central 171890).
+    471: {
+        "description": "Café coado (sem açúcar)",
+        "kcal_per_100g": 1.0,
+        "protein_g_per_100g": 0.1,
+        "fat_g_per_100g": 0.0,
+        "carbs_g_per_100g": 0.0,
+    },
+}
+
+
+def apply_food_overrides_sqlite(conn: sqlite3.Connection) -> None:
+    """Grava FOOD_OVERRIDES na tabela foods do SQLite e refaz a busca."""
+    for food_id, values in FOOD_OVERRIDES.items():
+        conn.execute(
+            """
+            UPDATE foods SET description = ?, kcal_per_100g = ?, protein_g_per_100g = ?,
+                fat_g_per_100g = ?, carbs_g_per_100g = ?
+            WHERE id = ?
+            """,
+            (
+                values["description"], values["kcal_per_100g"], values["protein_g_per_100g"],
+                values["fat_g_per_100g"], values["carbs_g_per_100g"], food_id,
+            ),
+        )
+    conn.execute("INSERT INTO foods_fts(foods_fts) VALUES('rebuild')")
+
+
 class TacoDB:
     """TACO database wrapper supporting both SQLite and PostgreSQL."""
 
@@ -45,6 +77,7 @@ class TacoDB:
             self._init_custom_foods_table()
             self.seed_default_custom_foods()
             self._init_substitution_groups_table()
+            self._apply_food_overrides()
 
     def _load_aliases(self):
         """Load aliases from YAML file."""
@@ -160,6 +193,21 @@ class TacoDB:
                 cust_count = cur.fetchone()["c"]
                 if cust_count == 0:
                     self._seed_default_custom_foods_pg(cur)
+
+                for food_id, values in FOOD_OVERRIDES.items():
+                    cur.execute(
+                        """
+                        UPDATE foods SET description = %s, description_normalized = %s,
+                            kcal_per_100g = %s, protein_g_per_100g = %s,
+                            fat_g_per_100g = %s, carbs_g_per_100g = %s
+                        WHERE id = %s
+                        """,
+                        (
+                            values["description"], normalize_query(values["description"]),
+                            values["kcal_per_100g"], values["protein_g_per_100g"],
+                            values["fat_g_per_100g"], values["carbs_g_per_100g"], food_id,
+                        ),
+                    )
 
             conn.commit()
         finally:
@@ -643,6 +691,18 @@ class TacoDB:
                 '["referência de marca", "marca:optimum nutrition", "leite", "pode conter soja"]',
             ),
         ]
+
+    def _apply_food_overrides(self):
+        """Grava FOOD_OVERRIDES no SQLite local, se ainda não estiverem lá."""
+        conn = self._get_connection()
+        try:
+            apply_food_overrides_sqlite(conn)
+            conn.commit()
+        except sqlite3.OperationalError:
+            # Banco somente leitura: vale o que já estiver gravado no arquivo.
+            pass
+        finally:
+            conn.close()
 
     def _init_custom_foods_table(self):
         """Initialize custom foods table if not exists (SQLite)."""

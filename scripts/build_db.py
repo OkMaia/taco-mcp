@@ -9,6 +9,7 @@ import sys
 sys.path.insert(0, str(Path(__file__).parent.parent / "src"))
 
 from taco_mcp.normalize import parse_br_number
+from taco_mcp.db import apply_food_overrides_sqlite
 
 
 def build_database():
@@ -111,6 +112,9 @@ def build_database():
     
     # Populate FTS index
     cursor.execute("INSERT INTO foods_fts(foods_fts) VALUES('rebuild')")
+
+    # Ajustes sobre a TACO (ver FOOD_OVERRIDES em taco_mcp/db.py)
+    apply_food_overrides_sqlite(conn)
     
     conn.commit()
     
