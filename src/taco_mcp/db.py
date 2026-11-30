@@ -40,6 +40,10 @@ FOOD_OVERRIDES: dict[int, dict] = {
 }
 
 
+# Chave do lock do Postgres que serializa a inicialização entre processos.
+INIT_LOCK_KEY = 4210471
+
+
 def apply_food_overrides_sqlite(conn: sqlite3.Connection) -> None:
     """Grava FOOD_OVERRIDES na tabela foods do SQLite e refaz a busca."""
     for food_id, values in FOOD_OVERRIDES.items():
@@ -121,6 +125,8 @@ class TacoDB:
         conn = self._get_connection()
         try:
             with conn.cursor() as cur:
+                # Vários processos do servidor sobem juntos: um inicializa por vez.
+                cur.execute("SELECT pg_advisory_xact_lock(%s)", (INIT_LOCK_KEY,))
                 try:
                     cur.execute("CREATE EXTENSION IF NOT EXISTS unaccent;")
                     cur.execute("CREATE EXTENSION IF NOT EXISTS pg_trgm;")
@@ -200,12 +206,14 @@ class TacoDB:
                         UPDATE foods SET description = %s, description_normalized = %s,
                             kcal_per_100g = %s, protein_g_per_100g = %s,
                             fat_g_per_100g = %s, carbs_g_per_100g = %s
-                        WHERE id = %s
+                        WHERE id = %s AND (description IS DISTINCT FROM %s
+                            OR kcal_per_100g IS DISTINCT FROM %s)
                         """,
                         (
                             values["description"], normalize_query(values["description"]),
                             values["kcal_per_100g"], values["protein_g_per_100g"],
                             values["fat_g_per_100g"], values["carbs_g_per_100g"], food_id,
+                            values["description"], values["kcal_per_100g"],
                         ),
                     )
 
