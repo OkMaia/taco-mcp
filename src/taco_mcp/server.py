@@ -51,6 +51,7 @@ READ_ONLY_TOOL_NAMES = frozenset({
     "calculate_macros",
     "calculate_meal_macros",
     "fit_meals",
+    "fit_day",
 })
 CUSTOM_TOOL_NAMES = frozenset({
     "add_custom_food",
@@ -251,6 +252,100 @@ async def list_tools() -> list[Tool]:
                     }
                 },
                 "required": ["meals"]
+            }
+        ),
+        Tool(
+            name="fit_day",
+            description=(
+                "Calcula as porções do DIA inteiro em medidas caseiras inteiras, fechando calorias e proteína do dia "
+                "(não de cada refeição sozinha). Dia N = opção N de cada refeição (até 3 dias). Faça UMA chamada com "
+                "todas as refeições e as 3 opções de cada uma, no formato de itens da fit_meals (food, role, step_g, "
+                "min_g, max_g). A ferramenta prefere cada refeição perto da sua meta de referência, carboidrato parecido "
+                "entre os dias e nenhuma refeição acima do teto (650 kcal), e faz sozinha uma segunda rodada com margem "
+                "extra quando o dia não fecha. Use os gramas, medidas e totais devolvidos, sem recalcular. Dia com "
+                "ok=false traz 'tip' com o alimento a trocar; numa segunda chamada, troque só esse alimento."
+            ),
+            inputSchema={
+                "type": "object",
+                "properties": {
+                    "day_target": {
+                        "type": "object",
+                        "description": "Meta do dia",
+                        "properties": {
+                            "kcal": {"type": "number", "description": "Calorias do dia (inclui a reserva do doce)", "minimum": 1},
+                            "protein_g": {"type": "number", "description": "Proteína do dia (g)", "minimum": 0},
+                            "sweet_reserve": {
+                                "type": "object",
+                                "description": "Reserva do doce (não vira alimento; entra nos totais do dia)",
+                                "properties": {
+                                    "kcal": {"type": "number", "minimum": 0},
+                                    "carb_g": {"type": "number", "minimum": 0},
+                                    "fat_g": {"type": "number", "minimum": 0}
+                                }
+                            },
+                            "tolerance": {
+                                "type": "object",
+                                "description": "Régua do dia (padrão: kcal ±5%, proteína de 0 a +10%)",
+                                "properties": {
+                                    "kcal_pct": {"type": "number", "default": 5},
+                                    "protein_min_pct": {"type": "number", "default": 0},
+                                    "protein_max_pct": {"type": "number", "default": 10}
+                                }
+                            }
+                        },
+                        "required": ["kcal", "protein_g"]
+                    },
+                    "meal_kcal_cap": {"type": "number", "description": "Teto de kcal por refeição (padrão 650)", "default": 650},
+                    "max_eggs_per_day": {"type": "integer", "description": "Máximo de ovos inteiros por dia (padrão 2)", "default": 2},
+                    "meals": {
+                        "type": "array",
+                        "description": "Refeições do dia, na ordem (café, almoço, lanche, jantar, ceia)",
+                        "items": {
+                            "type": "object",
+                            "properties": {
+                                "id": {"type": "string", "description": "cafe, almoco, lanche, jantar ou ceia"},
+                                "target": {
+                                    "type": "object",
+                                    "description": "Meta de referência da refeição (da distribuição)",
+                                    "properties": {
+                                        "kcal": {"type": "number", "minimum": 1},
+                                        "protein_g": {"type": "number", "minimum": 0},
+                                        "carb_g": {"type": "number", "minimum": 0},
+                                        "fat_g": {"type": "number", "minimum": 0}
+                                    },
+                                    "required": ["kcal"]
+                                },
+                                "kcal_cap": {"type": "number", "description": "Teto desta refeição (padrão: meal_kcal_cap)"},
+                                "options": {
+                                    "type": "array",
+                                    "description": "Até 3 opções; cada opção é a lista de itens. Opção N vai para o dia N.",
+                                    "items": {
+                                        "type": "array",
+                                        "items": {
+                                    "type": "object",
+                                    "properties": {
+                                        "food": {
+                                            "description": "Nome ou ID do alimento na TACO",
+                                            "oneOf": [{"type": "string"}, {"type": "integer"}]
+                                        },
+                                        "role": {
+                                            "type": "string",
+                                            "enum": ["protein", "carb", "veg", "fruit", "fat", "free"]
+                                        },
+                                        "step_g": {"type": "number", "description": "Peso de 1 medida caseira (g)"},
+                                        "min_g": {"type": "number", "description": "Porção mínima (g)"},
+                                        "max_g": {"type": "number", "description": "Porção máxima (g)"}
+                                    },
+                                    "required": ["food", "role"]
+                                }
+                                    }
+                                }
+                            },
+                            "required": ["id", "target", "options"]
+                        }
+                    }
+                },
+                "required": ["day_target", "meals"]
             }
         ),
         Tool(
@@ -506,6 +601,17 @@ async def call_tool(name: str, arguments: Any) -> list[TextContent]:
             text=result.model_dump_json(exclude_none=True)
         )]
     
+    elif name == "fit_day":
+        from .fit_day import FitDayError, fit_day as run_fit_day
+        try:
+            result = run_fit_day(db, arguments)
+        except FitDayError as exc:
+            result = {"error": str(exc)}
+        return [TextContent(
+            type="text",
+            text=json.dumps(result, ensure_ascii=False, separators=(",", ":"))
+        )]
+
     elif name == "add_custom_food":
         tags = arguments.get("tags", [])
         raw_id = db.add_custom_food(

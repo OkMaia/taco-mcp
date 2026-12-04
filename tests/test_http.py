@@ -76,6 +76,7 @@ def test_http_mode_only_lists_read_only_tools():
         "calculate_macros",
         "calculate_meal_macros",
         "fit_meals",
+        "fit_day",
     }
 
 
@@ -147,3 +148,48 @@ def test_mcp_call_fit_meals_via_http(client: TestClient):
     assert content_text["results"][0]["id"] == "teste_http"
     assert content_text["results"][0]["feasible"] is True
 
+
+
+def test_mcp_call_fit_day_via_http(client: TestClient):
+    import json
+
+    response = client.post(
+        "/mcp",
+        headers=mcp_headers(),
+        json={
+            "jsonrpc": "2.0",
+            "id": 3,
+            "method": "tools/call",
+            "params": {
+                "name": "fit_day",
+                "arguments": {
+                    "day_target": {"kcal": 900, "protein_g": 80},
+                    "meals": [
+                        {
+                            "id": "almoco",
+                            "target": {"kcal": 450, "protein_g": 40},
+                            "options": [[
+                                {"food": "peito de frango grelhado", "role": "protein", "step_g": 100, "min_g": 100, "max_g": 200},
+                                {"food": "arroz cozido", "role": "carb", "step_g": 25, "min_g": 50, "max_g": 150},
+                                {"food": "salada à vontade", "role": "free"},
+                            ]],
+                        },
+                        {
+                            "id": "jantar",
+                            "target": {"kcal": 450, "protein_g": 40},
+                            "options": [[
+                                {"food": "merluza assada", "role": "protein", "step_g": 100, "min_g": 100, "max_g": 200},
+                                {"food": "batata inglesa cozida", "role": "carb", "step_g": 140, "min_g": 140, "max_g": 280},
+                                {"food": "salada à vontade", "role": "free"},
+                            ]],
+                        },
+                    ],
+                },
+            },
+        },
+    )
+
+    assert response.status_code == 200
+    content = json.loads(response.json()["result"]["content"][0]["text"])
+    assert len(content["days"]) == 1
+    assert [m["id"] for m in content["days"][0]["meals"]] == ["almoco", "jantar"]

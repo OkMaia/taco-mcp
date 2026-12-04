@@ -1,0 +1,7626 @@
+{
+ "descricao": "Escolhas de alimentos de 18 pessoas do teste dos prompts novos (dez/2026), anonimizadas: só metas numéricas e alimentos. Dia N = opção N.",
+ "pessoas": [
+  {
+   "pessoa": "pessoa_01",
+   "usa_caneta": false,
+   "input": {
+    "day_target": {
+     "kcal": 1386,
+     "protein_g": 126,
+     "sweet_reserve": {
+      "kcal": 63,
+      "carb_g": 7.9,
+      "fat_g": 3.5
+     },
+     "tolerance": {
+      "kcal_pct": 5,
+      "protein_min_pct": 0,
+      "protein_max_pct": 10
+     }
+    },
+    "meals": [
+     {
+      "id": "cafe",
+      "target": {
+       "kcal": 396.9,
+       "protein_g": 20.0,
+       "carb_g": 43.3,
+       "fat_g": 16.0
+      },
+      "options": [
+       [
+        {
+         "food": "ovo de galinha inteiro cozido",
+         "role": "protein",
+         "step_g": 50,
+         "min_g": 50,
+         "max_g": 100
+        },
+        {
+         "food": "pão francês",
+         "role": "carb",
+         "step_g": 50,
+         "min_g": 50,
+         "max_g": 100
+        },
+        {
+         "food": "laranja",
+         "role": "fruit",
+         "min_g": 130,
+         "max_g": 130,
+         "step_g": 130
+        },
+        {
+         "food": "linhaça",
+         "role": "free"
+        }
+       ],
+       [
+        {
+         "food": "queijo minas frescal",
+         "role": "protein",
+         "step_g": 30,
+         "min_g": 30,
+         "max_g": 90
+        },
+        {
+         "food": "cuscuz de milho cozido",
+         "role": "carb",
+         "step_g": 80,
+         "min_g": 80,
+         "max_g": 160
+        },
+        {
+         "food": "morango",
+         "role": "fruit",
+         "min_g": 120,
+         "max_g": 120,
+         "step_g": 120
+        },
+        {
+         "food": "linhaça",
+         "role": "free"
+        },
+        {
+         "food": "chia",
+         "role": "free"
+        }
+       ],
+       [
+        {
+         "food": "iogurte natural",
+         "role": "protein",
+         "step_g": 170,
+         "min_g": 170,
+         "max_g": 170
+        },
+        {
+         "food": "aveia",
+         "role": "carb",
+         "step_g": 15,
+         "min_g": 15,
+         "max_g": 30
+        },
+        {
+         "food": "melão",
+         "role": "fruit",
+         "min_g": 100,
+         "max_g": 100,
+         "step_g": 100
+        },
+        {
+         "food": "linhaça",
+         "role": "free"
+        }
+       ]
+      ]
+     },
+     {
+      "id": "almoco",
+      "target": {
+       "kcal": 463.0,
+       "protein_g": 53.0,
+       "carb_g": 20.9,
+       "fat_g": 18.6
+      },
+      "options": [
+       [
+        {
+         "food": "merluza assada",
+         "role": "protein",
+         "step_g": 100,
+         "min_g": 100,
+         "max_g": 200
+        },
+        {
+         "food": "arroz cozido",
+         "role": "carb",
+         "step_g": 25,
+         "min_g": 50,
+         "max_g": 150
+        },
+        {
+         "food": "feijão carioca cozido",
+         "role": "carb",
+         "step_g": 65,
+         "min_g": 65,
+         "max_g": 195
+        },
+        {
+         "food": "abobrinha cozida",
+         "role": "veg",
+         "step_g": 25,
+         "min_g": 50,
+         "max_g": 150
+        },
+        {
+         "food": "azeite",
+         "role": "fat",
+         "step_g": 10,
+         "min_g": 0,
+         "max_g": 10
+        },
+        {
+         "food": "salada à vontade",
+         "role": "free"
+        }
+       ],
+       [
+        {
+         "food": "peito de frango grelhado",
+         "role": "protein",
+         "step_g": 100,
+         "min_g": 100,
+         "max_g": 200
+        },
+        {
+         "food": "macarrão cozido",
+         "role": "carb",
+         "step_g": 70,
+         "min_g": 70,
+         "max_g": 210
+        },
+        {
+         "food": "vagem cozida",
+         "role": "veg",
+         "step_g": 20,
+         "min_g": 40,
+         "max_g": 120
+        },
+        {
+         "food": "azeite",
+         "role": "fat",
+         "step_g": 10,
+         "min_g": 0,
+         "max_g": 10
+        },
+        {
+         "food": "salada à vontade",
+         "role": "free"
+        }
+       ],
+       [
+        {
+         "food": "atum em conserva",
+         "role": "protein",
+         "step_g": 20,
+         "min_g": 60,
+         "max_g": 120
+        },
+        {
+         "food": "batata doce cozida",
+         "role": "carb",
+         "step_g": 50,
+         "min_g": 100,
+         "max_g": 200
+        },
+        {
+         "food": "cenoura cozida",
+         "role": "veg",
+         "step_g": 25,
+         "min_g": 25
+        },
+        {
+         "food": "azeite",
+         "role": "fat",
+         "step_g": 10,
+         "min_g": 0,
+         "max_g": 10
+        },
+        {
+         "food": "salada à vontade",
+         "role": "free"
+        }
+       ]
+      ]
+     },
+     {
+      "id": "jantar",
+      "target": {
+       "kcal": 463.0,
+       "protein_g": 53.0,
+       "carb_g": 20.9,
+       "fat_g": 18.6
+      },
+      "options": [
+       [
+        {
+         "food": "sardinha assada",
+         "role": "protein",
+         "step_g": 50,
+         "min_g": 100,
+         "max_g": 200
+        },
+        {
+         "food": "arroz cozido",
+         "role": "carb",
+         "step_g": 25,
+         "min_g": 50,
+         "max_g": 150
+        },
+        {
+         "food": "feijão carioca cozido",
+         "role": "carb",
+         "step_g": 65,
+         "min_g": 65,
+         "max_g": 195
+        },
+        {
+         "food": "couve-flor cozida",
+         "role": "veg",
+         "step_g": 30,
+         "min_g": 30
+        },
+        {
+         "food": "azeite",
+         "role": "fat",
+         "step_g": 10,
+         "min_g": 0,
+         "max_g": 10
+        },
+        {
+         "food": "salada à vontade",
+         "role": "free"
+        }
+       ],
+       [
+        {
+         "food": "peito de frango grelhado",
+         "role": "protein",
+         "step_g": 100,
+         "min_g": 100,
+         "max_g": 200
+        },
+        {
+         "food": "batata inglesa cozida",
+         "role": "carb",
+         "step_g": 140,
+         "min_g": 140,
+         "max_g": 280
+        },
+        {
+         "food": "chuchu cozido",
+         "role": "veg",
+         "step_g": 25,
+         "min_g": 25
+        },
+        {
+         "food": "azeite",
+         "role": "fat",
+         "step_g": 10,
+         "min_g": 0,
+         "max_g": 10
+        },
+        {
+         "food": "salada à vontade",
+         "role": "free"
+        }
+       ],
+       [
+        {
+         "food": "patinho grelhado",
+         "role": "protein",
+         "step_g": 100,
+         "min_g": 100,
+         "max_g": 200
+        },
+        {
+         "food": "pão de forma",
+         "role": "carb",
+         "step_g": 25,
+         "min_g": 50,
+         "max_g": 100
+        },
+        {
+         "food": "azeite",
+         "role": "fat",
+         "step_g": 10,
+         "min_g": 0,
+         "max_g": 10
+        },
+        {
+         "food": "alface",
+         "role": "free"
+        },
+        {
+         "food": "tomate",
+         "role": "free"
+        },
+        {
+         "food": "salada à vontade",
+         "role": "free"
+        }
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "pessoa": "pessoa_02",
+   "usa_caneta": false,
+   "input": {
+    "day_target": {
+     "kcal": 2301,
+     "protein_g": 118,
+     "sweet_reserve": {
+      "kcal": 0,
+      "carb_g": 0.0,
+      "fat_g": 0.0
+     },
+     "tolerance": {
+      "kcal_pct": 5,
+      "protein_min_pct": 0,
+      "protein_max_pct": 10
+     }
+    },
+    "meals": [
+     {
+      "id": "cafe",
+      "target": {
+       "kcal": 460.2,
+       "protein_g": 20.0,
+       "carb_g": 71.2,
+       "fat_g": 10.6
+      },
+      "options": [
+       [
+        {
+         "food": "ovo de galinha inteiro cozido",
+         "role": "protein",
+         "step_g": 50,
+         "min_g": 50,
+         "max_g": 100
+        },
+        {
+         "food": "ricota",
+         "role": "protein",
+         "step_g": 30,
+         "min_g": 30,
+         "max_g": 60
+        },
+        {
+         "food": "pão de forma integral",
+         "role": "carb",
+         "step_g": 25,
+         "min_g": 25,
+         "max_g": 100
+        },
+        {
+         "food": "banana nanica",
+         "role": "fruit",
+         "min_g": 70,
+         "max_g": 70,
+         "step_g": 70
+        }
+       ],
+       [
+        {
+         "food": "whey protein concentrado",
+         "role": "protein",
+         "step_g": 30,
+         "min_g": 30,
+         "max_g": 30
+        },
+        {
+         "food": "iogurte natural",
+         "role": "carb",
+         "step_g": 170,
+         "min_g": 170,
+         "max_g": 170
+        },
+        {
+         "food": "aveia",
+         "role": "carb",
+         "step_g": 15,
+         "min_g": 15,
+         "max_g": 30
+        },
+        {
+         "food": "mamão papaia",
+         "role": "fruit",
+         "min_g": 140,
+         "max_g": 140,
+         "step_g": 140
+        }
+       ],
+       [
+        {
+         "food": "ovo de galinha inteiro cozido",
+         "role": "protein",
+         "step_g": 50,
+         "min_g": 50,
+         "max_g": 100
+        },
+        {
+         "food": "ricota",
+         "role": "protein",
+         "step_g": 30,
+         "min_g": 30,
+         "max_g": 60
+        },
+        {
+         "food": "tapioca",
+         "role": "carb",
+         "step_g": 20,
+         "min_g": 40,
+         "max_g": 80
+        },
+        {
+         "food": "laranja",
+         "role": "fruit",
+         "min_g": 130,
+         "max_g": 130,
+         "step_g": 130
+        }
+       ]
+      ]
+     },
+     {
+      "id": "almoco",
+      "target": {
+       "kcal": 632.8,
+       "protein_g": 37.5,
+       "carb_g": 87.8,
+       "fat_g": 14.6
+      },
+      "options": [
+       [
+        {
+         "food": "peito de frango grelhado",
+         "role": "protein",
+         "step_g": 100,
+         "min_g": 100,
+         "max_g": 200
+        },
+        {
+         "food": "arroz cozido",
+         "role": "carb",
+         "step_g": 25,
+         "min_g": 50,
+         "max_g": 150
+        },
+        {
+         "food": "feijão carioca cozido",
+         "role": "carb",
+         "step_g": 65,
+         "min_g": 65,
+         "max_g": 195
+        },
+        {
+         "food": "brócolis cozido",
+         "role": "veg",
+         "step_g": 30,
+         "min_g": 60,
+         "max_g": 150
+        },
+        {
+         "food": "azeite",
+         "role": "fat",
+         "step_g": 10,
+         "min_g": 0,
+         "max_g": 10
+        },
+        {
+         "food": "salada à vontade",
+         "role": "free"
+        }
+       ],
+       [
+        {
+         "food": "patinho grelhado",
+         "role": "protein",
+         "step_g": 100,
+         "min_g": 100,
+         "max_g": 200
+        },
+        {
+         "food": "batata doce cozida",
+         "role": "carb",
+         "step_g": 50,
+         "min_g": 100,
+         "max_g": 200
+        },
+        {
+         "food": "vagem cozida",
+         "role": "veg",
+         "step_g": 20,
+         "min_g": 40,
+         "max_g": 120
+        },
+        {
+         "food": "azeite",
+         "role": "fat",
+         "step_g": 10,
+         "min_g": 0,
+         "max_g": 10
+        },
+        {
+         "food": "salada à vontade",
+         "role": "free"
+        }
+       ],
+       [
+        {
+         "food": "merluza assada",
+         "role": "protein",
+         "step_g": 100,
+         "min_g": 100,
+         "max_g": 200
+        },
+        {
+         "food": "arroz cozido",
+         "role": "carb",
+         "step_g": 25,
+         "min_g": 50,
+         "max_g": 150
+        },
+        {
+         "food": "cenoura cozida",
+         "role": "veg",
+         "step_g": 25,
+         "min_g": 25
+        },
+        {
+         "food": "azeite",
+         "role": "fat",
+         "step_g": 10,
+         "min_g": 0,
+         "max_g": 10
+        },
+        {
+         "food": "salada à vontade",
+         "role": "free"
+        }
+       ]
+      ]
+     },
+     {
+      "id": "lanche",
+      "target": {
+       "kcal": 345.1,
+       "protein_g": 15.0,
+       "carb_g": 53.4,
+       "fat_g": 8.0
+      },
+      "options": [
+       [
+        {
+         "food": "peito de frango desfiado",
+         "role": "protein",
+         "step_g": 50,
+         "min_g": 50,
+         "max_g": 150
+        },
+        {
+         "food": "pão de forma integral",
+         "role": "carb",
+         "step_g": 25,
+         "min_g": 50,
+         "max_g": 100
+        },
+        {
+         "food": "banana nanica",
+         "role": "fruit",
+         "min_g": 70,
+         "max_g": 70,
+         "step_g": 70
+        }
+       ],
+       [
+        {
+         "food": "ovo de galinha inteiro cozido",
+         "role": "protein",
+         "step_g": 50,
+         "min_g": 50,
+         "max_g": 100
+        },
+        {
+         "food": "tapioca",
+         "role": "carb",
+         "step_g": 20,
+         "min_g": 40,
+         "max_g": 80
+        },
+        {
+         "food": "mamão papaia",
+         "role": "fruit",
+         "min_g": 140,
+         "max_g": 140,
+         "step_g": 140
+        }
+       ],
+       [
+        {
+         "food": "iogurte natural",
+         "role": "protein",
+         "step_g": 170,
+         "min_g": 170,
+         "max_g": 170
+        },
+        {
+         "food": "aveia",
+         "role": "carb",
+         "step_g": 15,
+         "min_g": 15,
+         "max_g": 30
+        },
+        {
+         "food": "maçã",
+         "role": "fruit",
+         "min_g": 130,
+         "max_g": 130,
+         "step_g": 130
+        }
+       ]
+      ]
+     },
+     {
+      "id": "jantar",
+      "target": {
+       "kcal": 632.8,
+       "protein_g": 37.5,
+       "carb_g": 87.8,
+       "fat_g": 14.6
+      },
+      "options": [
+       [
+        {
+         "food": "patinho grelhado",
+         "role": "protein",
+         "step_g": 100,
+         "min_g": 100,
+         "max_g": 200
+        },
+        {
+         "food": "arroz cozido",
+         "role": "carb",
+         "step_g": 25,
+         "min_g": 50,
+         "max_g": 150
+        },
+        {
+         "food": "feijão carioca cozido",
+         "role": "carb",
+         "step_g": 65,
+         "min_g": 65,
+         "max_g": 195
+        },
+        {
+         "food": "abobrinha cozida",
+         "role": "veg",
+         "step_g": 25,
+         "min_g": 50,
+         "max_g": 150
+        },
+        {
+         "food": "azeite",
+         "role": "fat",
+         "step_g": 10,
+         "min_g": 0,
+         "max_g": 10
+        },
+        {
+         "food": "salada à vontade",
+         "role": "free"
+        }
+       ],
+       [
+        {
+         "food": "sardinha assada",
+         "role": "protein",
+         "step_g": 50,
+         "min_g": 100,
+         "max_g": 200
+        },
+        {
+         "food": "batata inglesa cozida",
+         "role": "carb",
+         "step_g": 140,
+         "min_g": 140,
+         "max_g": 280
+        },
+        {
+         "food": "chuchu cozido",
+         "role": "veg",
+         "step_g": 25,
+         "min_g": 25
+        },
+        {
+         "food": "azeite",
+         "role": "fat",
+         "step_g": 10,
+         "min_g": 0,
+         "max_g": 10
+        },
+        {
+         "food": "salada à vontade",
+         "role": "free"
+        }
+       ],
+       [
+        {
+         "food": "atum em conserva",
+         "role": "protein",
+         "step_g": 20,
+         "min_g": 60,
+         "max_g": 120
+        },
+        {
+         "food": "mandioca cozida",
+         "role": "carb",
+         "step_g": 100,
+         "min_g": 100,
+         "max_g": 200
+        },
+        {
+         "food": "couve-flor cozida",
+         "role": "veg",
+         "step_g": 30,
+         "min_g": 30
+        },
+        {
+         "food": "azeite",
+         "role": "fat",
+         "step_g": 10,
+         "min_g": 0,
+         "max_g": 10
+        },
+        {
+         "food": "salada à vontade",
+         "role": "free"
+        }
+       ]
+      ]
+     },
+     {
+      "id": "ceia",
+      "target": {
+       "kcal": 230.1,
+       "protein_g": 8.0,
+       "carb_g": 37.6,
+       "fat_g": 5.3
+      },
+      "options": [
+       [
+        {
+         "food": "iogurte natural",
+         "role": "protein",
+         "step_g": 170,
+         "min_g": 170,
+         "max_g": 170
+        },
+        {
+         "food": "aveia",
+         "role": "carb",
+         "step_g": 15,
+         "min_g": 15,
+         "max_g": 30
+        },
+        {
+         "food": "pera",
+         "role": "fruit",
+         "min_g": 130,
+         "max_g": 130,
+         "step_g": 130
+        }
+       ],
+       [
+        {
+         "food": "ovo de galinha inteiro cozido",
+         "role": "protein",
+         "step_g": 50,
+         "min_g": 50,
+         "max_g": 100
+        },
+        {
+         "food": "laranja",
+         "role": "fruit",
+         "min_g": 130,
+         "max_g": 130,
+         "step_g": 130
+        }
+       ],
+       [
+        {
+         "food": "queijo cottage",
+         "role": "protein",
+         "step_g": 30,
+         "min_g": 60,
+         "max_g": 120
+        },
+        {
+         "food": "iogurte natural",
+         "role": "carb",
+         "step_g": 170,
+         "min_g": 170,
+         "max_g": 170
+        },
+        {
+         "food": "mamão papaia",
+         "role": "fruit",
+         "min_g": 140,
+         "max_g": 140,
+         "step_g": 140
+        }
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "pessoa": "pessoa_03",
+   "usa_caneta": false,
+   "input": {
+    "day_target": {
+     "kcal": 1728,
+     "protein_g": 128,
+     "sweet_reserve": {
+      "kcal": 64,
+      "carb_g": 8.0,
+      "fat_g": 3.6
+     },
+     "tolerance": {
+      "kcal_pct": 5,
+      "protein_min_pct": 0,
+      "protein_max_pct": 10
+     }
+    },
+    "meals": [
+     {
+      "id": "cafe",
+      "target": {
+       "kcal": 416.0,
+       "protein_g": 20.0,
+       "carb_g": 53.6,
+       "fat_g": 13.5
+      },
+      "options": [
+       [
+        {
+         "food": "ovo de galinha inteiro cozido",
+         "role": "protein",
+         "step_g": 50,
+         "min_g": 50,
+         "max_g": 100
+        },
+        {
+         "food": "pão francês",
+         "role": "carb",
+         "step_g": 50,
+         "min_g": 50,
+         "max_g": 100
+        },
+        {
+         "food": "maçã",
+         "role": "fruit",
+         "min_g": 130,
+         "max_g": 130,
+         "step_g": 130
+        }
+       ],
+       [
+        {
+         "food": "ovo de galinha inteiro cozido",
+         "role": "protein",
+         "step_g": 50,
+         "min_g": 50,
+         "max_g": 100
+        },
+        {
+         "food": "cuscuz de milho cozido",
+         "role": "carb",
+         "step_g": 80,
+         "min_g": 80,
+         "max_g": 160
+        },
+        {
+         "food": "melão",
+         "role": "fruit",
+         "min_g": 100,
+         "max_g": 100,
+         "step_g": 100
+        }
+       ],
+       [
+        {
+         "food": "whey protein isolado",
+         "role": "protein",
+         "step_g": 30,
+         "min_g": 30,
+         "max_g": 30
+        },
+        {
+         "food": "aveia",
+         "role": "carb",
+         "step_g": 15,
+         "min_g": 15,
+         "max_g": 30
+        },
+        {
+         "food": "morango",
+         "role": "fruit",
+         "min_g": 120,
+         "max_g": 120,
+         "step_g": 120
+        }
+       ]
+      ]
+     },
+     {
+      "id": "almoco",
+      "target": {
+       "kcal": 499.2,
+       "protein_g": 46.5,
+       "carb_g": 41.8,
+       "fat_g": 16.2
+      },
+      "options": [
+       [
+        {
+         "food": "peito de frango grelhado",
+         "role": "protein",
+         "step_g": 100,
+         "min_g": 100,
+         "max_g": 200
+        },
+        {
+         "food": "arroz cozido",
+         "role": "carb",
+         "step_g": 25,
+         "min_g": 50,
+         "max_g": 150
+        },
+        {
+         "food": "feijão carioca cozido",
+         "role": "carb",
+         "step_g": 65,
+         "min_g": 65,
+         "max_g": 195
+        },
+        {
+         "food": "brócolis cozido",
+         "role": "veg",
+         "step_g": 30,
+         "min_g": 60,
+         "max_g": 150
+        },
+        {
+         "food": "azeite",
+         "role": "fat",
+         "step_g": 10,
+         "min_g": 0,
+         "max_g": 10
+        },
+        {
+         "food": "salada à vontade",
+         "role": "free"
+        }
+       ],
+       [
+        {
+         "food": "merluza assada",
+         "role": "protein",
+         "step_g": 100,
+         "min_g": 100,
+         "max_g": 200
+        },
+        {
+         "food": "batata doce cozida",
+         "role": "carb",
+         "step_g": 50,
+         "min_g": 100,
+         "max_g": 200
+        },
+        {
+         "food": "abobrinha cozida",
+         "role": "veg",
+         "step_g": 25,
+         "min_g": 50,
+         "max_g": 150
+        },
+        {
+         "food": "azeite",
+         "role": "fat",
+         "step_g": 10,
+         "min_g": 0,
+         "max_g": 10
+        },
+        {
+         "food": "salada à vontade",
+         "role": "free"
+        }
+       ],
+       [
+        {
+         "food": "atum em conserva",
+         "role": "protein",
+         "step_g": 20,
+         "min_g": 60,
+         "max_g": 120
+        },
+        {
+         "food": "mandioca cozida",
+         "role": "carb",
+         "step_g": 100,
+         "min_g": 100,
+         "max_g": 200
+        },
+        {
+         "food": "vagem cozida",
+         "role": "veg",
+         "step_g": 20,
+         "min_g": 40,
+         "max_g": 120
+        },
+        {
+         "food": "azeite",
+         "role": "fat",
+         "step_g": 10,
+         "min_g": 0,
+         "max_g": 10
+        },
+        {
+         "food": "salada à vontade",
+         "role": "free"
+        }
+       ]
+      ]
+     },
+     {
+      "id": "lanche",
+      "target": {
+       "kcal": 249.6,
+       "protein_g": 15.0,
+       "carb_g": 29.2,
+       "fat_g": 8.1
+      },
+      "options": [
+       [
+        {
+         "food": "peito de frango desfiado",
+         "role": "protein",
+         "step_g": 50,
+         "min_g": 50,
+         "max_g": 150
+        },
+        {
+         "food": "pão francês",
+         "role": "carb",
+         "step_g": 50,
+         "min_g": 50,
+         "max_g": 100
+        },
+        {
+         "food": "laranja",
+         "role": "fruit",
+         "min_g": 130,
+         "max_g": 130,
+         "step_g": 130
+        }
+       ],
+       [
+        {
+         "food": "ovo de galinha inteiro cozido",
+         "role": "protein",
+         "step_g": 50,
+         "min_g": 50,
+         "max_g": 100
+        },
+        {
+         "food": "pão de forma",
+         "role": "carb",
+         "step_g": 25,
+         "min_g": 50,
+         "max_g": 100
+        },
+        {
+         "food": "pera",
+         "role": "fruit",
+         "min_g": 130,
+         "max_g": 130,
+         "step_g": 130
+        }
+       ],
+       [
+        {
+         "food": "ovo de galinha inteiro cozido",
+         "role": "protein",
+         "step_g": 50,
+         "min_g": 50,
+         "max_g": 100
+        },
+        {
+         "food": "cuscuz de milho cozido",
+         "role": "carb",
+         "step_g": 80,
+         "min_g": 80,
+         "max_g": 160
+        },
+        {
+         "food": "tangerina",
+         "role": "fruit",
+         "min_g": 100,
+         "max_g": 100,
+         "step_g": 100
+        }
+       ]
+      ]
+     },
+     {
+      "id": "jantar",
+      "target": {
+       "kcal": 499.2,
+       "protein_g": 46.5,
+       "carb_g": 41.8,
+       "fat_g": 16.2
+      },
+      "options": [
+       [
+        {
+         "food": "sardinha assada",
+         "role": "protein",
+         "step_g": 50,
+         "min_g": 100,
+         "max_g": 200
+        },
+        {
+         "food": "arroz cozido",
+         "role": "carb",
+         "step_g": 25,
+         "min_g": 50,
+         "max_g": 150
+        },
+        {
+         "food": "feijão carioca cozido",
+         "role": "carb",
+         "step_g": 65,
+         "min_g": 65,
+         "max_g": 195
+        },
+        {
+         "food": "couve-flor cozida",
+         "role": "veg",
+         "step_g": 30,
+         "min_g": 30
+        },
+        {
+         "food": "azeite",
+         "role": "fat",
+         "step_g": 10,
+         "min_g": 0,
+         "max_g": 10
+        },
+        {
+         "food": "salada à vontade",
+         "role": "free"
+        }
+       ],
+       [
+        {
+         "food": "peito de frango desfiado",
+         "role": "protein",
+         "step_g": 50,
+         "min_g": 50,
+         "max_g": 150
+        },
+        {
+         "food": "batata inglesa cozida",
+         "role": "carb",
+         "step_g": 140,
+         "min_g": 140,
+         "max_g": 280
+        },
+        {
+         "food": "chuchu cozido",
+         "role": "veg",
+         "step_g": 25,
+         "min_g": 25
+        },
+        {
+         "food": "azeite",
+         "role": "fat",
+         "step_g": 10,
+         "min_g": 0,
+         "max_g": 10
+        },
+        {
+         "food": "salada à vontade",
+         "role": "free"
+        }
+       ],
+       [
+        {
+         "food": "patinho grelhado",
+         "role": "protein",
+         "step_g": 100,
+         "min_g": 100,
+         "max_g": 200
+        },
+        {
+         "food": "pão de forma",
+         "role": "carb",
+         "step_g": 25,
+         "min_g": 50,
+         "max_g": 100
+        },
+        {
+         "food": "azeite",
+         "role": "fat",
+         "step_g": 10,
+         "min_g": 0,
+         "max_g": 10
+        },
+        {
+         "food": "alface",
+         "role": "free"
+        },
+        {
+         "food": "tomate",
+         "role": "free"
+        },
+        {
+         "food": "salada à vontade",
+         "role": "free"
+        }
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "pessoa": "pessoa_04",
+   "usa_caneta": false,
+   "input": {
+    "day_target": {
+     "kcal": 1296,
+     "protein_g": 144,
+     "sweet_reserve": {
+      "kcal": 72,
+      "carb_g": 9.0,
+      "fat_g": 4.0
+     },
+     "tolerance": {
+      "kcal_pct": 5,
+      "protein_min_pct": 0,
+      "protein_max_pct": 10
+     }
+    },
+    "meals": [
+     {
+      "id": "cafe",
+      "target": {
+       "kcal": 306.0,
+       "protein_g": 36.0,
+       "carb_g": 6.3,
+       "fat_g": 15.2
+      },
+      "options": [
+       [
+        {
+         "food": "ovo de galinha inteiro cozido",
+         "role": "protein",
+         "step_g": 50,
+         "min_g": 50,
+         "max_g": 100
+        },
+        {
+         "food": "ricota",
+         "role": "protein",
+         "step_g": 30,
+         "min_g": 30,
+         "max_g": 60
+        },
+        {
+         "food": "pão de forma integral",
+         "role": "carb",
+         "step_g": 25,
+         "min_g": 25,
+         "max_g": 100
+        },
+        {
+         "food": "morango",
+         "role": "fruit",
+         "min_g": 120,
+         "max_g": 120,
+         "step_g": 120
+        }
+       ],
+       [
+        {
+         "food": "queijo cottage",
+         "role": "protein",
+         "step_g": 30,
+         "min_g": 60,
+         "max_g": 120
+        },
+        {
+         "food": "pão francês",
+         "role": "carb",
+         "step_g": 50,
+         "min_g": 50,
+         "max_g": 100
+        },
+        {
+         "food": "laranja",
+         "role": "fruit",
+         "min_g": 130,
+         "max_g": 130,
+         "step_g": 130
+        }
+       ],
+       [
+        {
+         "food": "iogurte natural",
+         "role": "protein",
+         "step_g": 170,
+         "min_g": 170,
+         "max_g": 170
+        },
+        {
+         "food": "aveia",
+         "role": "carb",
+         "step_g": 15,
+         "min_g": 15,
+         "max_g": 30
+        },
+        {
+         "food": "melão",
+         "role": "fruit",
+         "min_g": 100,
+         "max_g": 100,
+         "step_g": 100
+        }
+       ]
+      ]
+     },
+     {
+      "id": "almoco",
+      "target": {
+       "kcal": 367.2,
+       "protein_g": 43.2,
+       "carb_g": 7.6,
+       "fat_g": 18.2
+      },
+      "options": [
+       [
+        {
+         "food": "peito de frango grelhado",
+         "role": "protein",
+         "step_g": 100,
+         "min_g": 100,
+         "max_g": 200
+        },
+        {
+         "food": "arroz cozido",
+         "role": "carb",
+         "step_g": 25,
+         "min_g": 50,
+         "max_g": 150
+        },
+        {
+         "food": "feijão carioca cozido",
+         "role": "carb",
+         "step_g": 65,
+         "min_g": 65,
+         "max_g": 195
+        },
+        {
+         "food": "brócolis cozido",
+         "role": "veg",
+         "step_g": 30,
+         "min_g": 60,
+         "max_g": 150
+        },
+        {
+         "food": "azeite",
+         "role": "fat",
+         "step_g": 10,
+         "min_g": 0,
+         "max_g": 10
+        },
+        {
+         "food": "salada à vontade",
+         "role": "free"
+        }
+       ],
+       [
+        {
+         "food": "merluza assada",
+         "role": "protein",
+         "step_g": 100,
+         "min_g": 100,
+         "max_g": 200
+        },
+        {
+         "food": "arroz cozido",
+         "role": "carb",
+         "step_g": 25,
+         "min_g": 50,
+         "max_g": 150
+        },
+        {
+         "food": "vagem cozida",
+         "role": "veg",
+         "step_g": 20,
+         "min_g": 40,
+         "max_g": 120
+        },
+        {
+         "food": "azeite",
+         "role": "fat",
+         "step_g": 10,
+         "min_g": 0,
+         "max_g": 10
+        },
+        {
+         "food": "salada à vontade",
+         "role": "free"
+        }
+       ],
+       [
+        {
+         "food": "atum em conserva",
+         "role": "protein",
+         "step_g": 20,
+         "min_g": 60,
+         "max_g": 120
+        },
+        {
+         "food": "batata inglesa cozida",
+         "role": "carb",
+         "step_g": 140,
+         "min_g": 140,
+         "max_g": 280
+        },
+        {
+         "food": "cenoura cozida",
+         "role": "veg",
+         "step_g": 25,
+         "min_g": 25
+        },
+        {
+         "food": "azeite",
+         "role": "fat",
+         "step_g": 10,
+         "min_g": 0,
+         "max_g": 10
+        },
+        {
+         "food": "salada à vontade",
+         "role": "free"
+        }
+       ]
+      ]
+     },
+     {
+      "id": "lanche",
+      "target": {
+       "kcal": 183.6,
+       "protein_g": 21.6,
+       "carb_g": 3.8,
+       "fat_g": 9.1
+      },
+      "options": [
+       [
+        {
+         "food": "peito de frango desfiado",
+         "role": "protein",
+         "step_g": 50,
+         "min_g": 50,
+         "max_g": 150
+        },
+        {
+         "food": "pão de forma integral",
+         "role": "carb",
+         "step_g": 25,
+         "min_g": 50,
+         "max_g": 100
+        },
+        {
+         "food": "melancia",
+         "role": "fruit",
+         "min_g": 200,
+         "max_g": 200,
+         "step_g": 200
+        }
+       ],
+       [
+        {
+         "food": "iogurte natural",
+         "role": "protein",
+         "step_g": 170,
+         "min_g": 170,
+         "max_g": 170
+        },
+        {
+         "food": "aveia",
+         "role": "carb",
+         "step_g": 15,
+         "min_g": 15,
+         "max_g": 30
+        },
+        {
+         "food": "morango",
+         "role": "fruit",
+         "min_g": 120,
+         "max_g": 120,
+         "step_g": 120
+        }
+       ],
+       [
+        {
+         "food": "ovo de galinha inteiro cozido",
+         "role": "protein",
+         "step_g": 50,
+         "min_g": 50,
+         "max_g": 100
+        },
+        {
+         "food": "laranja",
+         "role": "fruit",
+         "min_g": 130,
+         "max_g": 130,
+         "step_g": 130
+        }
+       ]
+      ]
+     },
+     {
+      "id": "jantar",
+      "target": {
+       "kcal": 367.2,
+       "protein_g": 43.2,
+       "carb_g": 7.6,
+       "fat_g": 18.2
+      },
+      "options": [
+       [
+        {
+         "food": "peito de frango grelhado",
+         "role": "protein",
+         "step_g": 100,
+         "min_g": 100,
+         "max_g": 200
+        },
+        {
+         "food": "arroz cozido",
+         "role": "carb",
+         "step_g": 25,
+         "min_g": 50,
+         "max_g": 150
+        },
+        {
+         "food": "feijão carioca cozido",
+         "role": "carb",
+         "step_g": 65,
+         "min_g": 65,
+         "max_g": 195
+        },
+        {
+         "food": "abobrinha cozida",
+         "role": "veg",
+         "step_g": 25,
+         "min_g": 50,
+         "max_g": 150
+        },
+        {
+         "food": "azeite",
+         "role": "fat",
+         "step_g": 10,
+         "min_g": 0,
+         "max_g": 10
+        },
+        {
+         "food": "salada à vontade",
+         "role": "free"
+        }
+       ],
+       [
+        {
+         "food": "ovo de galinha inteiro cozido",
+         "role": "protein",
+         "step_g": 50,
+         "min_g": 50,
+         "max_g": 100
+        },
+        {
+         "food": "pão de forma",
+         "role": "carb",
+         "step_g": 25,
+         "min_g": 50,
+         "max_g": 100
+        },
+        {
+         "food": "azeite",
+         "role": "fat",
+         "step_g": 10,
+         "min_g": 0,
+         "max_g": 10
+        },
+        {
+         "food": "salada à vontade",
+         "role": "free"
+        }
+       ],
+       [
+        {
+         "food": "patinho grelhado",
+         "role": "protein",
+         "step_g": 100,
+         "min_g": 100,
+         "max_g": 200
+        },
+        {
+         "food": "pão de forma",
+         "role": "carb",
+         "step_g": 25,
+         "min_g": 50,
+         "max_g": 100
+        },
+        {
+         "food": "azeite",
+         "role": "fat",
+         "step_g": 10,
+         "min_g": 0,
+         "max_g": 10
+        },
+        {
+         "food": "salada à vontade",
+         "role": "free"
+        },
+        {
+         "food": "alface",
+         "role": "free"
+        },
+        {
+         "food": "tomate",
+         "role": "free"
+        }
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "pessoa": "pessoa_05",
+   "usa_caneta": true,
+   "input": {
+    "day_target": {
+     "kcal": 1411,
+     "protein_g": 166,
+     "sweet_reserve": {
+      "kcal": 83,
+      "carb_g": 10.4,
+      "fat_g": 4.6
+     },
+     "tolerance": {
+      "kcal_pct": 5,
+      "protein_min_pct": 0,
+      "protein_max_pct": 10
+     }
+    },
+    "meals": [
+     {
+      "id": "cafe",
+      "target": {
+       "kcal": 265.6,
+       "protein_g": 20.0,
+       "carb_g": 36.0,
+       "fat_g": 4.6
+      },
+      "options": [
+       [
+        {
+         "food": "iogurte natural",
+         "role": "carb",
+         "step_g": 170,
+         "min_g": 170,
+         "max_g": 170
+        },
+        {
+         "food": "queijo cottage",
+         "role": "protein",
+         "step_g": 30,
+         "min_g": 60,
+         "max_g": 120
+        },
+        {
+         "food": "laranja",
+         "role": "fruit",
+         "min_g": 130,
+         "max_g": 130,
+         "step_g": 130
+        },
+        {
+         "food": "linhaça",
+         "role": "free"
+        }
+       ],
+       [
+        {
+         "food": "ovo de galinha inteiro cozido",
+         "role": "protein",
+         "step_g": 50,
+         "min_g": 50,
+         "max_g": 100
+        },
+        {
+         "food": "ricota",
+         "role": "protein",
+         "step_g": 30,
+         "min_g": 30,
+         "max_g": 60
+        },
+        {
+         "food": "tapioca",
+         "role": "carb",
+         "step_g": 20,
+         "min_g": 40,
+         "max_g": 80
+        },
+        {
+         "food": "mamão papaia",
+         "role": "fruit",
+         "min_g": 140,
+         "max_g": 140,
+         "step_g": 140
+        },
+        {
+         "food": "linhaça",
+         "role": "free"
+        }
+       ],
+       [
+        {
+         "food": "ovo de galinha inteiro cozido",
+         "role": "protein",
+         "step_g": 50,
+         "min_g": 50,
+         "max_g": 100
+        },
+        {
+         "food": "cuscuz de milho cozido",
+         "role": "carb",
+         "step_g": 80,
+         "min_g": 80,
+         "max_g": 160
+        },
+        {
+         "food": "banana nanica",
+         "role": "fruit",
+         "min_g": 70,
+         "max_g": 70,
+         "step_g": 70
+        },
+        {
+         "food": "linhaça",
+         "role": "free"
+        },
+        {
+         "food": "chia",
+         "role": "free"
+        }
+       ]
+      ]
+     },
+     {
+      "id": "almoco",
+      "target": {
+       "kcal": 365.2,
+       "protein_g": 61.5,
+       "carb_g": 15.5,
+       "fat_g": 6.3
+      },
+      "options": [
+       [
+        {
+         "food": "peito de frango grelhado",
+         "role": "protein",
+         "step_g": 100,
+         "min_g": 100,
+         "max_g": 200
+        },
+        {
+         "food": "arroz cozido",
+         "role": "carb",
+         "step_g": 25,
+         "min_g": 50,
+         "max_g": 150
+        },
+        {
+         "food": "feijão carioca cozido",
+         "role": "carb",
+         "step_g": 65,
+         "min_g": 65,
+         "max_g": 195
+        },
+        {
+         "food": "brócolis cozido",
+         "role": "veg",
+         "step_g": 30,
+         "min_g": 60,
+         "max_g": 150
+        },
+        {
+         "food": "salada à vontade",
+         "role": "free"
+        }
+       ],
+       [
+        {
+         "food": "patinho grelhado",
+         "role": "protein",
+         "step_g": 100,
+         "min_g": 100,
+         "max_g": 200
+        },
+        {
+         "food": "arroz cozido",
+         "role": "carb",
+         "step_g": 25,
+         "min_g": 50,
+         "max_g": 150
+        },
+        {
+         "food": "abobrinha cozida",
+         "role": "veg",
+         "step_g": 25,
+         "min_g": 50,
+         "max_g": 150
+        },
+        {
+         "food": "salada à vontade",
+         "role": "free"
+        }
+       ],
+       [
+        {
+         "food": "merluza assada",
+         "role": "protein",
+         "step_g": 100,
+         "min_g": 100,
+         "max_g": 200
+        },
+        {
+         "food": "batata doce cozida",
+         "role": "carb",
+         "step_g": 50,
+         "min_g": 100,
+         "max_g": 200
+        },
+        {
+         "food": "vagem cozida",
+         "role": "veg",
+         "step_g": 20,
+         "min_g": 40,
+         "max_g": 120
+        },
+        {
+         "food": "salada à vontade",
+         "role": "free"
+        }
+       ]
+      ]
+     },
+     {
+      "id": "lanche",
+      "target": {
+       "kcal": 199.2,
+       "protein_g": 15.0,
+       "carb_g": 27.0,
+       "fat_g": 3.5
+      },
+      "options": [
+       [
+        {
+         "food": "atum em conserva",
+         "role": "protein",
+         "step_g": 20,
+         "min_g": 60,
+         "max_g": 120
+        },
+        {
+         "food": "tapioca",
+         "role": "carb",
+         "step_g": 20,
+         "min_g": 40,
+         "max_g": 80
+        },
+        {
+         "food": "mamão papaia",
+         "role": "fruit",
+         "min_g": 140,
+         "max_g": 140,
+         "step_g": 140
+        }
+       ],
+       [
+        {
+         "food": "ovo de galinha inteiro cozido",
+         "role": "protein",
+         "step_g": 50,
+         "min_g": 50,
+         "max_g": 100
+        },
+        {
+         "food": "cuscuz de milho cozido",
+         "role": "carb",
+         "step_g": 80,
+         "min_g": 80,
+         "max_g": 160
+        },
+        {
+         "food": "laranja",
+         "role": "fruit",
+         "min_g": 130,
+         "max_g": 130,
+         "step_g": 130
+        }
+       ],
+       [
+        {
+         "food": "ovo de galinha inteiro cozido",
+         "role": "protein",
+         "step_g": 50,
+         "min_g": 50,
+         "max_g": 100
+        },
+        {
+         "food": "banana nanica",
+         "role": "fruit",
+         "min_g": 70,
+         "max_g": 70,
+         "step_g": 70
+        },
+        {
+         "food": "linhaça",
+         "role": "free"
+        }
+       ]
+      ]
+     },
+     {
+      "id": "jantar",
+      "target": {
+       "kcal": 365.2,
+       "protein_g": 61.5,
+       "carb_g": 15.5,
+       "fat_g": 6.3
+      },
+      "options": [
+       [
+        {
+         "food": "atum em conserva",
+         "role": "protein",
+         "step_g": 20,
+         "min_g": 100,
+         "max_g": 120
+        },
+        {
+         "food": "arroz cozido",
+         "role": "carb",
+         "step_g": 25,
+         "min_g": 50,
+         "max_g": 150
+        },
+        {
+         "food": "feijão carioca cozido",
+         "role": "carb",
+         "step_g": 65,
+         "min_g": 65,
+         "max_g": 195
+        },
+        {
+         "food": "couve-flor cozida",
+         "role": "veg",
+         "step_g": 30,
+         "min_g": 30
+        },
+        {
+         "food": "salada à vontade",
+         "role": "free"
+        }
+       ],
+       [
+        {
+         "food": "peito de frango desfiado",
+         "role": "protein",
+         "step_g": 50,
+         "min_g": 100,
+         "max_g": 150
+        },
+        {
+         "food": "tapioca",
+         "role": "carb",
+         "step_g": 20,
+         "min_g": 40,
+         "max_g": 80
+        },
+        {
+         "food": "chuchu cozido",
+         "role": "veg",
+         "step_g": 25,
+         "min_g": 25
+        },
+        {
+         "food": "salada à vontade",
+         "role": "free"
+        }
+       ],
+       [
+        {
+         "food": "sardinha assada",
+         "role": "protein",
+         "step_g": 50,
+         "min_g": 100,
+         "max_g": 200
+        },
+        {
+         "food": "batata inglesa cozida",
+         "role": "carb",
+         "step_g": 140,
+         "min_g": 140,
+         "max_g": 280
+        },
+        {
+         "food": "cenoura cozida",
+         "role": "veg",
+         "step_g": 25,
+         "min_g": 25
+        },
+        {
+         "food": "salada à vontade",
+         "role": "free"
+        }
+       ]
+      ]
+     },
+     {
+      "id": "ceia",
+      "target": {
+       "kcal": 132.8,
+       "protein_g": 8.0,
+       "carb_g": 20.0,
+       "fat_g": 2.3
+      },
+      "options": [
+       [
+        {
+         "food": "ovo de galinha inteiro cozido",
+         "role": "protein",
+         "step_g": 50,
+         "min_g": 50,
+         "max_g": 100
+        },
+        {
+         "food": "laranja",
+         "role": "fruit",
+         "min_g": 130,
+         "max_g": 130,
+         "step_g": 130
+        }
+       ],
+       [
+        {
+         "food": "iogurte natural",
+         "role": "protein",
+         "step_g": 170,
+         "min_g": 170,
+         "max_g": 170
+        },
+        {
+         "food": "mamão papaia",
+         "role": "fruit",
+         "min_g": 140,
+         "max_g": 140,
+         "step_g": 140
+        }
+       ],
+       [
+        {
+         "food": "iogurte natural",
+         "role": "protein",
+         "step_g": 170,
+         "min_g": 170,
+         "max_g": 170
+        },
+        {
+         "food": "banana nanica",
+         "role": "fruit",
+         "min_g": 70,
+         "max_g": 70,
+         "step_g": 70
+        },
+        {
+         "food": "linhaça",
+         "role": "free"
+        }
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "pessoa": "pessoa_06",
+   "usa_caneta": true,
+   "input": {
+    "day_target": {
+     "kcal": 1854,
+     "protein_g": 168,
+     "sweet_reserve": {
+      "kcal": 103,
+      "carb_g": 12.9,
+      "fat_g": 5.7
+     },
+     "tolerance": {
+      "kcal_pct": 5,
+      "protein_min_pct": 0,
+      "protein_max_pct": 10
+     }
+    },
+    "meals": [
+     {
+      "id": "cafe",
+      "target": {
+       "kcal": 350.2,
+       "protein_g": 20.0,
+       "carb_g": 54.7,
+       "fat_g": 5.7
+      },
+      "options": [
+       [
+        {
+         "food": "ovo de galinha inteiro cozido",
+         "role": "protein",
+         "step_g": 50,
+         "min_g": 50,
+         "max_g": 100
+        },
+        {
+         "food": "cuscuz de milho cozido",
+         "role": "carb",
+         "step_g": 80,
+         "min_g": 80,
+         "max_g": 160
+        },
+        {
+         "food": "laranja",
+         "role": "fruit",
+         "min_g": 130,
+         "max_g": 130,
+         "step_g": 130
+        }
+       ],
+       [
+        {
+         "food": "ovo de galinha inteiro cozido",
+         "role": "protein",
+         "step_g": 50,
+         "min_g": 50,
+         "max_g": 100
+        },
+        {
+         "food": "ricota",
+         "role": "protein",
+         "step_g": 30,
+         "min_g": 30,
+         "max_g": 60
+        },
+        {
+         "food": "pão de forma",
+         "role": "carb",
+         "step_g": 25,
+         "min_g": 25,
+         "max_g": 100
+        },
+        {
+         "food": "pera",
+         "role": "fruit",
+         "min_g": 130,
+         "max_g": 130,
+         "step_g": 130
+        }
+       ],
+       [
+        {
+         "food": "iogurte natural",
+         "role": "protein",
+         "step_g": 170,
+         "min_g": 170,
+         "max_g": 170
+        },
+        {
+         "food": "aveia",
+         "role": "carb",
+         "step_g": 15,
+         "min_g": 15,
+         "max_g": 30
+        },
+        {
+         "food": "banana nanica",
+         "role": "fruit",
+         "min_g": 70,
+         "max_g": 70,
+         "step_g": 70
+        }
+       ]
+      ]
+     },
+     {
+      "id": "almoco",
+      "target": {
+       "kcal": 481.5,
+       "protein_g": 62.5,
+       "carb_g": 40.2,
+       "fat_g": 7.9
+      },
+      "options": [
+       [
+        {
+         "food": "peito de frango grelhado",
+         "role": "protein",
+         "step_g": 100,
+         "min_g": 100,
+         "max_g": 200
+        },
+        {
+         "food": "arroz cozido",
+         "role": "carb",
+         "step_g": 25,
+         "min_g": 50,
+         "max_g": 150
+        },
+        {
+         "food": "feijão carioca cozido",
+         "role": "carb",
+         "step_g": 65,
+         "min_g": 65,
+         "max_g": 195
+        },
+        {
+         "food": "brócolis cozido",
+         "role": "veg",
+         "step_g": 30,
+         "min_g": 60,
+         "max_g": 150
+        },
+        {
+         "food": "salada à vontade",
+         "role": "free"
+        }
+       ],
+       [
+        {
+         "food": "merluza assada",
+         "role": "protein",
+         "step_g": 100,
+         "min_g": 100,
+         "max_g": 200
+        },
+        {
+         "food": "arroz cozido",
+         "role": "carb",
+         "step_g": 25,
+         "min_g": 50,
+         "max_g": 150
+        },
+        {
+         "food": "abobrinha cozida",
+         "role": "veg",
+         "step_g": 25,
+         "min_g": 50,
+         "max_g": 150
+        },
+        {
+         "food": "salada à vontade",
+         "role": "free"
+        }
+       ],
+       [
+        {
+         "food": "atum em conserva",
+         "role": "protein",
+         "step_g": 20,
+         "min_g": 100,
+         "max_g": 120
+        },
+        {
+         "food": "batata doce cozida",
+         "role": "carb",
+         "step_g": 50,
+         "min_g": 100,
+         "max_g": 200
+        },
+        {
+         "food": "cenoura cozida",
+         "role": "veg",
+         "step_g": 25,
+         "min_g": 25
+        },
+        {
+         "food": "salada à vontade",
+         "role": "free"
+        }
+       ]
+      ]
+     },
+     {
+      "id": "lanche",
+      "target": {
+       "kcal": 262.6,
+       "protein_g": 15.0,
+       "carb_g": 41.0,
+       "fat_g": 4.3
+      },
+      "options": [
+       [
+        {
+         "food": "ovo de galinha inteiro cozido",
+         "role": "protein",
+         "step_g": 50,
+         "min_g": 50,
+         "max_g": 100
+        },
+        {
+         "food": "tapioca",
+         "role": "carb",
+         "step_g": 20,
+         "min_g": 40,
+         "max_g": 80
+        },
+        {
+         "food": "maçã",
+         "role": "fruit",
+         "min_g": 130,
+         "max_g": 130,
+         "step_g": 130
+        }
+       ],
+       [
+        {
+         "food": "whey protein concentrado",
+         "role": "protein",
+         "step_g": 30,
+         "min_g": 30,
+         "max_g": 30
+        },
+        {
+         "food": "iogurte natural",
+         "role": "carb",
+         "step_g": 170,
+         "min_g": 170,
+         "max_g": 170
+        },
+        {
+         "food": "morango",
+         "role": "fruit",
+         "min_g": 120,
+         "max_g": 120,
+         "step_g": 120
+        }
+       ],
+       [
+        {
+         "food": "peito de frango desfiado",
+         "role": "protein",
+         "step_g": 50,
+         "min_g": 50,
+         "max_g": 150
+        },
+        {
+         "food": "pão de forma",
+         "role": "carb",
+         "step_g": 25,
+         "min_g": 50,
+         "max_g": 100
+        },
+        {
+         "food": "tangerina",
+         "role": "fruit",
+         "min_g": 100,
+         "max_g": 100,
+         "step_g": 100
+        }
+       ]
+      ]
+     },
+     {
+      "id": "jantar",
+      "target": {
+       "kcal": 481.5,
+       "protein_g": 62.5,
+       "carb_g": 40.2,
+       "fat_g": 7.9
+      },
+      "options": [
+       [
+        {
+         "food": "sardinha assada",
+         "role": "protein",
+         "step_g": 50,
+         "min_g": 100,
+         "max_g": 200
+        },
+        {
+         "food": "arroz cozido",
+         "role": "carb",
+         "step_g": 25,
+         "min_g": 50,
+         "max_g": 150
+        },
+        {
+         "food": "feijão carioca cozido",
+         "role": "carb",
+         "step_g": 65,
+         "min_g": 65,
+         "max_g": 195
+        },
+        {
+         "food": "vagem cozida",
+         "role": "veg",
+         "step_g": 20,
+         "min_g": 40,
+         "max_g": 120
+        },
+        {
+         "food": "salada à vontade",
+         "role": "free"
+        }
+       ],
+       [
+        {
+         "food": "peito de frango grelhado",
+         "role": "protein",
+         "step_g": 100,
+         "min_g": 100,
+         "max_g": 200
+        },
+        {
+         "food": "mandioca cozida",
+         "role": "carb",
+         "step_g": 100,
+         "min_g": 100,
+         "max_g": 200
+        },
+        {
+         "food": "couve-flor cozida",
+         "role": "veg",
+         "step_g": 30,
+         "min_g": 30
+        },
+        {
+         "food": "salada à vontade",
+         "role": "free"
+        }
+       ],
+       [
+        {
+         "food": "patinho grelhado",
+         "role": "protein",
+         "step_g": 100,
+         "min_g": 100,
+         "max_g": 200
+        },
+        {
+         "food": "pão de forma",
+         "role": "carb",
+         "step_g": 25,
+         "min_g": 50,
+         "max_g": 100
+        },
+        {
+         "food": "alface",
+         "role": "free"
+        },
+        {
+         "food": "tomate",
+         "role": "free"
+        },
+        {
+         "food": "salada à vontade",
+         "role": "free"
+        }
+       ]
+      ]
+     },
+     {
+      "id": "ceia",
+      "target": {
+       "kcal": 175.1,
+       "protein_g": 8.0,
+       "carb_g": 29.3,
+       "fat_g": 2.9
+      },
+      "options": [
+       [
+        {
+         "food": "iogurte natural",
+         "role": "protein",
+         "step_g": 170,
+         "min_g": 170,
+         "max_g": 170
+        },
+        {
+         "food": "melão",
+         "role": "fruit",
+         "min_g": 100,
+         "max_g": 100,
+         "step_g": 100
+        }
+       ],
+       [
+        {
+         "food": "ovo de galinha inteiro cozido",
+         "role": "protein",
+         "step_g": 50,
+         "min_g": 50,
+         "max_g": 100
+        },
+        {
+         "food": "laranja",
+         "role": "fruit",
+         "min_g": 130,
+         "max_g": 130,
+         "step_g": 130
+        }
+       ],
+       [
+        {
+         "food": "queijo cottage",
+         "role": "protein",
+         "step_g": 30,
+         "min_g": 60,
+         "max_g": 120
+        },
+        {
+         "food": "iogurte natural",
+         "role": "carb",
+         "step_g": 170,
+         "min_g": 170,
+         "max_g": 170
+        },
+        {
+         "food": "morango",
+         "role": "fruit",
+         "min_g": 120,
+         "max_g": 120,
+         "step_g": 120
+        }
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "pessoa": "pessoa_07",
+   "usa_caneta": false,
+   "input": {
+    "day_target": {
+     "kcal": 1430,
+     "protein_g": 130,
+     "sweet_reserve": {
+      "kcal": 65,
+      "carb_g": 8.1,
+      "fat_g": 3.6
+     },
+     "tolerance": {
+      "kcal_pct": 5,
+      "protein_min_pct": 0,
+      "protein_max_pct": 10
+     }
+    },
+    "meals": [
+     {
+      "id": "cafe",
+      "target": {
+       "kcal": 341.2,
+       "protein_g": 20.0,
+       "carb_g": 34.4,
+       "fat_g": 13.7
+      },
+      "options": [
+       [
+        {
+         "food": "ovo de galinha inteiro cozido",
+         "role": "protein",
+         "step_g": 50,
+         "min_g": 50,
+         "max_g": 100
+        },
+        {
+         "food": "ricota",
+         "role": "protein",
+         "step_g": 30,
+         "min_g": 30,
+         "max_g": 60
+        },
+        {
+         "food": "pão francês",
+         "role": "carb",
+         "step_g": 50,
+         "min_g": 50,
+         "max_g": 100
+        },
+        {
+         "food": "laranja",
+         "role": "fruit",
+         "min_g": 130,
+         "max_g": 130,
+         "step_g": 130
+        }
+       ],
+       [
+        {
+         "food": "ovo de galinha inteiro cozido",
+         "role": "protein",
+         "step_g": 50,
+         "min_g": 50,
+         "max_g": 100
+        },
+        {
+         "food": "queijo cottage",
+         "role": "protein",
+         "step_g": 30,
+         "min_g": 60,
+         "max_g": 120
+        },
+        {
+         "food": "tapioca",
+         "role": "carb",
+         "step_g": 20,
+         "min_g": 40,
+         "max_g": 80
+        },
+        {
+         "food": "morango",
+         "role": "fruit",
+         "min_g": 120,
+         "max_g": 120,
+         "step_g": 120
+        }
+       ],
+       [
+        {
+         "food": "iogurte natural",
+         "role": "protein",
+         "step_g": 170,
+         "min_g": 170,
+         "max_g": 170
+        },
+        {
+         "food": "aveia",
+         "role": "carb",
+         "step_g": 15,
+         "min_g": 15,
+         "max_g": 30
+        },
+        {
+         "food": "melão",
+         "role": "fruit",
+         "min_g": 100,
+         "max_g": 100,
+         "step_g": 100
+        }
+       ]
+      ]
+     },
+     {
+      "id": "almoco",
+      "target": {
+       "kcal": 409.5,
+       "protein_g": 47.5,
+       "carb_g": 17.8,
+       "fat_g": 16.5
+      },
+      "options": [
+       [
+        {
+         "food": "peito de frango grelhado",
+         "role": "protein",
+         "step_g": 100,
+         "min_g": 100,
+         "max_g": 200
+        },
+        {
+         "food": "arroz cozido",
+         "role": "carb",
+         "step_g": 25,
+         "min_g": 50,
+         "max_g": 150
+        },
+        {
+         "food": "feijão carioca cozido",
+         "role": "carb",
+         "step_g": 65,
+         "min_g": 65,
+         "max_g": 195
+        },
+        {
+         "food": "brócolis cozido",
+         "role": "veg",
+         "step_g": 30,
+         "min_g": 60,
+         "max_g": 150
+        },
+        {
+         "food": "azeite",
+         "role": "fat",
+         "step_g": 10,
+         "min_g": 0,
+         "max_g": 10
+        },
+        {
+         "food": "salada à vontade",
+         "role": "free"
+        }
+       ],
+       [
+        {
+         "food": "merluza assada",
+         "role": "protein",
+         "step_g": 100,
+         "min_g": 100,
+         "max_g": 200
+        },
+        {
+         "food": "arroz cozido",
+         "role": "carb",
+         "step_g": 25,
+         "min_g": 50,
+         "max_g": 150
+        },
+        {
+         "food": "vagem cozida",
+         "role": "veg",
+         "step_g": 20,
+         "min_g": 40,
+         "max_g": 120
+        },
+        {
+         "food": "azeite",
+         "role": "fat",
+         "step_g": 10,
+         "min_g": 0,
+         "max_g": 10
+        },
+        {
+         "food": "salada à vontade",
+         "role": "free"
+        }
+       ],
+       [
+        {
+         "food": "atum em conserva",
+         "role": "protein",
+         "step_g": 20,
+         "min_g": 60,
+         "max_g": 120
+        },
+        {
+         "food": "batata doce cozida",
+         "role": "carb",
+         "step_g": 50,
+         "min_g": 100,
+         "max_g": 200
+        },
+        {
+         "food": "cenoura cozida",
+         "role": "veg",
+         "step_g": 25,
+         "min_g": 25
+        },
+        {
+         "food": "azeite",
+         "role": "fat",
+         "step_g": 10,
+         "min_g": 0,
+         "max_g": 10
+        },
+        {
+         "food": "salada à vontade",
+         "role": "free"
+        }
+       ]
+      ]
+     },
+     {
+      "id": "lanche",
+      "target": {
+       "kcal": 204.8,
+       "protein_g": 15.0,
+       "carb_g": 17.7,
+       "fat_g": 8.2
+      },
+      "options": [
+       [
+        {
+         "food": "peito de frango desfiado",
+         "role": "protein",
+         "step_g": 50,
+         "min_g": 50,
+         "max_g": 150
+        },
+        {
+         "food": "pão de forma",
+         "role": "carb",
+         "step_g": 25,
+         "min_g": 50,
+         "max_g": 100
+        },
+        {
+         "food": "alface",
+         "role": "free"
+        },
+        {
+         "food": "tomate",
+         "role": "free"
+        }
+       ],
+       [
+        {
+         "food": "iogurte natural",
+         "role": "protein",
+         "step_g": 170,
+         "min_g": 170,
+         "max_g": 170
+        },
+        {
+         "food": "aveia",
+         "role": "carb",
+         "step_g": 15,
+         "min_g": 15,
+         "max_g": 30
+        },
+        {
+         "food": "melancia",
+         "role": "fruit",
+         "min_g": 200,
+         "max_g": 200,
+         "step_g": 200
+        }
+       ],
+       [
+        {
+         "food": "ovo de galinha inteiro cozido",
+         "role": "protein",
+         "step_g": 50,
+         "min_g": 50,
+         "max_g": 100
+        },
+        {
+         "food": "cuscuz de milho cozido",
+         "role": "carb",
+         "step_g": 80,
+         "min_g": 80,
+         "max_g": 160
+        },
+        {
+         "food": "morango",
+         "role": "fruit",
+         "min_g": 120,
+         "max_g": 120,
+         "step_g": 120
+        }
+       ]
+      ]
+     },
+     {
+      "id": "jantar",
+      "target": {
+       "kcal": 409.5,
+       "protein_g": 47.5,
+       "carb_g": 17.8,
+       "fat_g": 16.5
+      },
+      "options": [
+       [
+        {
+         "food": "sardinha assada",
+         "role": "protein",
+         "step_g": 50,
+         "min_g": 100,
+         "max_g": 200
+        },
+        {
+         "food": "arroz cozido",
+         "role": "carb",
+         "step_g": 25,
+         "min_g": 50,
+         "max_g": 150
+        },
+        {
+         "food": "feijão carioca cozido",
+         "role": "carb",
+         "step_g": 65,
+         "min_g": 65,
+         "max_g": 195
+        },
+        {
+         "food": "couve-flor cozida",
+         "role": "veg",
+         "step_g": 30,
+         "min_g": 30
+        },
+        {
+         "food": "azeite",
+         "role": "fat",
+         "step_g": 10,
+         "min_g": 0,
+         "max_g": 10
+        },
+        {
+         "food": "salada à vontade",
+         "role": "free"
+        }
+       ],
+       [
+        {
+         "food": "peito de frango grelhado",
+         "role": "protein",
+         "step_g": 100,
+         "min_g": 100,
+         "max_g": 200
+        },
+        {
+         "food": "mandioca cozida",
+         "role": "carb",
+         "step_g": 100,
+         "min_g": 100,
+         "max_g": 200
+        },
+        {
+         "food": "chuchu cozido",
+         "role": "veg",
+         "step_g": 25,
+         "min_g": 25
+        },
+        {
+         "food": "azeite",
+         "role": "fat",
+         "step_g": 10,
+         "min_g": 0,
+         "max_g": 10
+        },
+        {
+         "food": "salada à vontade",
+         "role": "free"
+        }
+       ],
+       [
+        {
+         "food": "patinho grelhado",
+         "role": "protein",
+         "step_g": 100,
+         "min_g": 100,
+         "max_g": 200
+        },
+        {
+         "food": "pão de forma",
+         "role": "carb",
+         "step_g": 25,
+         "min_g": 50,
+         "max_g": 100
+        },
+        {
+         "food": "azeite",
+         "role": "fat",
+         "step_g": 10,
+         "min_g": 0,
+         "max_g": 10
+        },
+        {
+         "food": "alface",
+         "role": "free"
+        },
+        {
+         "food": "tomate",
+         "role": "free"
+        },
+        {
+         "food": "salada à vontade",
+         "role": "free"
+        }
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "pessoa": "pessoa_08",
+   "usa_caneta": true,
+   "input": {
+    "day_target": {
+     "kcal": 1422,
+     "protein_g": 158,
+     "sweet_reserve": {
+      "kcal": 79,
+      "carb_g": 9.9,
+      "fat_g": 4.4
+     },
+     "tolerance": {
+      "kcal_pct": 5,
+      "protein_min_pct": 0,
+      "protein_max_pct": 10
+     }
+    },
+    "meals": [
+     {
+      "id": "cafe",
+      "target": {
+       "kcal": 335.8,
+       "protein_g": 20.0,
+       "carb_g": 51.6,
+       "fat_g": 5.5
+      },
+      "options": [
+       [
+        {
+         "food": "ovo de galinha inteiro cozido",
+         "role": "protein",
+         "step_g": 50,
+         "min_g": 50,
+         "max_g": 100
+        },
+        {
+         "food": "ricota",
+         "role": "protein",
+         "step_g": 30,
+         "min_g": 30,
+         "max_g": 60
+        },
+        {
+         "food": "pão de forma",
+         "role": "carb",
+         "step_g": 25,
+         "min_g": 25,
+         "max_g": 100
+        },
+        {
+         "food": "laranja",
+         "role": "fruit",
+         "min_g": 130,
+         "max_g": 130,
+         "step_g": 130
+        }
+       ],
+       [
+        {
+         "food": "ovo de galinha inteiro cozido",
+         "role": "protein",
+         "step_g": 50,
+         "min_g": 50,
+         "max_g": 100
+        },
+        {
+         "food": "cuscuz de milho cozido",
+         "role": "carb",
+         "step_g": 80,
+         "min_g": 80,
+         "max_g": 160
+        },
+        {
+         "food": "melão",
+         "role": "fruit",
+         "min_g": 100,
+         "max_g": 100,
+         "step_g": 100
+        }
+       ],
+       [
+        {
+         "food": "queijo cottage",
+         "role": "protein",
+         "step_g": 30,
+         "min_g": 60,
+         "max_g": 120
+        },
+        {
+         "food": "iogurte natural",
+         "role": "carb",
+         "step_g": 170,
+         "min_g": 170,
+         "max_g": 170
+        },
+        {
+         "food": "morango",
+         "role": "fruit",
+         "min_g": 120,
+         "max_g": 120,
+         "step_g": 120
+        }
+       ]
+      ]
+     },
+     {
+      "id": "almoco",
+      "target": {
+       "kcal": 402.9,
+       "protein_g": 61.5,
+       "carb_g": 24.4,
+       "fat_g": 6.6
+      },
+      "options": [
+       [
+        {
+         "food": "peito de frango grelhado",
+         "role": "protein",
+         "step_g": 100,
+         "min_g": 100,
+         "max_g": 200
+        },
+        {
+         "food": "arroz cozido",
+         "role": "carb",
+         "step_g": 25,
+         "min_g": 50,
+         "max_g": 150
+        },
+        {
+         "food": "feijão carioca cozido",
+         "role": "carb",
+         "step_g": 65,
+         "min_g": 65,
+         "max_g": 195
+        },
+        {
+         "food": "brócolis cozido",
+         "role": "veg",
+         "step_g": 30,
+         "min_g": 60,
+         "max_g": 150
+        },
+        {
+         "food": "salada à vontade",
+         "role": "free"
+        }
+       ],
+       [
+        {
+         "food": "merluza assada",
+         "role": "protein",
+         "step_g": 100,
+         "min_g": 100,
+         "max_g": 200
+        },
+        {
+         "food": "arroz cozido",
+         "role": "carb",
+         "step_g": 25,
+         "min_g": 50,
+         "max_g": 150
+        },
+        {
+         "food": "cenoura cozida",
+         "role": "veg",
+         "step_g": 25,
+         "min_g": 25
+        },
+        {
+         "food": "salada à vontade",
+         "role": "free"
+        }
+       ],
+       [
+        {
+         "food": "atum em conserva",
+         "role": "protein",
+         "step_g": 20,
+         "min_g": 100,
+         "max_g": 120
+        },
+        {
+         "food": "batata inglesa cozida",
+         "role": "carb",
+         "step_g": 140,
+         "min_g": 140,
+         "max_g": 280
+        },
+        {
+         "food": "vagem cozida",
+         "role": "veg",
+         "step_g": 20,
+         "min_g": 40,
+         "max_g": 120
+        },
+        {
+         "food": "salada à vontade",
+         "role": "free"
+        }
+       ]
+      ]
+     },
+     {
+      "id": "lanche",
+      "target": {
+       "kcal": 201.4,
+       "protein_g": 15.0,
+       "carb_g": 28.0,
+       "fat_g": 3.3
+      },
+      "options": [
+       [
+        {
+         "food": "iogurte natural",
+         "role": "protein",
+         "step_g": 170,
+         "min_g": 170,
+         "max_g": 170
+        },
+        {
+         "food": "aveia",
+         "role": "carb",
+         "step_g": 15,
+         "min_g": 15,
+         "max_g": 30
+        },
+        {
+         "food": "morango",
+         "role": "fruit",
+         "min_g": 120,
+         "max_g": 120,
+         "step_g": 120
+        }
+       ],
+       [
+        {
+         "food": "ovo de galinha inteiro cozido",
+         "role": "protein",
+         "step_g": 50,
+         "min_g": 50,
+         "max_g": 100
+        },
+        {
+         "food": "tapioca",
+         "role": "carb",
+         "step_g": 20,
+         "min_g": 40,
+         "max_g": 80
+        },
+        {
+         "food": "melão",
+         "role": "fruit",
+         "min_g": 100,
+         "max_g": 100,
+         "step_g": 100
+        }
+       ],
+       [
+        {
+         "food": "atum em conserva",
+         "role": "protein",
+         "step_g": 20,
+         "min_g": 60,
+         "max_g": 120
+        },
+        {
+         "food": "pão de forma",
+         "role": "carb",
+         "step_g": 25,
+         "min_g": 50,
+         "max_g": 100
+        },
+        {
+         "food": "laranja",
+         "role": "fruit",
+         "min_g": 130,
+         "max_g": 130,
+         "step_g": 130
+        }
+       ]
+      ]
+     },
+     {
+      "id": "jantar",
+      "target": {
+       "kcal": 402.9,
+       "protein_g": 61.5,
+       "carb_g": 24.4,
+       "fat_g": 6.6
+      },
+      "options": [
+       [
+        {
+         "food": "sardinha assada",
+         "role": "protein",
+         "step_g": 50,
+         "min_g": 100,
+         "max_g": 200
+        },
+        {
+         "food": "arroz cozido",
+         "role": "carb",
+         "step_g": 25,
+         "min_g": 50,
+         "max_g": 150
+        },
+        {
+         "food": "feijão carioca cozido",
+         "role": "carb",
+         "step_g": 65,
+         "min_g": 65,
+         "max_g": 195
+        },
+        {
+         "food": "abobrinha cozida",
+         "role": "veg",
+         "step_g": 25,
+         "min_g": 50,
+         "max_g": 150
+        },
+        {
+         "food": "salada à vontade",
+         "role": "free"
+        }
+       ],
+       [
+        {
+         "food": "peito de frango grelhado",
+         "role": "protein",
+         "step_g": 100,
+         "min_g": 100,
+         "max_g": 200
+        },
+        {
+         "food": "batata doce cozida",
+         "role": "carb",
+         "step_g": 50,
+         "min_g": 100,
+         "max_g": 200
+        },
+        {
+         "food": "couve-flor cozida",
+         "role": "veg",
+         "step_g": 30,
+         "min_g": 30
+        },
+        {
+         "food": "salada à vontade",
+         "role": "free"
+        }
+       ],
+       [
+        {
+         "food": "patinho grelhado",
+         "role": "protein",
+         "step_g": 100,
+         "min_g": 100,
+         "max_g": 200
+        },
+        {
+         "food": "pão de forma",
+         "role": "carb",
+         "step_g": 25,
+         "min_g": 50,
+         "max_g": 100
+        },
+        {
+         "food": "alface",
+         "role": "free"
+        },
+        {
+         "food": "tomate",
+         "role": "free"
+        },
+        {
+         "food": "salada à vontade",
+         "role": "free"
+        }
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "pessoa": "pessoa_09",
+   "usa_caneta": false,
+   "input": {
+    "day_target": {
+     "kcal": 1330,
+     "protein_g": 156,
+     "sweet_reserve": {
+      "kcal": 95,
+      "carb_g": 11.9,
+      "fat_g": 5.3
+     },
+     "tolerance": {
+      "kcal_pct": 5,
+      "protein_min_pct": 0,
+      "protein_max_pct": 10
+     }
+    },
+    "meals": [
+     {
+      "id": "cafe",
+      "target": {
+       "kcal": 370.5,
+       "protein_g": 20.0,
+       "carb_g": 56.2,
+       "fat_g": 7.3
+      },
+      "options": [
+       [
+        {
+         "food": "ovo de galinha inteiro cozido",
+         "role": "protein",
+         "step_g": 50,
+         "min_g": 50,
+         "max_g": 100
+        },
+        {
+         "food": "ricota",
+         "role": "protein",
+         "step_g": 30,
+         "min_g": 30,
+         "max_g": 60
+        },
+        {
+         "food": "pão francês",
+         "role": "carb",
+         "step_g": 50,
+         "min_g": 50,
+         "max_g": 100
+        },
+        {
+         "food": "laranja",
+         "role": "fruit",
+         "min_g": 130,
+         "max_g": 130,
+         "step_g": 130
+        }
+       ],
+       [
+        {
+         "food": "ovo de galinha inteiro cozido",
+         "role": "protein",
+         "step_g": 50,
+         "min_g": 50,
+         "max_g": 100
+        },
+        {
+         "food": "cuscuz de milho cozido",
+         "role": "carb",
+         "step_g": 80,
+         "min_g": 80,
+         "max_g": 160
+        },
+        {
+         "food": "melão",
+         "role": "fruit",
+         "min_g": 100,
+         "max_g": 100,
+         "step_g": 100
+        }
+       ],
+       [
+        {
+         "food": "iogurte natural",
+         "role": "carb",
+         "step_g": 170,
+         "min_g": 170,
+         "max_g": 170
+        },
+        {
+         "food": "queijo cottage",
+         "role": "protein",
+         "step_g": 30,
+         "min_g": 60,
+         "max_g": 120
+        },
+        {
+         "food": "morango",
+         "role": "fruit",
+         "min_g": 120,
+         "max_g": 120,
+         "step_g": 120
+        }
+       ]
+      ]
+     },
+     {
+      "id": "almoco",
+      "target": {
+       "kcal": 432.2,
+       "protein_g": 68.0,
+       "carb_g": 20.9,
+       "fat_g": 8.5
+      },
+      "options": [
+       [
+        {
+         "food": "peito de frango grelhado",
+         "role": "protein",
+         "step_g": 100,
+         "min_g": 100,
+         "max_g": 200
+        },
+        {
+         "food": "arroz cozido",
+         "role": "carb",
+         "step_g": 25,
+         "min_g": 50,
+         "max_g": 150
+        },
+        {
+         "food": "feijão carioca cozido",
+         "role": "carb",
+         "step_g": 65,
+         "min_g": 65,
+         "max_g": 195
+        },
+        {
+         "food": "brócolis cozido",
+         "role": "veg",
+         "step_g": 30,
+         "min_g": 60,
+         "max_g": 150
+        },
+        {
+         "food": "salada à vontade",
+         "role": "free"
+        }
+       ],
+       [
+        {
+         "food": "merluza assada",
+         "role": "protein",
+         "step_g": 100,
+         "min_g": 100,
+         "max_g": 200
+        },
+        {
+         "food": "batata inglesa cozida",
+         "role": "carb",
+         "step_g": 140,
+         "min_g": 140,
+         "max_g": 280
+        },
+        {
+         "food": "vagem cozida",
+         "role": "veg",
+         "step_g": 20,
+         "min_g": 40,
+         "max_g": 120
+        },
+        {
+         "food": "salada à vontade",
+         "role": "free"
+        }
+       ],
+       [
+        {
+         "food": "atum em conserva",
+         "role": "protein",
+         "step_g": 20,
+         "min_g": 60,
+         "max_g": 120
+        },
+        {
+         "food": "mandioca cozida",
+         "role": "carb",
+         "step_g": 100,
+         "min_g": 100,
+         "max_g": 200
+        },
+        {
+         "food": "cenoura cozida",
+         "role": "veg",
+         "step_g": 25,
+         "min_g": 25
+        },
+        {
+         "food": "salada à vontade",
+         "role": "free"
+        }
+       ]
+      ]
+     },
+     {
+      "id": "jantar",
+      "target": {
+       "kcal": 432.2,
+       "protein_g": 68.0,
+       "carb_g": 20.9,
+       "fat_g": 8.5
+      },
+      "options": [
+       [
+        {
+         "food": "sardinha assada",
+         "role": "protein",
+         "step_g": 50,
+         "min_g": 100,
+         "max_g": 200
+        },
+        {
+         "food": "arroz cozido",
+         "role": "carb",
+         "step_g": 25,
+         "min_g": 50,
+         "max_g": 150
+        },
+        {
+         "food": "feijão carioca cozido",
+         "role": "carb",
+         "step_g": 65,
+         "min_g": 65,
+         "max_g": 195
+        },
+        {
+         "food": "couve-flor cozida",
+         "role": "veg",
+         "step_g": 30,
+         "min_g": 30
+        },
+        {
+         "food": "salada à vontade",
+         "role": "free"
+        }
+       ],
+       [
+        {
+         "food": "peito de frango grelhado",
+         "role": "protein",
+         "step_g": 100,
+         "min_g": 100,
+         "max_g": 200
+        },
+        {
+         "food": "macarrão cozido",
+         "role": "carb",
+         "step_g": 70,
+         "min_g": 70,
+         "max_g": 210
+        },
+        {
+         "food": "salada à vontade",
+         "role": "free"
+        }
+       ],
+       [
+        {
+         "food": "patinho grelhado",
+         "role": "protein",
+         "step_g": 100,
+         "min_g": 100,
+         "max_g": 200
+        },
+        {
+         "food": "pão de forma",
+         "role": "carb",
+         "step_g": 25,
+         "min_g": 50,
+         "max_g": 100
+        },
+        {
+         "food": "alface",
+         "role": "free"
+        },
+        {
+         "food": "tomate",
+         "role": "free"
+        },
+        {
+         "food": "salada à vontade",
+         "role": "free"
+        }
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "pessoa": "pessoa_10",
+   "usa_caneta": true,
+   "input": {
+    "day_target": {
+     "kcal": 1575,
+     "protein_g": 161,
+     "sweet_reserve": {
+      "kcal": 105,
+      "carb_g": 13.1,
+      "fat_g": 5.8
+     },
+     "tolerance": {
+      "kcal_pct": 5,
+      "protein_min_pct": 0,
+      "protein_max_pct": 10
+     }
+    },
+    "meals": [
+     {
+      "id": "cafe",
+      "target": {
+       "kcal": 294.0,
+       "protein_g": 20.0,
+       "carb_g": 40.4,
+       "fat_g": 5.8
+      },
+      "options": [
+       [
+        {
+         "food": "ricota",
+         "role": "protein",
+         "step_g": 30,
+         "min_g": 30,
+         "max_g": 60
+        },
+        {
+         "food": "pão francês",
+         "role": "carb",
+         "step_g": 50,
+         "min_g": 50,
+         "max_g": 100
+        },
+        {
+         "food": "melancia",
+         "role": "fruit",
+         "min_g": 200,
+         "max_g": 200,
+         "step_g": 200
+        }
+       ],
+       [
+        {
+         "food": "iogurte natural",
+         "role": "protein",
+         "step_g": 170,
+         "min_g": 170,
+         "max_g": 170
+        },
+        {
+         "food": "aveia",
+         "role": "carb",
+         "step_g": 15,
+         "min_g": 15,
+         "max_g": 30
+        },
+        {
+         "food": "morango",
+         "role": "fruit",
+         "min_g": 120,
+         "max_g": 120,
+         "step_g": 120
+        }
+       ],
+       [
+        {
+         "food": "ovo de galinha inteiro cozido",
+         "role": "protein",
+         "step_g": 50,
+         "min_g": 50,
+         "max_g": 100
+        },
+        {
+         "food": "queijo minas frescal",
+         "role": "protein",
+         "step_g": 30,
+         "min_g": 30,
+         "max_g": 90
+        },
+        {
+         "food": "tapioca",
+         "role": "carb",
+         "step_g": 20,
+         "min_g": 40,
+         "max_g": 80
+        },
+        {
+         "food": "laranja",
+         "role": "fruit",
+         "min_g": 130,
+         "max_g": 130,
+         "step_g": 130
+        }
+       ]
+      ]
+     },
+     {
+      "id": "almoco",
+      "target": {
+       "kcal": 404.3,
+       "protein_g": 59.0,
+       "carb_g": 24.0,
+       "fat_g": 8.0
+      },
+      "options": [
+       [
+        {
+         "food": "peito de frango grelhado",
+         "role": "protein",
+         "step_g": 100,
+         "min_g": 100,
+         "max_g": 200
+        },
+        {
+         "food": "arroz cozido",
+         "role": "carb",
+         "step_g": 25,
+         "min_g": 50,
+         "max_g": 150
+        },
+        {
+         "food": "feijão carioca cozido",
+         "role": "carb",
+         "step_g": 65,
+         "min_g": 65,
+         "max_g": 195
+        },
+        {
+         "food": "brócolis cozido",
+         "role": "veg",
+         "step_g": 30,
+         "min_g": 60,
+         "max_g": 150
+        },
+        {
+         "food": "salada à vontade",
+         "role": "free"
+        }
+       ],
+       [
+        {
+         "food": "merluza assada",
+         "role": "protein",
+         "step_g": 100,
+         "min_g": 100,
+         "max_g": 200
+        },
+        {
+         "food": "batata inglesa cozida",
+         "role": "carb",
+         "step_g": 140,
+         "min_g": 140,
+         "max_g": 280
+        },
+        {
+         "food": "cenoura cozida",
+         "role": "veg",
+         "step_g": 25,
+         "min_g": 25
+        },
+        {
+         "food": "salada à vontade",
+         "role": "free"
+        }
+       ],
+       [
+        {
+         "food": "atum em conserva",
+         "role": "protein",
+         "step_g": 20,
+         "min_g": 100,
+         "max_g": 120
+        },
+        {
+         "food": "mandioca cozida",
+         "role": "carb",
+         "step_g": 100,
+         "min_g": 100,
+         "max_g": 200
+        },
+        {
+         "food": "vagem cozida",
+         "role": "veg",
+         "step_g": 20,
+         "min_g": 40,
+         "max_g": 120
+        },
+        {
+         "food": "salada à vontade",
+         "role": "free"
+        }
+       ]
+      ]
+     },
+     {
+      "id": "lanche",
+      "target": {
+       "kcal": 220.5,
+       "protein_g": 15.0,
+       "carb_g": 30.3,
+       "fat_g": 4.4
+      },
+      "options": [
+       [
+        {
+         "food": "ovo de galinha inteiro cozido",
+         "role": "protein",
+         "step_g": 50,
+         "min_g": 50,
+         "max_g": 100
+        },
+        {
+         "food": "cuscuz de milho cozido",
+         "role": "carb",
+         "step_g": 80,
+         "min_g": 80,
+         "max_g": 160
+        },
+        {
+         "food": "melão",
+         "role": "fruit",
+         "min_g": 100,
+         "max_g": 100,
+         "step_g": 100
+        }
+       ],
+       [
+        {
+         "food": "peito de frango desfiado",
+         "role": "protein",
+         "step_g": 50,
+         "min_g": 50,
+         "max_g": 150
+        },
+        {
+         "food": "pão de forma",
+         "role": "carb",
+         "step_g": 25,
+         "min_g": 50,
+         "max_g": 100
+        },
+        {
+         "food": "laranja",
+         "role": "fruit",
+         "min_g": 130,
+         "max_g": 130,
+         "step_g": 130
+        }
+       ],
+       [
+        {
+         "food": "iogurte natural",
+         "role": "protein",
+         "step_g": 170,
+         "min_g": 170,
+         "max_g": 170
+        },
+        {
+         "food": "aveia",
+         "role": "carb",
+         "step_g": 15,
+         "min_g": 15,
+         "max_g": 30
+        },
+        {
+         "food": "morango",
+         "role": "fruit",
+         "min_g": 120,
+         "max_g": 120,
+         "step_g": 120
+        }
+       ]
+      ]
+     },
+     {
+      "id": "jantar",
+      "target": {
+       "kcal": 404.3,
+       "protein_g": 59.0,
+       "carb_g": 24.0,
+       "fat_g": 8.0
+      },
+      "options": [
+       [
+        {
+         "food": "peito de frango grelhado",
+         "role": "protein",
+         "step_g": 100,
+         "min_g": 100,
+         "max_g": 200
+        },
+        {
+         "food": "arroz cozido",
+         "role": "carb",
+         "step_g": 25,
+         "min_g": 50,
+         "max_g": 150
+        },
+        {
+         "food": "feijão carioca cozido",
+         "role": "carb",
+         "step_g": 65,
+         "min_g": 65,
+         "max_g": 195
+        },
+        {
+         "food": "chuchu cozido",
+         "role": "veg",
+         "step_g": 25,
+         "min_g": 25
+        },
+        {
+         "food": "salada à vontade",
+         "role": "free"
+        }
+       ],
+       [
+        {
+         "food": "sardinha assada",
+         "role": "protein",
+         "step_g": 50,
+         "min_g": 100,
+         "max_g": 200
+        },
+        {
+         "food": "batata doce cozida",
+         "role": "carb",
+         "step_g": 50,
+         "min_g": 100,
+         "max_g": 200
+        },
+        {
+         "food": "couve-flor cozida",
+         "role": "veg",
+         "step_g": 30,
+         "min_g": 30
+        },
+        {
+         "food": "salada à vontade",
+         "role": "free"
+        }
+       ],
+       [
+        {
+         "food": "patinho grelhado",
+         "role": "protein",
+         "step_g": 100,
+         "min_g": 100,
+         "max_g": 200
+        },
+        {
+         "food": "pão de forma",
+         "role": "carb",
+         "step_g": 25,
+         "min_g": 50,
+         "max_g": 100
+        },
+        {
+         "food": "salada à vontade",
+         "role": "free"
+        },
+        {
+         "food": "alface",
+         "role": "free"
+        },
+        {
+         "food": "tomate",
+         "role": "free"
+        }
+       ]
+      ]
+     },
+     {
+      "id": "ceia",
+      "target": {
+       "kcal": 147.0,
+       "protein_g": 8.0,
+       "carb_g": 22.2,
+       "fat_g": 2.9
+      },
+      "options": [
+       [
+        {
+         "food": "iogurte natural",
+         "role": "protein",
+         "step_g": 170,
+         "min_g": 170,
+         "max_g": 170
+        },
+        {
+         "food": "morango",
+         "role": "fruit",
+         "min_g": 120,
+         "max_g": 120,
+         "step_g": 120
+        }
+       ],
+       [
+        {
+         "food": "ovo de galinha inteiro cozido",
+         "role": "protein",
+         "step_g": 50,
+         "min_g": 50,
+         "max_g": 100
+        },
+        {
+         "food": "melancia",
+         "role": "fruit",
+         "min_g": 200,
+         "max_g": 200,
+         "step_g": 200
+        }
+       ],
+       [
+        {
+         "food": "queijo cottage",
+         "role": "protein",
+         "step_g": 30,
+         "min_g": 60,
+         "max_g": 120
+        },
+        {
+         "food": "iogurte natural",
+         "role": "carb",
+         "step_g": 170,
+         "min_g": 170,
+         "max_g": 170
+        },
+        {
+         "food": "melão",
+         "role": "fruit",
+         "min_g": 100,
+         "max_g": 100,
+         "step_g": 100
+        }
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "pessoa": "pessoa_11",
+   "usa_caneta": false,
+   "input": {
+    "day_target": {
+     "kcal": 1407,
+     "protein_g": 134,
+     "sweet_reserve": {
+      "kcal": 67,
+      "carb_g": 8.4,
+      "fat_g": 3.7
+     },
+     "tolerance": {
+      "kcal_pct": 5,
+      "protein_min_pct": 0,
+      "protein_max_pct": 10
+     }
+    },
+    "meals": [
+     {
+      "id": "cafe",
+      "target": {
+       "kcal": 402.0,
+       "protein_g": 20.0,
+       "carb_g": 42.3,
+       "fat_g": 17.0
+      },
+      "options": [
+       [
+        {
+         "food": "ovo de galinha inteiro cozido",
+         "role": "protein",
+         "step_g": 50,
+         "min_g": 50,
+         "max_g": 100
+        },
+        {
+         "food": "cuscuz de milho cozido",
+         "role": "carb",
+         "step_g": 80,
+         "min_g": 80,
+         "max_g": 160
+        },
+        {
+         "food": "morango",
+         "role": "fruit",
+         "min_g": 120,
+         "max_g": 120,
+         "step_g": 120
+        }
+       ],
+       [
+        {
+         "food": "queijo minas frescal",
+         "role": "protein",
+         "step_g": 30,
+         "min_g": 30,
+         "max_g": 90
+        },
+        {
+         "food": "pão francês",
+         "role": "carb",
+         "step_g": 50,
+         "min_g": 50,
+         "max_g": 100
+        },
+        {
+         "food": "laranja",
+         "role": "fruit",
+         "min_g": 130,
+         "max_g": 130,
+         "step_g": 130
+        }
+       ],
+       [
+        {
+         "food": "ovo de galinha inteiro cozido",
+         "role": "protein",
+         "step_g": 50,
+         "min_g": 50,
+         "max_g": 100
+        },
+        {
+         "food": "queijo cottage",
+         "role": "protein",
+         "step_g": 30,
+         "min_g": 60,
+         "max_g": 120
+        },
+        {
+         "food": "tapioca",
+         "role": "carb",
+         "step_g": 20,
+         "min_g": 40,
+         "max_g": 80
+        },
+        {
+         "food": "melancia",
+         "role": "fruit",
+         "min_g": 200,
+         "max_g": 200,
+         "step_g": 200
+        }
+       ]
+      ]
+     },
+     {
+      "id": "almoco",
+      "target": {
+       "kcal": 469.0,
+       "protein_g": 57.0,
+       "carb_g": 15.7,
+       "fat_g": 19.8
+      },
+      "options": [
+       [
+        {
+         "food": "peito de frango grelhado",
+         "role": "protein",
+         "step_g": 100,
+         "min_g": 100,
+         "max_g": 200
+        },
+        {
+         "food": "arroz cozido",
+         "role": "carb",
+         "step_g": 25,
+         "min_g": 50,
+         "max_g": 150
+        },
+        {
+         "food": "feijão carioca cozido",
+         "role": "carb",
+         "step_g": 65,
+         "min_g": 65,
+         "max_g": 195
+        },
+        {
+         "food": "brócolis cozido",
+         "role": "veg",
+         "step_g": 30,
+         "min_g": 60,
+         "max_g": 150
+        },
+        {
+         "food": "azeite",
+         "role": "fat",
+         "step_g": 10,
+         "min_g": 0,
+         "max_g": 10
+        },
+        {
+         "food": "salada à vontade",
+         "role": "free"
+        }
+       ],
+       [
+        {
+         "food": "merluza assada",
+         "role": "protein",
+         "step_g": 100,
+         "min_g": 100,
+         "max_g": 200
+        },
+        {
+         "food": "batata doce cozida",
+         "role": "carb",
+         "step_g": 50,
+         "min_g": 100,
+         "max_g": 200
+        },
+        {
+         "food": "abobrinha cozida",
+         "role": "veg",
+         "step_g": 25,
+         "min_g": 50,
+         "max_g": 150
+        },
+        {
+         "food": "azeite",
+         "role": "fat",
+         "step_g": 10,
+         "min_g": 0,
+         "max_g": 10
+        },
+        {
+         "food": "salada à vontade",
+         "role": "free"
+        }
+       ],
+       [
+        {
+         "food": "atum em conserva",
+         "role": "protein",
+         "step_g": 20,
+         "min_g": 60,
+         "max_g": 120
+        },
+        {
+         "food": "arroz cozido",
+         "role": "carb",
+         "step_g": 25,
+         "min_g": 50,
+         "max_g": 150
+        },
+        {
+         "food": "vagem cozida",
+         "role": "veg",
+         "step_g": 20,
+         "min_g": 40,
+         "max_g": 120
+        },
+        {
+         "food": "azeite",
+         "role": "fat",
+         "step_g": 10,
+         "min_g": 0,
+         "max_g": 10
+        },
+        {
+         "food": "salada à vontade",
+         "role": "free"
+        }
+       ]
+      ]
+     },
+     {
+      "id": "jantar",
+      "target": {
+       "kcal": 469.0,
+       "protein_g": 57.0,
+       "carb_g": 15.7,
+       "fat_g": 19.8
+      },
+      "options": [
+       [
+        {
+         "food": "peito de frango grelhado",
+         "role": "protein",
+         "step_g": 100,
+         "min_g": 100,
+         "max_g": 200
+        },
+        {
+         "food": "arroz cozido",
+         "role": "carb",
+         "step_g": 25,
+         "min_g": 50,
+         "max_g": 150
+        },
+        {
+         "food": "feijão carioca cozido",
+         "role": "carb",
+         "step_g": 65,
+         "min_g": 65,
+         "max_g": 195
+        },
+        {
+         "food": "cenoura cozida",
+         "role": "veg",
+         "step_g": 25,
+         "min_g": 25
+        },
+        {
+         "food": "azeite",
+         "role": "fat",
+         "step_g": 10,
+         "min_g": 0,
+         "max_g": 10
+        },
+        {
+         "food": "salada à vontade",
+         "role": "free"
+        }
+       ],
+       [
+        {
+         "food": "sardinha assada",
+         "role": "protein",
+         "step_g": 50,
+         "min_g": 100,
+         "max_g": 200
+        },
+        {
+         "food": "batata inglesa cozida",
+         "role": "carb",
+         "step_g": 140,
+         "min_g": 140,
+         "max_g": 280
+        },
+        {
+         "food": "chuchu cozido",
+         "role": "veg",
+         "step_g": 25,
+         "min_g": 25
+        },
+        {
+         "food": "azeite",
+         "role": "fat",
+         "step_g": 10,
+         "min_g": 0,
+         "max_g": 10
+        },
+        {
+         "food": "salada à vontade",
+         "role": "free"
+        }
+       ],
+       [
+        {
+         "food": "patinho grelhado",
+         "role": "protein",
+         "step_g": 100,
+         "min_g": 100,
+         "max_g": 200
+        },
+        {
+         "food": "pão de forma",
+         "role": "carb",
+         "step_g": 25,
+         "min_g": 50,
+         "max_g": 100
+        },
+        {
+         "food": "azeite",
+         "role": "fat",
+         "step_g": 10,
+         "min_g": 0,
+         "max_g": 10
+        },
+        {
+         "food": "salada à vontade",
+         "role": "free"
+        },
+        {
+         "food": "alface",
+         "role": "free"
+        },
+        {
+         "food": "tomate",
+         "role": "free"
+        }
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "pessoa": "pessoa_12",
+   "usa_caneta": false,
+   "input": {
+    "day_target": {
+     "kcal": 1638,
+     "protein_g": 156,
+     "sweet_reserve": {
+      "kcal": 78,
+      "carb_g": 9.8,
+      "fat_g": 4.3
+     },
+     "tolerance": {
+      "kcal_pct": 5,
+      "protein_min_pct": 0,
+      "protein_max_pct": 10
+     }
+    },
+    "meals": [
+     {
+      "id": "cafe",
+      "target": {
+       "kcal": 390.0,
+       "protein_g": 20.0,
+       "carb_g": 40.4,
+       "fat_g": 16.5
+      },
+      "options": [
+       [
+        {
+         "food": "ovo de galinha inteiro cozido",
+         "role": "protein",
+         "step_g": 50,
+         "min_g": 50,
+         "max_g": 100
+        },
+        {
+         "food": "queijo minas frescal",
+         "role": "protein",
+         "step_g": 30,
+         "min_g": 30,
+         "max_g": 90
+        },
+        {
+         "food": "pão francês",
+         "role": "carb",
+         "step_g": 50,
+         "min_g": 50,
+         "max_g": 100
+        },
+        {
+         "food": "laranja",
+         "role": "fruit",
+         "min_g": 130,
+         "max_g": 130,
+         "step_g": 130
+        }
+       ],
+       [
+        {
+         "food": "ovo de galinha inteiro cozido",
+         "role": "protein",
+         "step_g": 50,
+         "min_g": 50,
+         "max_g": 100
+        },
+        {
+         "food": "cuscuz de milho cozido",
+         "role": "carb",
+         "step_g": 80,
+         "min_g": 80,
+         "max_g": 160
+        },
+        {
+         "food": "melão",
+         "role": "fruit",
+         "min_g": 100,
+         "max_g": 100,
+         "step_g": 100
+        }
+       ],
+       [
+        {
+         "food": "queijo minas frescal",
+         "role": "protein",
+         "step_g": 30,
+         "min_g": 30,
+         "max_g": 90
+        },
+        {
+         "food": "tapioca",
+         "role": "carb",
+         "step_g": 20,
+         "min_g": 40,
+         "max_g": 80
+        },
+        {
+         "food": "abacaxi",
+         "role": "fruit",
+         "min_g": 80,
+         "max_g": 80,
+         "step_g": 80
+        }
+       ]
+      ]
+     },
+     {
+      "id": "almoco",
+      "target": {
+       "kcal": 468.0,
+       "protein_g": 60.5,
+       "carb_g": 12.0,
+       "fat_g": 19.8
+      },
+      "options": [
+       [
+        {
+         "food": "peito de frango grelhado",
+         "role": "protein",
+         "step_g": 100,
+         "min_g": 100,
+         "max_g": 200
+        },
+        {
+         "food": "arroz cozido",
+         "role": "carb",
+         "step_g": 25,
+         "min_g": 50,
+         "max_g": 150
+        },
+        {
+         "food": "brócolis cozido",
+         "role": "veg",
+         "step_g": 30,
+         "min_g": 60,
+         "max_g": 150
+        },
+        {
+         "food": "azeite",
+         "role": "fat",
+         "step_g": 10,
+         "min_g": 0,
+         "max_g": 10
+        },
+        {
+         "food": "salada à vontade",
+         "role": "free"
+        }
+       ],
+       [
+        {
+         "food": "merluza assada",
+         "role": "protein",
+         "step_g": 100,
+         "min_g": 100,
+         "max_g": 200
+        },
+        {
+         "food": "batata inglesa cozida",
+         "role": "carb",
+         "step_g": 140,
+         "min_g": 140,
+         "max_g": 280
+        },
+        {
+         "food": "cenoura cozida",
+         "role": "veg",
+         "step_g": 25,
+         "min_g": 25
+        },
+        {
+         "food": "azeite",
+         "role": "fat",
+         "step_g": 10,
+         "min_g": 0,
+         "max_g": 10
+        },
+        {
+         "food": "salada à vontade",
+         "role": "free"
+        }
+       ],
+       [
+        {
+         "food": "atum em conserva",
+         "role": "protein",
+         "step_g": 20,
+         "min_g": 60,
+         "max_g": 120
+        },
+        {
+         "food": "mandioca cozida",
+         "role": "carb",
+         "step_g": 100,
+         "min_g": 100,
+         "max_g": 200
+        },
+        {
+         "food": "vagem cozida",
+         "role": "veg",
+         "step_g": 20,
+         "min_g": 40,
+         "max_g": 120
+        },
+        {
+         "food": "azeite",
+         "role": "fat",
+         "step_g": 10,
+         "min_g": 0,
+         "max_g": 10
+        },
+        {
+         "food": "salada à vontade",
+         "role": "free"
+        }
+       ]
+      ]
+     },
+     {
+      "id": "lanche",
+      "target": {
+       "kcal": 234.0,
+       "protein_g": 15.0,
+       "carb_g": 21.3,
+       "fat_g": 9.9
+      },
+      "options": [
+       [
+        {
+         "food": "whey protein concentrado",
+         "role": "protein",
+         "step_g": 30,
+         "min_g": 30,
+         "max_g": 30
+        },
+        {
+         "food": "iogurte natural",
+         "role": "carb",
+         "step_g": 170,
+         "min_g": 170,
+         "max_g": 170
+        },
+        {
+         "food": "banana nanica",
+         "role": "fruit",
+         "min_g": 70,
+         "max_g": 70,
+         "step_g": 70
+        }
+       ],
+       [
+        {
+         "food": "ricota",
+         "role": "protein",
+         "step_g": 30,
+         "min_g": 30,
+         "max_g": 60
+        },
+        {
+         "food": "pão de forma",
+         "role": "carb",
+         "step_g": 25,
+         "min_g": 25,
+         "max_g": 100
+        },
+        {
+         "food": "morango",
+         "role": "fruit",
+         "min_g": 120,
+         "max_g": 120,
+         "step_g": 120
+        }
+       ],
+       [
+        {
+         "food": "iogurte natural",
+         "role": "protein",
+         "step_g": 170,
+         "min_g": 170,
+         "max_g": 170
+        },
+        {
+         "food": "aveia",
+         "role": "carb",
+         "step_g": 15,
+         "min_g": 15,
+         "max_g": 30
+        },
+        {
+         "food": "maçã",
+         "role": "fruit",
+         "min_g": 130,
+         "max_g": 130,
+         "step_g": 130
+        }
+       ]
+      ]
+     },
+     {
+      "id": "jantar",
+      "target": {
+       "kcal": 468.0,
+       "protein_g": 60.5,
+       "carb_g": 12.0,
+       "fat_g": 19.8
+      },
+      "options": [
+       [
+        {
+         "food": "sardinha assada",
+         "role": "protein",
+         "step_g": 50,
+         "min_g": 100,
+         "max_g": 200
+        },
+        {
+         "food": "arroz cozido",
+         "role": "carb",
+         "step_g": 25,
+         "min_g": 50,
+         "max_g": 150
+        },
+        {
+         "food": "chuchu cozido",
+         "role": "veg",
+         "step_g": 25,
+         "min_g": 25
+        },
+        {
+         "food": "azeite",
+         "role": "fat",
+         "step_g": 10,
+         "min_g": 0,
+         "max_g": 10
+        },
+        {
+         "food": "salada à vontade",
+         "role": "free"
+        }
+       ],
+       [
+        {
+         "food": "peito de frango grelhado",
+         "role": "protein",
+         "step_g": 100,
+         "min_g": 100,
+         "max_g": 200
+        },
+        {
+         "food": "batata doce cozida",
+         "role": "carb",
+         "step_g": 50,
+         "min_g": 100,
+         "max_g": 200
+        },
+        {
+         "food": "couve-flor cozida",
+         "role": "veg",
+         "step_g": 30,
+         "min_g": 30
+        },
+        {
+         "food": "azeite",
+         "role": "fat",
+         "step_g": 10,
+         "min_g": 0,
+         "max_g": 10
+        },
+        {
+         "food": "salada à vontade",
+         "role": "free"
+        }
+       ],
+       [
+        {
+         "food": "patinho grelhado",
+         "role": "protein",
+         "step_g": 100,
+         "min_g": 100,
+         "max_g": 200
+        },
+        {
+         "food": "pão de forma",
+         "role": "carb",
+         "step_g": 25,
+         "min_g": 50,
+         "max_g": 100
+        },
+        {
+         "food": "azeite",
+         "role": "fat",
+         "step_g": 10,
+         "min_g": 0,
+         "max_g": 10
+        },
+        {
+         "food": "alface",
+         "role": "free"
+        },
+        {
+         "food": "tomate",
+         "role": "free"
+        },
+        {
+         "food": "salada à vontade",
+         "role": "free"
+        }
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "pessoa": "pessoa_13",
+   "usa_caneta": false,
+   "input": {
+    "day_target": {
+     "kcal": 1612,
+     "protein_g": 124,
+     "sweet_reserve": {
+      "kcal": 62,
+      "carb_g": 7.8,
+      "fat_g": 3.4
+     },
+     "tolerance": {
+      "kcal_pct": 5,
+      "protein_min_pct": 0,
+      "protein_max_pct": 10
+     }
+    },
+    "meals": [
+     {
+      "id": "cafe",
+      "target": {
+       "kcal": 310.0,
+       "protein_g": 20.0,
+       "carb_g": 33.9,
+       "fat_g": 10.5
+      },
+      "options": [
+       [
+        {
+         "food": "ovo de galinha inteiro cozido",
+         "role": "protein",
+         "step_g": 50,
+         "min_g": 50,
+         "max_g": 100
+        },
+        {
+         "food": "pão de forma",
+         "role": "carb",
+         "step_g": 25,
+         "min_g": 25,
+         "max_g": 100
+        },
+        {
+         "food": "mamão papaia",
+         "role": "fruit",
+         "min_g": 140,
+         "max_g": 140,
+         "step_g": 140
+        }
+       ],
+       [
+        {
+         "food": "whey protein isolado",
+         "role": "protein",
+         "step_g": 30,
+         "min_g": 30,
+         "max_g": 30
+        },
+        {
+         "food": "aveia",
+         "role": "carb",
+         "step_g": 15,
+         "min_g": 15,
+         "max_g": 30
+        },
+        {
+         "food": "banana nanica",
+         "role": "fruit",
+         "min_g": 70,
+         "max_g": 70,
+         "step_g": 70
+        }
+       ],
+       [
+        {
+         "food": "ovo de galinha inteiro cozido",
+         "role": "protein",
+         "step_g": 50,
+         "min_g": 50,
+         "max_g": 100
+        },
+        {
+         "food": "cuscuz de milho cozido",
+         "role": "carb",
+         "step_g": 80,
+         "min_g": 80,
+         "max_g": 160
+        },
+        {
+         "food": "morango",
+         "role": "fruit",
+         "min_g": 120,
+         "max_g": 120,
+         "step_g": 120
+        }
+       ]
+      ]
+     },
+     {
+      "id": "almoco",
+      "target": {
+       "kcal": 426.3,
+       "protein_g": 40.5,
+       "carb_g": 33.7,
+       "fat_g": 14.4
+      },
+      "options": [
+       [
+        {
+         "food": "peito de frango grelhado",
+         "role": "protein",
+         "step_g": 100,
+         "min_g": 100,
+         "max_g": 200
+        },
+        {
+         "food": "arroz integral cozido",
+         "role": "carb",
+         "step_g": 25,
+         "min_g": 50,
+         "max_g": 150
+        },
+        {
+         "food": "brócolis cozido",
+         "role": "veg",
+         "step_g": 30,
+         "min_g": 60,
+         "max_g": 150
+        },
+        {
+         "food": "azeite",
+         "role": "fat",
+         "step_g": 10,
+         "min_g": 0,
+         "max_g": 10
+        },
+        {
+         "food": "salada à vontade",
+         "role": "free"
+        }
+       ],
+       [
+        {
+         "food": "merluza assada",
+         "role": "protein",
+         "step_g": 100,
+         "min_g": 100,
+         "max_g": 200
+        },
+        {
+         "food": "batata inglesa cozida",
+         "role": "carb",
+         "step_g": 140,
+         "min_g": 140,
+         "max_g": 280
+        },
+        {
+         "food": "cenoura cozida",
+         "role": "veg",
+         "step_g": 25,
+         "min_g": 25
+        },
+        {
+         "food": "azeite",
+         "role": "fat",
+         "step_g": 10,
+         "min_g": 0,
+         "max_g": 10
+        },
+        {
+         "food": "salada à vontade",
+         "role": "free"
+        }
+       ],
+       [
+        {
+         "food": "atum em conserva",
+         "role": "protein",
+         "step_g": 20,
+         "min_g": 60,
+         "max_g": 120
+        },
+        {
+         "food": "mandioca cozida",
+         "role": "carb",
+         "step_g": 100,
+         "min_g": 100,
+         "max_g": 200
+        },
+        {
+         "food": "vagem cozida",
+         "role": "veg",
+         "step_g": 20,
+         "min_g": 40,
+         "max_g": 120
+        },
+        {
+         "food": "azeite",
+         "role": "fat",
+         "step_g": 10,
+         "min_g": 0,
+         "max_g": 10
+        },
+        {
+         "food": "salada à vontade",
+         "role": "free"
+        }
+       ]
+      ]
+     },
+     {
+      "id": "lanche",
+      "target": {
+       "kcal": 232.5,
+       "protein_g": 15.0,
+       "carb_g": 25.5,
+       "fat_g": 7.9
+      },
+      "options": [
+       [
+        {
+         "food": "peito de frango desfiado",
+         "role": "protein",
+         "step_g": 50,
+         "min_g": 50,
+         "max_g": 150
+        },
+        {
+         "food": "pão de forma",
+         "role": "carb",
+         "step_g": 25,
+         "min_g": 50,
+         "max_g": 100
+        },
+        {
+         "food": "maçã",
+         "role": "fruit",
+         "min_g": 130,
+         "max_g": 130,
+         "step_g": 130
+        }
+       ],
+       [
+        {
+         "food": "ovo de galinha inteiro cozido",
+         "role": "protein",
+         "step_g": 50,
+         "min_g": 50,
+         "max_g": 100
+        },
+        {
+         "food": "cuscuz de milho cozido",
+         "role": "carb",
+         "step_g": 80,
+         "min_g": 80,
+         "max_g": 160
+        },
+        {
+         "food": "laranja",
+         "role": "fruit",
+         "min_g": 130,
+         "max_g": 130,
+         "step_g": 130
+        }
+       ],
+       [
+        {
+         "food": "peito de frango desfiado",
+         "role": "protein",
+         "step_g": 50,
+         "min_g": 50,
+         "max_g": 150
+        },
+        {
+         "food": "pão francês",
+         "role": "carb",
+         "step_g": 50,
+         "min_g": 50,
+         "max_g": 100
+        },
+        {
+         "food": "pera",
+         "role": "fruit",
+         "min_g": 130,
+         "max_g": 130,
+         "step_g": 130
+        }
+       ]
+      ]
+     },
+     {
+      "id": "jantar",
+      "target": {
+       "kcal": 426.3,
+       "protein_g": 40.5,
+       "carb_g": 33.7,
+       "fat_g": 14.4
+      },
+      "options": [
+       [
+        {
+         "food": "peito de frango grelhado",
+         "role": "protein",
+         "step_g": 100,
+         "min_g": 100,
+         "max_g": 200
+        },
+        {
+         "food": "arroz integral cozido",
+         "role": "carb",
+         "step_g": 25,
+         "min_g": 50,
+         "max_g": 150
+        },
+        {
+         "food": "chuchu cozido",
+         "role": "veg",
+         "step_g": 25,
+         "min_g": 25
+        },
+        {
+         "food": "azeite",
+         "role": "fat",
+         "step_g": 10,
+         "min_g": 0,
+         "max_g": 10
+        },
+        {
+         "food": "salada à vontade",
+         "role": "free"
+        }
+       ],
+       [
+        {
+         "food": "merluza assada",
+         "role": "protein",
+         "step_g": 100,
+         "min_g": 100,
+         "max_g": 200
+        },
+        {
+         "food": "batata doce cozida",
+         "role": "carb",
+         "step_g": 50,
+         "min_g": 100,
+         "max_g": 200
+        },
+        {
+         "food": "couve-flor cozida",
+         "role": "veg",
+         "step_g": 30,
+         "min_g": 30
+        },
+        {
+         "food": "azeite",
+         "role": "fat",
+         "step_g": 10,
+         "min_g": 0,
+         "max_g": 10
+        },
+        {
+         "food": "salada à vontade",
+         "role": "free"
+        }
+       ],
+       [
+        {
+         "food": "patinho grelhado",
+         "role": "protein",
+         "step_g": 100,
+         "min_g": 100,
+         "max_g": 200
+        },
+        {
+         "food": "pão de forma",
+         "role": "carb",
+         "step_g": 25,
+         "min_g": 50,
+         "max_g": 100
+        },
+        {
+         "food": "azeite",
+         "role": "fat",
+         "step_g": 10,
+         "min_g": 0,
+         "max_g": 10
+        },
+        {
+         "food": "alface",
+         "role": "free"
+        },
+        {
+         "food": "tomate",
+         "role": "free"
+        },
+        {
+         "food": "salada à vontade",
+         "role": "free"
+        }
+       ]
+      ]
+     },
+     {
+      "id": "ceia",
+      "target": {
+       "kcal": 155.0,
+       "protein_g": 8.0,
+       "carb_g": 19.0,
+       "fat_g": 5.2
+      },
+      "options": [
+       [
+        {
+         "food": "ovo de galinha inteiro cozido",
+         "role": "protein",
+         "step_g": 50,
+         "min_g": 50,
+         "max_g": 100
+        },
+        {
+         "food": "kiwi",
+         "role": "fruit",
+         "min_g": 100,
+         "max_g": 100,
+         "step_g": 100
+        }
+       ],
+       [
+        {
+         "food": "ovo de galinha inteiro cozido",
+         "role": "protein",
+         "step_g": 50,
+         "min_g": 50,
+         "max_g": 100
+        },
+        {
+         "food": "maçã",
+         "role": "fruit",
+         "min_g": 130,
+         "max_g": 130,
+         "step_g": 130
+        }
+       ],
+       [
+        {
+         "food": "ovo de galinha inteiro cozido",
+         "role": "protein",
+         "step_g": 50,
+         "min_g": 50,
+         "max_g": 100
+        },
+        {
+         "food": "tangerina",
+         "role": "fruit",
+         "min_g": 100,
+         "max_g": 100,
+         "step_g": 100
+        }
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "pessoa": "pessoa_14",
+   "usa_caneta": false,
+   "input": {
+    "day_target": {
+     "kcal": 1496,
+     "protein_g": 136,
+     "sweet_reserve": {
+      "kcal": 68,
+      "carb_g": 8.5,
+      "fat_g": 3.8
+     },
+     "tolerance": {
+      "kcal_pct": 5,
+      "protein_min_pct": 0,
+      "protein_max_pct": 10
+     }
+    },
+    "meals": [
+     {
+      "id": "cafe",
+      "target": {
+       "kcal": 357.0,
+       "protein_g": 20.0,
+       "carb_g": 36.9,
+       "fat_g": 14.4
+      },
+      "options": [
+       [
+        {
+         "food": "ovo de galinha inteiro cozido",
+         "role": "protein",
+         "step_g": 50,
+         "min_g": 50,
+         "max_g": 100
+        },
+        {
+         "food": "queijo minas frescal",
+         "role": "protein",
+         "step_g": 30,
+         "min_g": 30,
+         "max_g": 90
+        },
+        {
+         "food": "pão francês",
+         "role": "carb",
+         "step_g": 50,
+         "min_g": 50,
+         "max_g": 100
+        },
+        {
+         "food": "mamão papaia",
+         "role": "fruit",
+         "min_g": 140,
+         "max_g": 140,
+         "step_g": 140
+        }
+       ],
+       [
+        {
+         "food": "ovo de galinha inteiro cozido",
+         "role": "protein",
+         "step_g": 50,
+         "min_g": 50,
+         "max_g": 100
+        },
+        {
+         "food": "tapioca",
+         "role": "carb",
+         "step_g": 20,
+         "min_g": 40,
+         "max_g": 80
+        },
+        {
+         "food": "maçã",
+         "role": "fruit",
+         "min_g": 130,
+         "max_g": 130,
+         "step_g": 130
+        }
+       ],
+       [
+        {
+         "food": "queijo cottage",
+         "role": "protein",
+         "step_g": 30,
+         "min_g": 60,
+         "max_g": 120
+        },
+        {
+         "food": "iogurte natural",
+         "role": "carb",
+         "step_g": 170,
+         "min_g": 170,
+         "max_g": 170
+        },
+        {
+         "food": "morango",
+         "role": "fruit",
+         "min_g": 120,
+         "max_g": 120,
+         "step_g": 120
+        }
+       ]
+      ]
+     },
+     {
+      "id": "almoco",
+      "target": {
+       "kcal": 428.4,
+       "protein_g": 50.5,
+       "carb_g": 17.8,
+       "fat_g": 17.2
+      },
+      "options": [
+       [
+        {
+         "food": "peito de frango grelhado",
+         "role": "protein",
+         "step_g": 100,
+         "min_g": 100,
+         "max_g": 200
+        },
+        {
+         "food": "arroz cozido",
+         "role": "carb",
+         "step_g": 25,
+         "min_g": 50,
+         "max_g": 150
+        },
+        {
+         "food": "feijão carioca cozido",
+         "role": "carb",
+         "step_g": 65,
+         "min_g": 65,
+         "max_g": 195
+        },
+        {
+         "food": "brócolis cozido",
+         "role": "veg",
+         "step_g": 30,
+         "min_g": 60,
+         "max_g": 150
+        },
+        {
+         "food": "azeite",
+         "role": "fat",
+         "step_g": 10,
+         "min_g": 0,
+         "max_g": 10
+        },
+        {
+         "food": "salada à vontade",
+         "role": "free"
+        }
+       ],
+       [
+        {
+         "food": "merluza assada",
+         "role": "protein",
+         "step_g": 100,
+         "min_g": 100,
+         "max_g": 200
+        },
+        {
+         "food": "arroz cozido",
+         "role": "carb",
+         "step_g": 25,
+         "min_g": 50,
+         "max_g": 150
+        },
+        {
+         "food": "abobrinha cozida",
+         "role": "veg",
+         "step_g": 25,
+         "min_g": 50,
+         "max_g": 150
+        },
+        {
+         "food": "azeite",
+         "role": "fat",
+         "step_g": 10,
+         "min_g": 0,
+         "max_g": 10
+        },
+        {
+         "food": "salada à vontade",
+         "role": "free"
+        }
+       ],
+       [
+        {
+         "food": "atum em conserva",
+         "role": "protein",
+         "step_g": 20,
+         "min_g": 60,
+         "max_g": 120
+        },
+        {
+         "food": "batata inglesa cozida",
+         "role": "carb",
+         "step_g": 140,
+         "min_g": 140,
+         "max_g": 280
+        },
+        {
+         "food": "cenoura cozida",
+         "role": "veg",
+         "step_g": 25,
+         "min_g": 25
+        },
+        {
+         "food": "azeite",
+         "role": "fat",
+         "step_g": 10,
+         "min_g": 0,
+         "max_g": 10
+        },
+        {
+         "food": "salada à vontade",
+         "role": "free"
+        }
+       ]
+      ]
+     },
+     {
+      "id": "lanche",
+      "target": {
+       "kcal": 214.2,
+       "protein_g": 15.0,
+       "carb_g": 19.2,
+       "fat_g": 8.6
+      },
+      "options": [
+       [
+        {
+         "food": "peito de frango desfiado",
+         "role": "protein",
+         "step_g": 50,
+         "min_g": 50,
+         "max_g": 150
+        },
+        {
+         "food": "pão de forma",
+         "role": "carb",
+         "step_g": 25,
+         "min_g": 50,
+         "max_g": 100
+        },
+        {
+         "food": "banana nanica",
+         "role": "fruit",
+         "min_g": 70,
+         "max_g": 70,
+         "step_g": 70
+        }
+       ],
+       [
+        {
+         "food": "whey protein concentrado",
+         "role": "protein",
+         "step_g": 30,
+         "min_g": 30,
+         "max_g": 30
+        },
+        {
+         "food": "iogurte natural",
+         "role": "carb",
+         "step_g": 170,
+         "min_g": 170,
+         "max_g": 170
+        },
+        {
+         "food": "morango",
+         "role": "fruit",
+         "min_g": 120,
+         "max_g": 120,
+         "step_g": 120
+        }
+       ],
+       [
+        {
+         "food": "ovo de galinha inteiro cozido",
+         "role": "protein",
+         "step_g": 50,
+         "min_g": 50,
+         "max_g": 100
+        },
+        {
+         "food": "cuscuz de milho cozido",
+         "role": "carb",
+         "step_g": 80,
+         "min_g": 80,
+         "max_g": 160
+        },
+        {
+         "food": "maçã",
+         "role": "fruit",
+         "min_g": 130,
+         "max_g": 130,
+         "step_g": 130
+        }
+       ]
+      ]
+     },
+     {
+      "id": "jantar",
+      "target": {
+       "kcal": 428.4,
+       "protein_g": 50.5,
+       "carb_g": 17.8,
+       "fat_g": 17.2
+      },
+      "options": [
+       [
+        {
+         "food": "sardinha assada",
+         "role": "protein",
+         "step_g": 50,
+         "min_g": 100,
+         "max_g": 200
+        },
+        {
+         "food": "arroz cozido",
+         "role": "carb",
+         "step_g": 25,
+         "min_g": 50,
+         "max_g": 150
+        },
+        {
+         "food": "feijão carioca cozido",
+         "role": "carb",
+         "step_g": 65,
+         "min_g": 65,
+         "max_g": 195
+        },
+        {
+         "food": "vagem cozida",
+         "role": "veg",
+         "step_g": 20,
+         "min_g": 40,
+         "max_g": 120
+        },
+        {
+         "food": "azeite",
+         "role": "fat",
+         "step_g": 10,
+         "min_g": 0,
+         "max_g": 10
+        },
+        {
+         "food": "salada à vontade",
+         "role": "free"
+        }
+       ],
+       [
+        {
+         "food": "peito de frango grelhado",
+         "role": "protein",
+         "step_g": 100,
+         "min_g": 100,
+         "max_g": 200
+        },
+        {
+         "food": "mandioca cozida",
+         "role": "carb",
+         "step_g": 100,
+         "min_g": 100,
+         "max_g": 200
+        },
+        {
+         "food": "couve-flor cozida",
+         "role": "veg",
+         "step_g": 30,
+         "min_g": 30
+        },
+        {
+         "food": "azeite",
+         "role": "fat",
+         "step_g": 10,
+         "min_g": 0,
+         "max_g": 10
+        },
+        {
+         "food": "salada à vontade",
+         "role": "free"
+        }
+       ],
+       [
+        {
+         "food": "patinho grelhado",
+         "role": "protein",
+         "step_g": 100,
+         "min_g": 100,
+         "max_g": 200
+        },
+        {
+         "food": "pão de forma",
+         "role": "carb",
+         "step_g": 25,
+         "min_g": 50,
+         "max_g": 100
+        },
+        {
+         "food": "azeite",
+         "role": "fat",
+         "step_g": 10,
+         "min_g": 0,
+         "max_g": 10
+        },
+        {
+         "food": "alface",
+         "role": "free"
+        },
+        {
+         "food": "tomate",
+         "role": "free"
+        },
+        {
+         "food": "salada à vontade",
+         "role": "free"
+        }
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "pessoa": "pessoa_15",
+   "usa_caneta": false,
+   "input": {
+    "day_target": {
+     "kcal": 1449,
+     "protein_g": 126,
+     "sweet_reserve": {
+      "kcal": 63,
+      "carb_g": 7.9,
+      "fat_g": 3.5
+     },
+     "tolerance": {
+      "kcal_pct": 5,
+      "protein_min_pct": 0,
+      "protein_max_pct": 10
+     }
+    },
+    "meals": [
+     {
+      "id": "cafe",
+      "target": {
+       "kcal": 346.5,
+       "protein_g": 20.0,
+       "carb_g": 36.7,
+       "fat_g": 13.3
+      },
+      "options": [
+       [
+        {
+         "food": "ovo de galinha inteiro cozido",
+         "role": "protein",
+         "step_g": 50,
+         "min_g": 50,
+         "max_g": 100
+        },
+        {
+         "food": "queijo minas frescal",
+         "role": "protein",
+         "step_g": 30,
+         "min_g": 30,
+         "max_g": 90
+        },
+        {
+         "food": "pão francês",
+         "role": "carb",
+         "step_g": 50,
+         "min_g": 50,
+         "max_g": 100
+        },
+        {
+         "food": "banana nanica",
+         "role": "fruit",
+         "min_g": 70,
+         "max_g": 70,
+         "step_g": 70
+        }
+       ],
+       [
+        {
+         "food": "queijo cottage",
+         "role": "protein",
+         "step_g": 30,
+         "min_g": 60,
+         "max_g": 120
+        },
+        {
+         "food": "iogurte natural",
+         "role": "carb",
+         "step_g": 170,
+         "min_g": 170,
+         "max_g": 170
+        },
+        {
+         "food": "morango",
+         "role": "fruit",
+         "min_g": 120,
+         "max_g": 120,
+         "step_g": 120
+        }
+       ],
+       [
+        {
+         "food": "ovo de galinha inteiro cozido",
+         "role": "protein",
+         "step_g": 50,
+         "min_g": 50,
+         "max_g": 100
+        },
+        {
+         "food": "ricota",
+         "role": "protein",
+         "step_g": 30,
+         "min_g": 30,
+         "max_g": 60
+        },
+        {
+         "food": "tapioca",
+         "role": "carb",
+         "step_g": 20,
+         "min_g": 40,
+         "max_g": 80
+        },
+        {
+         "food": "laranja",
+         "role": "fruit",
+         "min_g": 130,
+         "max_g": 130,
+         "step_g": 130
+        }
+       ]
+      ]
+     },
+     {
+      "id": "almoco",
+      "target": {
+       "kcal": 415.8,
+       "protein_g": 45.5,
+       "carb_g": 22.5,
+       "fat_g": 16.0
+      },
+      "options": [
+       [
+        {
+         "food": "peito de frango grelhado",
+         "role": "protein",
+         "step_g": 100,
+         "min_g": 100,
+         "max_g": 200
+        },
+        {
+         "food": "arroz cozido",
+         "role": "carb",
+         "step_g": 25,
+         "min_g": 50,
+         "max_g": 150
+        },
+        {
+         "food": "feijão carioca cozido",
+         "role": "carb",
+         "step_g": 65,
+         "min_g": 65,
+         "max_g": 195
+        },
+        {
+         "food": "brócolis cozido",
+         "role": "veg",
+         "step_g": 30,
+         "min_g": 60,
+         "max_g": 150
+        },
+        {
+         "food": "azeite",
+         "role": "fat",
+         "step_g": 10,
+         "min_g": 0,
+         "max_g": 10
+        },
+        {
+         "food": "salada à vontade",
+         "role": "free"
+        }
+       ],
+       [
+        {
+         "food": "músculo cozido",
+         "role": "protein",
+         "step_g": 100,
+         "min_g": 100
+        },
+        {
+         "food": "batata inglesa cozida",
+         "role": "carb",
+         "step_g": 140,
+         "min_g": 140,
+         "max_g": 280
+        },
+        {
+         "food": "cenoura cozida",
+         "role": "veg",
+         "step_g": 25,
+         "min_g": 25
+        },
+        {
+         "food": "azeite",
+         "role": "fat",
+         "step_g": 10,
+         "min_g": 0,
+         "max_g": 10
+        },
+        {
+         "food": "salada à vontade",
+         "role": "free"
+        }
+       ],
+       [
+        {
+         "food": "merluza assada",
+         "role": "protein",
+         "step_g": 100,
+         "min_g": 100,
+         "max_g": 200
+        },
+        {
+         "food": "mandioca cozida",
+         "role": "carb",
+         "step_g": 100,
+         "min_g": 100,
+         "max_g": 200
+        },
+        {
+         "food": "vagem cozida",
+         "role": "veg",
+         "step_g": 20,
+         "min_g": 40,
+         "max_g": 120
+        },
+        {
+         "food": "azeite",
+         "role": "fat",
+         "step_g": 10,
+         "min_g": 0,
+         "max_g": 10
+        },
+        {
+         "food": "salada à vontade",
+         "role": "free"
+        }
+       ]
+      ]
+     },
+     {
+      "id": "lanche",
+      "target": {
+       "kcal": 207.9,
+       "protein_g": 15.0,
+       "carb_g": 19.0,
+       "fat_g": 8.0
+      },
+      "options": [
+       [
+        {
+         "food": "iogurte natural",
+         "role": "protein",
+         "step_g": 170,
+         "min_g": 170,
+         "max_g": 170
+        },
+        {
+         "food": "aveia",
+         "role": "carb",
+         "step_g": 15,
+         "min_g": 15,
+         "max_g": 30
+        },
+        {
+         "food": "maçã",
+         "role": "fruit",
+         "min_g": 130,
+         "max_g": 130,
+         "step_g": 130
+        }
+       ],
+       [
+        {
+         "food": "peito de frango desfiado",
+         "role": "protein",
+         "step_g": 50,
+         "min_g": 50,
+         "max_g": 150
+        },
+        {
+         "food": "pão de forma",
+         "role": "carb",
+         "step_g": 25,
+         "min_g": 50,
+         "max_g": 100
+        },
+        {
+         "food": "pera",
+         "role": "fruit",
+         "min_g": 130,
+         "max_g": 130,
+         "step_g": 130
+        }
+       ],
+       [
+        {
+         "food": "ovo de galinha inteiro cozido",
+         "role": "protein",
+         "step_g": 50,
+         "min_g": 50,
+         "max_g": 100
+        },
+        {
+         "food": "cuscuz de milho cozido",
+         "role": "carb",
+         "step_g": 80,
+         "min_g": 80,
+         "max_g": 160
+        },
+        {
+         "food": "melão",
+         "role": "fruit",
+         "min_g": 100,
+         "max_g": 100,
+         "step_g": 100
+        }
+       ]
+      ]
+     },
+     {
+      "id": "jantar",
+      "target": {
+       "kcal": 415.8,
+       "protein_g": 45.5,
+       "carb_g": 22.5,
+       "fat_g": 16.0
+      },
+      "options": [
+       [
+        {
+         "food": "atum em conserva",
+         "role": "protein",
+         "step_g": 20,
+         "min_g": 60,
+         "max_g": 120
+        },
+        {
+         "food": "arroz cozido",
+         "role": "carb",
+         "step_g": 25,
+         "min_g": 50,
+         "max_g": 150
+        },
+        {
+         "food": "feijão carioca cozido",
+         "role": "carb",
+         "step_g": 65,
+         "min_g": 65,
+         "max_g": 195
+        },
+        {
+         "food": "abobrinha cozida",
+         "role": "veg",
+         "step_g": 25,
+         "min_g": 50,
+         "max_g": 150
+        },
+        {
+         "food": "azeite",
+         "role": "fat",
+         "step_g": 10,
+         "min_g": 0,
+         "max_g": 10
+        },
+        {
+         "food": "salada à vontade",
+         "role": "free"
+        }
+       ],
+       [
+        {
+         "food": "peito de frango grelhado",
+         "role": "protein",
+         "step_g": 100,
+         "min_g": 100,
+         "max_g": 200
+        },
+        {
+         "food": "macarrão cozido",
+         "role": "carb",
+         "step_g": 70,
+         "min_g": 70,
+         "max_g": 210
+        },
+        {
+         "food": "azeite",
+         "role": "fat",
+         "step_g": 10,
+         "min_g": 0,
+         "max_g": 10
+        },
+        {
+         "food": "salada à vontade",
+         "role": "free"
+        }
+       ],
+       [
+        {
+         "food": "patinho grelhado",
+         "role": "protein",
+         "step_g": 100,
+         "min_g": 100,
+         "max_g": 200
+        },
+        {
+         "food": "pão de forma",
+         "role": "carb",
+         "step_g": 25,
+         "min_g": 50,
+         "max_g": 100
+        },
+        {
+         "food": "azeite",
+         "role": "fat",
+         "step_g": 10,
+         "min_g": 0,
+         "max_g": 10
+        },
+        {
+         "food": "salada à vontade",
+         "role": "free"
+        },
+        {
+         "food": "alface",
+         "role": "free"
+        },
+        {
+         "food": "tomate",
+         "role": "free"
+        }
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "pessoa": "pessoa_16",
+   "usa_caneta": false,
+   "input": {
+    "day_target": {
+     "kcal": 1365,
+     "protein_g": 130,
+     "sweet_reserve": {
+      "kcal": 65,
+      "carb_g": 8.1,
+      "fat_g": 3.6
+     },
+     "tolerance": {
+      "kcal_pct": 5,
+      "protein_min_pct": 0,
+      "protein_max_pct": 10
+     }
+    },
+    "meals": [
+     {
+      "id": "cafe",
+      "target": {
+       "kcal": 325.0,
+       "protein_g": 20.0,
+       "carb_g": 30.4,
+       "fat_g": 13.7
+      },
+      "options": [
+       [
+        {
+         "food": "ovo de galinha inteiro cozido",
+         "role": "protein",
+         "step_g": 50,
+         "min_g": 50,
+         "max_g": 100
+        },
+        {
+         "food": "queijo minas frescal",
+         "role": "protein",
+         "step_g": 30,
+         "min_g": 30,
+         "max_g": 90
+        },
+        {
+         "food": "pão de forma",
+         "role": "carb",
+         "step_g": 25,
+         "min_g": 25,
+         "max_g": 100
+        },
+        {
+         "food": "melão",
+         "role": "fruit",
+         "min_g": 100,
+         "max_g": 100,
+         "step_g": 100
+        }
+       ],
+       [
+        {
+         "food": "queijo cottage",
+         "role": "protein",
+         "step_g": 30,
+         "min_g": 60,
+         "max_g": 120
+        },
+        {
+         "food": "iogurte natural",
+         "role": "carb",
+         "step_g": 170,
+         "min_g": 170,
+         "max_g": 170
+        },
+        {
+         "food": "morango",
+         "role": "fruit",
+         "min_g": 120,
+         "max_g": 120,
+         "step_g": 120
+        }
+       ],
+       [
+        {
+         "food": "ovo de galinha inteiro cozido",
+         "role": "protein",
+         "step_g": 50,
+         "min_g": 50,
+         "max_g": 100
+        },
+        {
+         "food": "ricota",
+         "role": "protein",
+         "step_g": 30,
+         "min_g": 30,
+         "max_g": 60
+        },
+        {
+         "food": "tapioca",
+         "role": "carb",
+         "step_g": 20,
+         "min_g": 40,
+         "max_g": 80
+        },
+        {
+         "food": "laranja",
+         "role": "fruit",
+         "min_g": 130,
+         "max_g": 130,
+         "step_g": 130
+        }
+       ]
+      ]
+     },
+     {
+      "id": "almoco",
+      "target": {
+       "kcal": 390.0,
+       "protein_g": 47.5,
+       "carb_g": 12.9,
+       "fat_g": 16.5
+      },
+      "options": [
+       [
+        {
+         "food": "peito de frango grelhado",
+         "role": "protein",
+         "step_g": 100,
+         "min_g": 100,
+         "max_g": 200
+        },
+        {
+         "food": "arroz cozido",
+         "role": "carb",
+         "step_g": 25,
+         "min_g": 50,
+         "max_g": 150
+        },
+        {
+         "food": "brócolis cozido",
+         "role": "veg",
+         "step_g": 30,
+         "min_g": 60,
+         "max_g": 150
+        },
+        {
+         "food": "azeite",
+         "role": "fat",
+         "step_g": 10,
+         "min_g": 0,
+         "max_g": 10
+        },
+        {
+         "food": "salada à vontade",
+         "role": "free"
+        }
+       ],
+       [
+        {
+         "food": "merluza assada",
+         "role": "protein",
+         "step_g": 100,
+         "min_g": 100,
+         "max_g": 200
+        },
+        {
+         "food": "batata doce cozida",
+         "role": "carb",
+         "step_g": 50,
+         "min_g": 100,
+         "max_g": 200
+        },
+        {
+         "food": "abobrinha cozida",
+         "role": "veg",
+         "step_g": 25,
+         "min_g": 50,
+         "max_g": 150
+        },
+        {
+         "food": "azeite",
+         "role": "fat",
+         "step_g": 10,
+         "min_g": 0,
+         "max_g": 10
+        },
+        {
+         "food": "salada à vontade",
+         "role": "free"
+        }
+       ],
+       [
+        {
+         "food": "sardinha assada",
+         "role": "protein",
+         "step_g": 50,
+         "min_g": 100,
+         "max_g": 200
+        },
+        {
+         "food": "mandioca cozida",
+         "role": "carb",
+         "step_g": 100,
+         "min_g": 100,
+         "max_g": 200
+        },
+        {
+         "food": "vagem cozida",
+         "role": "veg",
+         "step_g": 20,
+         "min_g": 40,
+         "max_g": 120
+        },
+        {
+         "food": "azeite",
+         "role": "fat",
+         "step_g": 10,
+         "min_g": 0,
+         "max_g": 10
+        },
+        {
+         "food": "salada à vontade",
+         "role": "free"
+        }
+       ]
+      ]
+     },
+     {
+      "id": "lanche",
+      "target": {
+       "kcal": 195.0,
+       "protein_g": 15.0,
+       "carb_g": 15.2,
+       "fat_g": 8.2
+      },
+      "options": [
+       [
+        {
+         "food": "peito de frango desfiado",
+         "role": "protein",
+         "step_g": 50,
+         "min_g": 50,
+         "max_g": 150
+        },
+        {
+         "food": "pão de forma",
+         "role": "carb",
+         "step_g": 25,
+         "min_g": 50,
+         "max_g": 100
+        },
+        {
+         "food": "melancia",
+         "role": "fruit",
+         "min_g": 200,
+         "max_g": 200,
+         "step_g": 200
+        }
+       ],
+       [
+        {
+         "food": "ovo de galinha inteiro cozido",
+         "role": "protein",
+         "step_g": 50,
+         "min_g": 50,
+         "max_g": 100
+        },
+        {
+         "food": "tapioca",
+         "role": "carb",
+         "step_g": 20,
+         "min_g": 40,
+         "max_g": 80
+        },
+        {
+         "food": "abacaxi",
+         "role": "fruit",
+         "min_g": 80,
+         "max_g": 80,
+         "step_g": 80
+        }
+       ],
+       [
+        {
+         "food": "iogurte natural",
+         "role": "protein",
+         "step_g": 170,
+         "min_g": 170,
+         "max_g": 170
+        },
+        {
+         "food": "aveia",
+         "role": "carb",
+         "step_g": 15,
+         "min_g": 15,
+         "max_g": 30
+        },
+        {
+         "food": "tangerina",
+         "role": "fruit",
+         "min_g": 100,
+         "max_g": 100,
+         "step_g": 100
+        }
+       ]
+      ]
+     },
+     {
+      "id": "jantar",
+      "target": {
+       "kcal": 390.0,
+       "protein_g": 47.5,
+       "carb_g": 12.9,
+       "fat_g": 16.5
+      },
+      "options": [
+       [
+        {
+         "food": "atum em conserva",
+         "role": "protein",
+         "step_g": 20,
+         "min_g": 60,
+         "max_g": 120
+        },
+        {
+         "food": "arroz cozido",
+         "role": "carb",
+         "step_g": 25,
+         "min_g": 50,
+         "max_g": 150
+        },
+        {
+         "food": "couve-flor cozida",
+         "role": "veg",
+         "step_g": 30,
+         "min_g": 30
+        },
+        {
+         "food": "azeite",
+         "role": "fat",
+         "step_g": 10,
+         "min_g": 0,
+         "max_g": 10
+        },
+        {
+         "food": "salada à vontade",
+         "role": "free"
+        }
+       ],
+       [
+        {
+         "food": "peito de frango desfiado",
+         "role": "protein",
+         "step_g": 50,
+         "min_g": 50,
+         "max_g": 150
+        },
+        {
+         "food": "batata inglesa cozida",
+         "role": "carb",
+         "step_g": 140,
+         "min_g": 140,
+         "max_g": 280
+        },
+        {
+         "food": "chuchu cozido",
+         "role": "veg",
+         "step_g": 25,
+         "min_g": 25
+        },
+        {
+         "food": "azeite",
+         "role": "fat",
+         "step_g": 10,
+         "min_g": 0,
+         "max_g": 10
+        },
+        {
+         "food": "salada à vontade",
+         "role": "free"
+        }
+       ],
+       [
+        {
+         "food": "patinho grelhado",
+         "role": "protein",
+         "step_g": 100,
+         "min_g": 100,
+         "max_g": 200
+        },
+        {
+         "food": "pão de forma",
+         "role": "carb",
+         "step_g": 25,
+         "min_g": 50,
+         "max_g": 100
+        },
+        {
+         "food": "azeite",
+         "role": "fat",
+         "step_g": 10,
+         "min_g": 0,
+         "max_g": 10
+        },
+        {
+         "food": "alface",
+         "role": "free"
+        },
+        {
+         "food": "tomate",
+         "role": "free"
+        },
+        {
+         "food": "salada à vontade",
+         "role": "free"
+        }
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "pessoa": "pessoa_17",
+   "usa_caneta": false,
+   "input": {
+    "day_target": {
+     "kcal": 1533,
+     "protein_g": 125,
+     "sweet_reserve": {
+      "kcal": 73,
+      "carb_g": 9.1,
+      "fat_g": 4.1
+     },
+     "tolerance": {
+      "kcal_pct": 5,
+      "protein_min_pct": 0,
+      "protein_max_pct": 10
+     }
+    },
+    "meals": [
+     {
+      "id": "cafe",
+      "target": {
+       "kcal": 292.0,
+       "protein_g": 20.0,
+       "carb_g": 25.3,
+       "fat_g": 12.3
+      },
+      "options": [
+       [
+        {
+         "food": "ovo de galinha inteiro cozido",
+         "role": "protein",
+         "step_g": 50,
+         "min_g": 50,
+         "max_g": 100
+        },
+        {
+         "food": "ricota",
+         "role": "protein",
+         "step_g": 30,
+         "min_g": 30,
+         "max_g": 60
+        },
+        {
+         "food": "pão francês",
+         "role": "carb",
+         "step_g": 50,
+         "min_g": 50,
+         "max_g": 100
+        },
+        {
+         "food": "morango",
+         "role": "fruit",
+         "min_g": 120,
+         "max_g": 120,
+         "step_g": 120
+        }
+       ],
+       [
+        {
+         "food": "ovo de galinha inteiro cozido",
+         "role": "protein",
+         "step_g": 50,
+         "min_g": 50,
+         "max_g": 100
+        },
+        {
+         "food": "cuscuz de milho cozido",
+         "role": "carb",
+         "step_g": 80,
+         "min_g": 80,
+         "max_g": 160
+        },
+        {
+         "food": "melão",
+         "role": "fruit",
+         "min_g": 100,
+         "max_g": 100,
+         "step_g": 100
+        }
+       ],
+       [
+        {
+         "food": "iogurte natural",
+         "role": "protein",
+         "step_g": 170,
+         "min_g": 170,
+         "max_g": 170
+        },
+        {
+         "food": "aveia",
+         "role": "carb",
+         "step_g": 15,
+         "min_g": 15,
+         "max_g": 30
+        },
+        {
+         "food": "laranja",
+         "role": "fruit",
+         "min_g": 130,
+         "max_g": 130,
+         "step_g": 130
+        }
+       ]
+      ]
+     },
+     {
+      "id": "almoco",
+      "target": {
+       "kcal": 401.5,
+       "protein_g": 41.0,
+       "carb_g": 21.2,
+       "fat_g": 17.0
+      },
+      "options": [
+       [
+        {
+         "food": "peito de frango grelhado",
+         "role": "protein",
+         "step_g": 100,
+         "min_g": 100,
+         "max_g": 200
+        },
+        {
+         "food": "arroz cozido",
+         "role": "carb",
+         "step_g": 25,
+         "min_g": 50,
+         "max_g": 150
+        },
+        {
+         "food": "feijão carioca cozido",
+         "role": "carb",
+         "step_g": 65,
+         "min_g": 65,
+         "max_g": 195
+        },
+        {
+         "food": "brócolis cozido",
+         "role": "veg",
+         "step_g": 30,
+         "min_g": 60,
+         "max_g": 150
+        },
+        {
+         "food": "azeite",
+         "role": "fat",
+         "step_g": 10,
+         "min_g": 0,
+         "max_g": 10
+        },
+        {
+         "food": "salada à vontade",
+         "role": "free"
+        }
+       ],
+       [
+        {
+         "food": "merluza assada",
+         "role": "protein",
+         "step_g": 100,
+         "min_g": 100,
+         "max_g": 200
+        },
+        {
+         "food": "batata inglesa cozida",
+         "role": "carb",
+         "step_g": 140,
+         "min_g": 140,
+         "max_g": 280
+        },
+        {
+         "food": "cenoura cozida",
+         "role": "veg",
+         "step_g": 25,
+         "min_g": 25
+        },
+        {
+         "food": "azeite",
+         "role": "fat",
+         "step_g": 10,
+         "min_g": 0,
+         "max_g": 10
+        },
+        {
+         "food": "salada à vontade",
+         "role": "free"
+        }
+       ],
+       [
+        {
+         "food": "atum em conserva",
+         "role": "protein",
+         "step_g": 20,
+         "min_g": 60,
+         "max_g": 120
+        },
+        {
+         "food": "mandioca cozida",
+         "role": "carb",
+         "step_g": 100,
+         "min_g": 100,
+         "max_g": 200
+        },
+        {
+         "food": "vagem cozida",
+         "role": "veg",
+         "step_g": 20,
+         "min_g": 40,
+         "max_g": 120
+        },
+        {
+         "food": "azeite",
+         "role": "fat",
+         "step_g": 10,
+         "min_g": 0,
+         "max_g": 10
+        },
+        {
+         "food": "salada à vontade",
+         "role": "free"
+        }
+       ]
+      ]
+     },
+     {
+      "id": "lanche",
+      "target": {
+       "kcal": 219.0,
+       "protein_g": 15.0,
+       "carb_g": 18.9,
+       "fat_g": 9.2
+      },
+      "options": [
+       [
+        {
+         "food": "peito de frango desfiado",
+         "role": "protein",
+         "step_g": 50,
+         "min_g": 50,
+         "max_g": 150
+        },
+        {
+         "food": "pão de forma",
+         "role": "carb",
+         "step_g": 25,
+         "min_g": 50,
+         "max_g": 100
+        },
+        {
+         "food": "laranja",
+         "role": "fruit",
+         "min_g": 130,
+         "max_g": 130,
+         "step_g": 130
+        }
+       ],
+       [
+        {
+         "food": "iogurte natural",
+         "role": "protein",
+         "step_g": 170,
+         "min_g": 170,
+         "max_g": 170
+        },
+        {
+         "food": "aveia",
+         "role": "carb",
+         "step_g": 15,
+         "min_g": 15,
+         "max_g": 30
+        },
+        {
+         "food": "morango",
+         "role": "fruit",
+         "min_g": 120,
+         "max_g": 120,
+         "step_g": 120
+        }
+       ],
+       [
+        {
+         "food": "ovo de galinha inteiro cozido",
+         "role": "protein",
+         "step_g": 50,
+         "min_g": 50,
+         "max_g": 100
+        },
+        {
+         "food": "tapioca",
+         "role": "carb",
+         "step_g": 20,
+         "min_g": 40,
+         "max_g": 80
+        },
+        {
+         "food": "melancia",
+         "role": "fruit",
+         "min_g": 200,
+         "max_g": 200,
+         "step_g": 200
+        }
+       ]
+      ]
+     },
+     {
+      "id": "jantar",
+      "target": {
+       "kcal": 401.5,
+       "protein_g": 41.0,
+       "carb_g": 21.2,
+       "fat_g": 17.0
+      },
+      "options": [
+       [
+        {
+         "food": "sardinha assada",
+         "role": "protein",
+         "step_g": 50,
+         "min_g": 100,
+         "max_g": 200
+        },
+        {
+         "food": "arroz cozido",
+         "role": "carb",
+         "step_g": 25,
+         "min_g": 50,
+         "max_g": 150
+        },
+        {
+         "food": "feijão carioca cozido",
+         "role": "carb",
+         "step_g": 65,
+         "min_g": 65,
+         "max_g": 195
+        },
+        {
+         "food": "abobrinha cozida",
+         "role": "veg",
+         "step_g": 25,
+         "min_g": 50,
+         "max_g": 150
+        },
+        {
+         "food": "azeite",
+         "role": "fat",
+         "step_g": 10,
+         "min_g": 0,
+         "max_g": 10
+        },
+        {
+         "food": "salada à vontade",
+         "role": "free"
+        }
+       ],
+       [
+        {
+         "food": "peito de frango grelhado",
+         "role": "protein",
+         "step_g": 100,
+         "min_g": 100,
+         "max_g": 200
+        },
+        {
+         "food": "macarrão cozido",
+         "role": "carb",
+         "step_g": 70,
+         "min_g": 70,
+         "max_g": 210
+        },
+        {
+         "food": "azeite",
+         "role": "fat",
+         "step_g": 10,
+         "min_g": 0,
+         "max_g": 10
+        },
+        {
+         "food": "salada à vontade",
+         "role": "free"
+        }
+       ],
+       [
+        {
+         "food": "patinho grelhado",
+         "role": "protein",
+         "step_g": 100,
+         "min_g": 100,
+         "max_g": 200
+        },
+        {
+         "food": "pão de forma",
+         "role": "carb",
+         "step_g": 25,
+         "min_g": 50,
+         "max_g": 100
+        },
+        {
+         "food": "azeite",
+         "role": "fat",
+         "step_g": 10,
+         "min_g": 0,
+         "max_g": 10
+        },
+        {
+         "food": "salada à vontade",
+         "role": "free"
+        },
+        {
+         "food": "alface",
+         "role": "free"
+        },
+        {
+         "food": "tomate",
+         "role": "free"
+        }
+       ]
+      ]
+     },
+     {
+      "id": "ceia",
+      "target": {
+       "kcal": 146.0,
+       "protein_g": 8.0,
+       "carb_g": 14.6,
+       "fat_g": 6.2
+      },
+      "options": [
+       [
+        {
+         "food": "iogurte natural",
+         "role": "protein",
+         "step_g": 170,
+         "min_g": 170,
+         "max_g": 170
+        },
+        {
+         "food": "morango",
+         "role": "fruit",
+         "min_g": 120,
+         "max_g": 120,
+         "step_g": 120
+        }
+       ],
+       [
+        {
+         "food": "ovo de galinha inteiro cozido",
+         "role": "protein",
+         "step_g": 50,
+         "min_g": 50,
+         "max_g": 100
+        },
+        {
+         "food": "melancia",
+         "role": "fruit",
+         "min_g": 200,
+         "max_g": 200,
+         "step_g": 200
+        }
+       ],
+       [
+        {
+         "food": "queijo cottage",
+         "role": "protein",
+         "step_g": 30,
+         "min_g": 60,
+         "max_g": 120
+        },
+        {
+         "food": "iogurte natural",
+         "role": "carb",
+         "step_g": 170,
+         "min_g": 170,
+         "max_g": 170
+        },
+        {
+         "food": "melão",
+         "role": "fruit",
+         "min_g": 100,
+         "max_g": 100,
+         "step_g": 100
+        }
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "pessoa": "pessoa_18",
+   "usa_caneta": false,
+   "input": {
+    "day_target": {
+     "kcal": 1755,
+     "protein_g": 130,
+     "sweet_reserve": {
+      "kcal": 65,
+      "carb_g": 8.1,
+      "fat_g": 3.6
+     },
+     "tolerance": {
+      "kcal_pct": 5,
+      "protein_min_pct": 0,
+      "protein_max_pct": 10
+     }
+    },
+    "meals": [
+     {
+      "id": "cafe",
+      "target": {
+       "kcal": 422.5,
+       "protein_g": 20.0,
+       "carb_g": 54.8,
+       "fat_g": 13.7
+      },
+      "options": [
+       [
+        {
+         "food": "ovo de galinha inteiro cozido",
+         "role": "protein",
+         "step_g": 50,
+         "min_g": 50,
+         "max_g": 100
+        },
+        {
+         "food": "queijo minas frescal",
+         "role": "protein",
+         "step_g": 30,
+         "min_g": 30,
+         "max_g": 90
+        },
+        {
+         "food": "pão de forma",
+         "role": "carb",
+         "step_g": 25,
+         "min_g": 25,
+         "max_g": 100
+        },
+        {
+         "food": "maçã",
+         "role": "fruit",
+         "min_g": 130,
+         "max_g": 130,
+         "step_g": 130
+        }
+       ],
+       [
+        {
+         "food": "queijo cottage",
+         "role": "protein",
+         "step_g": 30,
+         "min_g": 60,
+         "max_g": 120
+        },
+        {
+         "food": "iogurte natural",
+         "role": "carb",
+         "step_g": 170,
+         "min_g": 170,
+         "max_g": 170
+        },
+        {
+         "food": "aveia",
+         "role": "carb",
+         "step_g": 15,
+         "min_g": 15,
+         "max_g": 30
+        },
+        {
+         "food": "banana nanica",
+         "role": "fruit",
+         "min_g": 70,
+         "max_g": 70,
+         "step_g": 70
+        }
+       ],
+       [
+        {
+         "food": "ovo de galinha inteiro cozido",
+         "role": "protein",
+         "step_g": 50,
+         "min_g": 50,
+         "max_g": 100
+        },
+        {
+         "food": "ricota",
+         "role": "protein",
+         "step_g": 30,
+         "min_g": 30,
+         "max_g": 60
+        },
+        {
+         "food": "tapioca",
+         "role": "carb",
+         "step_g": 20,
+         "min_g": 40,
+         "max_g": 80
+        },
+        {
+         "food": "laranja",
+         "role": "fruit",
+         "min_g": 130,
+         "max_g": 130,
+         "step_g": 130
+        }
+       ]
+      ]
+     },
+     {
+      "id": "almoco",
+      "target": {
+       "kcal": 507.0,
+       "protein_g": 47.5,
+       "carb_g": 42.2,
+       "fat_g": 16.5
+      },
+      "options": [
+       [
+        {
+         "food": "peito de frango grelhado",
+         "role": "protein",
+         "step_g": 100,
+         "min_g": 100,
+         "max_g": 200
+        },
+        {
+         "food": "arroz cozido",
+         "role": "carb",
+         "step_g": 25,
+         "min_g": 50,
+         "max_g": 150
+        },
+        {
+         "food": "feijão carioca cozido",
+         "role": "carb",
+         "step_g": 65,
+         "min_g": 65,
+         "max_g": 195
+        },
+        {
+         "food": "brócolis cozido",
+         "role": "veg",
+         "step_g": 30,
+         "min_g": 60,
+         "max_g": 150
+        },
+        {
+         "food": "azeite",
+         "role": "fat",
+         "step_g": 10,
+         "min_g": 0,
+         "max_g": 10
+        },
+        {
+         "food": "salada à vontade",
+         "role": "free"
+        }
+       ],
+       [
+        {
+         "food": "merluza assada",
+         "role": "protein",
+         "step_g": 100,
+         "min_g": 100,
+         "max_g": 200
+        },
+        {
+         "food": "batata doce cozida",
+         "role": "carb",
+         "step_g": 50,
+         "min_g": 100,
+         "max_g": 200
+        },
+        {
+         "food": "abobrinha cozida",
+         "role": "veg",
+         "step_g": 25,
+         "min_g": 50,
+         "max_g": 150
+        },
+        {
+         "food": "azeite",
+         "role": "fat",
+         "step_g": 10,
+         "min_g": 0,
+         "max_g": 10
+        },
+        {
+         "food": "salada à vontade",
+         "role": "free"
+        }
+       ],
+       [
+        {
+         "food": "atum em conserva",
+         "role": "protein",
+         "step_g": 20,
+         "min_g": 60,
+         "max_g": 120
+        },
+        {
+         "food": "mandioca cozida",
+         "role": "carb",
+         "step_g": 100,
+         "min_g": 100,
+         "max_g": 200
+        },
+        {
+         "food": "vagem cozida",
+         "role": "veg",
+         "step_g": 20,
+         "min_g": 40,
+         "max_g": 120
+        },
+        {
+         "food": "azeite",
+         "role": "fat",
+         "step_g": 10,
+         "min_g": 0,
+         "max_g": 10
+        },
+        {
+         "food": "salada à vontade",
+         "role": "free"
+        }
+       ]
+      ]
+     },
+     {
+      "id": "lanche",
+      "target": {
+       "kcal": 253.5,
+       "protein_g": 15.0,
+       "carb_g": 29.8,
+       "fat_g": 8.2
+      },
+      "options": [
+       [
+        {
+         "food": "peito de frango desfiado",
+         "role": "protein",
+         "step_g": 50,
+         "min_g": 50,
+         "max_g": 150
+        },
+        {
+         "food": "pão francês",
+         "role": "carb",
+         "step_g": 50,
+         "min_g": 50,
+         "max_g": 100
+        },
+        {
+         "food": "tangerina",
+         "role": "fruit",
+         "min_g": 100,
+         "max_g": 100,
+         "step_g": 100
+        }
+       ],
+       [
+        {
+         "food": "ovo de galinha inteiro cozido",
+         "role": "protein",
+         "step_g": 50,
+         "min_g": 50,
+         "max_g": 100
+        },
+        {
+         "food": "cuscuz de milho cozido",
+         "role": "carb",
+         "step_g": 80,
+         "min_g": 80,
+         "max_g": 160
+        },
+        {
+         "food": "melancia",
+         "role": "fruit",
+         "min_g": 200,
+         "max_g": 200,
+         "step_g": 200
+        }
+       ],
+       [
+        {
+         "food": "iogurte natural",
+         "role": "protein",
+         "step_g": 170,
+         "min_g": 170,
+         "max_g": 170
+        },
+        {
+         "food": "aveia",
+         "role": "carb",
+         "step_g": 15,
+         "min_g": 15,
+         "max_g": 30
+        },
+        {
+         "food": "morango",
+         "role": "fruit",
+         "min_g": 120,
+         "max_g": 120,
+         "step_g": 120
+        }
+       ]
+      ]
+     },
+     {
+      "id": "jantar",
+      "target": {
+       "kcal": 507.0,
+       "protein_g": 47.5,
+       "carb_g": 42.2,
+       "fat_g": 16.5
+      },
+      "options": [
+       [
+        {
+         "food": "sardinha assada",
+         "role": "protein",
+         "step_g": 50,
+         "min_g": 100,
+         "max_g": 200
+        },
+        {
+         "food": "arroz cozido",
+         "role": "carb",
+         "step_g": 25,
+         "min_g": 50,
+         "max_g": 150
+        },
+        {
+         "food": "feijão carioca cozido",
+         "role": "carb",
+         "step_g": 65,
+         "min_g": 65,
+         "max_g": 195
+        },
+        {
+         "food": "couve-flor cozida",
+         "role": "veg",
+         "step_g": 30,
+         "min_g": 30
+        },
+        {
+         "food": "azeite",
+         "role": "fat",
+         "step_g": 10,
+         "min_g": 0,
+         "max_g": 10
+        },
+        {
+         "food": "salada à vontade",
+         "role": "free"
+        }
+       ],
+       [
+        {
+         "food": "peito de frango desfiado",
+         "role": "protein",
+         "step_g": 50,
+         "min_g": 50,
+         "max_g": 150
+        },
+        {
+         "food": "batata inglesa cozida",
+         "role": "carb",
+         "step_g": 140,
+         "min_g": 140,
+         "max_g": 280
+        },
+        {
+         "food": "chuchu cozido",
+         "role": "veg",
+         "step_g": 25,
+         "min_g": 25
+        },
+        {
+         "food": "azeite",
+         "role": "fat",
+         "step_g": 10,
+         "min_g": 0,
+         "max_g": 10
+        },
+        {
+         "food": "salada à vontade",
+         "role": "free"
+        }
+       ],
+       [
+        {
+         "food": "patinho grelhado",
+         "role": "protein",
+         "step_g": 100,
+         "min_g": 100,
+         "max_g": 200
+        },
+        {
+         "food": "pão de forma",
+         "role": "carb",
+         "step_g": 25,
+         "min_g": 50,
+         "max_g": 100
+        },
+        {
+         "food": "azeite",
+         "role": "fat",
+         "step_g": 10,
+         "min_g": 0,
+         "max_g": 10
+        },
+        {
+         "food": "alface",
+         "role": "free"
+        },
+        {
+         "food": "tomate",
+         "role": "free"
+        },
+        {
+         "food": "salada à vontade",
+         "role": "free"
+        }
+       ]
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

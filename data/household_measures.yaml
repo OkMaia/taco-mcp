@@ -284,11 +284,29 @@
   unit_plural: "colheres de sopa"
   grams_per_unit: 10.0
 
-- food_id: 457
+- food_id: 459
   description: "Leite, de vaca, integral, pó"
   unit: "colher de sopa"
   unit_plural: "colheres de sopa"
   grams_per_unit: 10.0
+
+- food_id: 458
+  description: "Leite, de vaca, integral (líquido)"
+  unit: "copo de 200 ml"
+  unit_plural: "copos de 200 ml"
+  grams_per_unit: 200.0
+
+- food_id: 468
+  description: "Queijo, requeijão, cremoso"
+  unit: "colher de sopa"
+  unit_plural: "colheres de sopa"
+  grams_per_unit: 30.0
+
+- food_id: 100200
+  description: "Queijo cottage"
+  unit: "colher de sopa"
+  unit_plural: "colheres de sopa"
+  grams_per_unit: 30.0
 
 # --- Cuscuz, Aveia e Outros Cereais ---
 - food_id: 533
@@ -405,20 +423,8 @@
   grams_per_unit: 120.0
 
 # --- Suplementos ---
-- food_id: 104
-  description: "Whey protein concentrado (média de marcas)"
-  unit: "dose"
-  unit_plural: "doses"
-  grams_per_unit: 30.0
-
 - food_id: 100104
   description: "Whey protein concentrado (média de marcas)"
-  unit: "dose"
-  unit_plural: "doses"
-  grams_per_unit: 30.0
-
-- food_id: 105
-  description: "Whey protein isolado (média de marcas)"
   unit: "dose"
   unit_plural: "doses"
   grams_per_unit: 30.0
@@ -429,20 +435,8 @@
   unit_plural: "doses"
   grams_per_unit: 30.0
 
-- food_id: 106
-  description: "Whey protein concentrado Growth"
-  unit: "dose"
-  unit_plural: "doses"
-  grams_per_unit: 30.0
-
 - food_id: 100106
   description: "Whey protein concentrado Growth"
-  unit: "dose"
-  unit_plural: "doses"
-  grams_per_unit: 30.0
-
-- food_id: 107
-  description: "Whey protein concentrado Max Titanium"
   unit: "dose"
   unit_plural: "doses"
   grams_per_unit: 30.0
@@ -453,20 +447,8 @@
   unit_plural: "doses"
   grams_per_unit: 30.0
 
-- food_id: 108
-  description: "Whey protein concentrado Dux"
-  unit: "dose"
-  unit_plural: "doses"
-  grams_per_unit: 30.0
-
 - food_id: 100108
   description: "Whey protein concentrado Dux"
-  unit: "dose"
-  unit_plural: "doses"
-  grams_per_unit: 30.0
-
-- food_id: 109
-  description: "Whey protein concentrado Integralmédica"
   unit: "dose"
   unit_plural: "doses"
   grams_per_unit: 30.0
@@ -477,20 +459,8 @@
   unit_plural: "doses"
   grams_per_unit: 30.0
 
-- food_id: 110
-  description: "Whey protein concentrado Black Skull"
-  unit: "dose"
-  unit_plural: "doses"
-  grams_per_unit: 30.0
-
 - food_id: 100110
   description: "Whey protein concentrado Black Skull"
-  unit: "dose"
-  unit_plural: "doses"
-  grams_per_unit: 30.0
-
-- food_id: 111
-  description: "Whey protein Optimum Nutrition Gold Standard"
   unit: "dose"
   unit_plural: "doses"
   grams_per_unit: 30.0
@@ -501,20 +471,8 @@
   unit_plural: "doses"
   grams_per_unit: 30.0
 
-- food_id: 112
-  description: "Whey protein isolado Growth"
-  unit: "dose"
-  unit_plural: "doses"
-  grams_per_unit: 30.0
-
 - food_id: 100112
   description: "Whey protein isolado Growth"
-  unit: "dose"
-  unit_plural: "doses"
-  grams_per_unit: 30.0
-
-- food_id: 113
-  description: "Whey protein isolado Max Titanium"
   unit: "dose"
   unit_plural: "doses"
   grams_per_unit: 30.0
@@ -525,20 +483,8 @@
   unit_plural: "doses"
   grams_per_unit: 30.0
 
-- food_id: 114
-  description: "Whey protein isolado Dux"
-  unit: "dose"
-  unit_plural: "doses"
-  grams_per_unit: 30.0
-
 - food_id: 100114
   description: "Whey protein isolado Dux"
-  unit: "dose"
-  unit_plural: "doses"
-  grams_per_unit: 30.0
-
-- food_id: 115
-  description: "Whey protein isolado Integralmédica"
   unit: "dose"
   unit_plural: "doses"
   grams_per_unit: 30.0
@@ -549,20 +495,8 @@
   unit_plural: "doses"
   grams_per_unit: 30.0
 
-- food_id: 116
-  description: "Whey protein isolado Probiótica"
-  unit: "dose"
-  unit_plural: "doses"
-  grams_per_unit: 30.0
-
 - food_id: 100116
   description: "Whey protein isolado Probiótica"
-  unit: "dose"
-  unit_plural: "doses"
-  grams_per_unit: 30.0
-
-- food_id: 117
-  description: "Whey protein isolado Optimum Nutrition Gold Standard"
   unit: "dose"
   unit_plural: "doses"
   grams_per_unit: 30.0
@@ -573,4 +507,41 @@
   unit_plural: "doses"
   grams_per_unit: 30.0
 
+# --- Oleaginosas ---
+- food_id: 589
+  description: "Castanha-do-Brasil (castanha-do-pará), crua"
+  unit: "unidade"
+  unit_plural: "unidades"
+  grams_per_unit: 5.0
 
+# --- Legumes cozidos usados no almoço e no jantar (fit_day) ---
+- food_id: 109
+  description: "Cenoura, cozida"
+  unit: "colher de sopa"
+  unit_plural: "colheres de sopa"
+  grams_per_unit: 25.0
+
+- food_id: 112
+  description: "Chuchu, cozido"
+  unit: "colher de sopa"
+  unit_plural: "colheres de sopa"
+  grams_per_unit: 25.0
+
+- food_id: 118
+  description: "Couve-flor, cozida"
+  unit: "ramo"
+  unit_plural: "ramos"
+  grams_per_unit: 30.0
+
+# --- Outros ---
+- food_id: 207
+  description: "Kiwi, cru"
+  unit: "unidade média"
+  unit_plural: "unidades médias"
+  grams_per_unit: 75.0
+
+- food_id: 371
+  description: "Carne, bovina, músculo, sem gordura, cozido"
+  unit: "porção"
+  unit_plural: "porções"
+  grams_per_unit: 100.0

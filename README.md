@@ -95,6 +95,7 @@ As ferramentas aparecerão como:
 - `mcp_taco_calculate_macros` - Calcular macros por grama
 - `mcp_taco_calculate_meal_macros` - Calcular refeição completa
 - `mcp_taco_fit_meals` - Ajustar porções de refeições em lote de forma determinística
+- `mcp_taco_fit_day` - Ajustar o dia inteiro (até 3 dias), fechando calorias e proteína do dia
 - `mcp_taco_add_custom_food` - Adicionar alimento customizado
 - `mcp_taco_list_custom_foods` - Listar customizados
 - `mcp_taco_delete_custom_food` - Remover customizado
@@ -136,6 +137,7 @@ TACO:
 - `calculate_macros`
 - `calculate_meal_macros`
 - `fit_meals`
+- `fit_day`
 
 O transporte local `stdio` continua oferecendo também as ferramentas de
 alimentos customizados.
@@ -482,6 +484,16 @@ Calcula as porções em gramas e medidas caseiras para uma ou várias opções d
 - `totals`: recalculados a partir da base TACO sobre as gramas finais arredondadas.
 - `household`: porção em medida caseira legível (inteiro para $\ge 3$, meio para $< 3$; meio vira `"1/2 unidade"` no singular; 1 no singular; 2 ou mais no plural; note `"≈"` quando arredondar).
 - `feasible: false`: caso os macros fiquem fora da tolerância ou alimento não seja encontrado, trazendo `message` explicativa e sugestões acionáveis para o usuário/agente ajustar os itens ou metas.
+
+#### `fit_day` - Ajustar o Dia Inteiro (Determinístico)
+
+A `fit_meals` ajusta cada refeição sozinha; com medidas caseiras inteiras, os erros se somam no dia. A `fit_day` recebe o dia todo e fecha **calorias e proteína do dia** por programação dinâmica nas refeições, só com quantidades inteiras de medida caseira.
+
+- **Dia N = opção N** de cada refeição (até 3 opções → 3 dias).
+- **Entrada:** `day_target` (`kcal`, `protein_g`, `sweet_reserve` {`kcal`, `carb_g`, `fat_g`}, `tolerance` {`kcal_pct`: 5, `protein_min_pct`: 0, `protein_max_pct`: 10}), `meal_kcal_cap` (padrão 650), `max_eggs_per_day` (padrão 2) e `meals`: `[{id, target: {kcal, protein_g}, options: [[itens], [itens], [itens]]}]`, com itens no formato da `fit_meals` (`food`, `role`, `step_g`, `min_g`, `max_g`).
+- **Preferências:** cada refeição perto da sua meta de referência, carboidrato parecido entre os dias e nenhuma refeição acima do teto.
+- **Segunda rodada automática:** se o dia não fecha, tenta de novo com margem extra (carboidrato +2 medidas, proteína +1 medida); itens acima do `max_g` pedido saem com `above_max: true`.
+- **Saída compacta:** por dia, `ok`, `round`, totais (com a reserva do doce), `kcal_dev_pct` e, quando não fecha, `tip` com o alimento a trocar; por refeição, totais e itens com `g` e `measure`.
 
 #### Medidas Caseiras e Auditoria
 

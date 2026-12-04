@@ -65,6 +65,8 @@ mandioca: 129
 mandioca cozida: 129
 aipim: 129
 macaxeira: 129
+macaxeira cozida: 129
+aipim cozido: 129
 
 # Feijão
 feijão: 561
@@ -122,6 +124,16 @@ grão de bico cru: 575
 # Laticínios
 leite desnatado po: 456
 leite em po desnatado: 456
+leite integral: 458
+leite de vaca integral: 458
+leite integral liquido: 458
+leite integral líquido: 458
+queijo cottage: 100200
+cottage: 100200
+requeijao: 468
+requeijão: 468
+requeijao cremoso: 468
+requeijão cremoso: 468
 queijo minas: 461
 queijo minas frescal: 461
 queijo mozarela: 463
@@ -137,6 +149,10 @@ merluza: 301
 merluza assada: 301
 tilapia: 301
 tilápia: 301
+tilapia grelhada: 301
+tilápia grelhada: 301
+tilapia assada: 301
+tilápia assada: 301
 sardinha: 318
 sardinha assada: 318
 atum: 277
@@ -177,6 +193,19 @@ abobrinha: 70
 abobrinha cozida: 70
 abobrinha italiana: 70
 vagem: 162
+vagem cozida: 162
+cenoura cozida: 109
+chuchu cozido: 112
+couve-flor cozida: 118
+couve flor cozida: 118
+
+# Oleaginosas
+castanha do para: 589
+castanha do pará: 589
+castanha-do-pará: 589
+castanha-do-para: 589
+castanha do brasil: 589
+castanha-do-brasil: 589
 
 # Gorduras
 azeite: 260
