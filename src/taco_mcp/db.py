@@ -37,6 +37,15 @@ FOOD_OVERRIDES: dict[int, dict] = {
         "fat_g_per_100g": 0.0,
         "carbs_g_per_100g": 0.0,
     },
+    # TACO "Leite, de vaca, integral" (id 458) vem sem valores. Valores da USDA
+    # para leite integral 3,25% (FoodData Central 171265). Medida: copo de 200 ml.
+    458: {
+        "description": "Leite, de vaca, integral (líquido)",
+        "kcal_per_100g": 61.0,
+        "protein_g_per_100g": 3.2,
+        "fat_g_per_100g": 3.3,
+        "carbs_g_per_100g": 4.8,
+    },
 }
 
 
@@ -195,10 +204,9 @@ class TacoDB:
                 if sub_count == 0:
                     self._populate_substitution_groups_pg(cur)
 
-                cur.execute("SELECT COUNT(*) as c FROM custom_foods")
-                cust_count = cur.fetchone()["c"]
-                if cust_count == 0:
-                    self._seed_default_custom_foods_pg(cur)
+                # Insere os alimentos padrão que ainda faltarem (ON CONFLICT DO
+                # NOTHING): bancos já populados também recebem os novos.
+                self._seed_default_custom_foods_pg(cur)
 
                 for food_id, values in FOOD_OVERRIDES.items():
                     cur.execute(
@@ -697,6 +705,16 @@ class TacoDB:
                 347.0, 83.3, 0.0, 3.3, 0.0, 0.0,
                 "1 dose = 30 g. Marca: Optimum Nutrition Gold Standard. Estado: pó. Alérgenos: leite (pode conter soja).",
                 '["referência de marca", "marca:optimum nutrition", "leite", "pode conter soja"]',
+            ),
+            # Faixa 200+ reservada para alimentos padrão novos, longe dos ids que o
+            # MCP cria para alimentos próprios (sequência a partir de 118).
+            (
+                200,
+                "Queijo cottage",
+                "Leite e derivados",
+                98.0, 11.1, 4.3, 3.4, 0.0, 364.0,
+                "Queijo cottage cremoso (USDA FoodData Central 173417). 1 colher de sopa = 30 g. Alérgenos: leite.",
+                '["leite", "lactose"]',
             ),
         ]
 
