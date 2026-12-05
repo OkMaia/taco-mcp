@@ -1,6 +1,7 @@
 """Testes da ferramenta fit_day (ajuste do dia inteiro)."""
 
 import json
+import math
 import time
 from pathlib import Path
 
@@ -406,3 +407,33 @@ def test_regression_18_people(db):
     # Critério de aceite: pelo menos 43 de 54 dias na régua (kcal ±5%, proteína 0 a +10%).
     # Resultado no PR: 46/54 (protótipo validado: 45/54).
     assert ok >= 43
+
+
+# --- Margem de proteína para a tela (arredondamento para baixo) ------------
+
+def _protein_on_screen(day):
+    # O app mostra a proteína de cada refeição arredondada para baixo.
+    return sum(math.floor(m["protein_g"]) for m in day["meals"])
+
+
+def test_protein_aim_keeps_screen_total_at_target(db):
+    data = json.loads(FIXTURE.read_text())
+    ok_days = below = 0
+    for person in data["pessoas"]:
+        out = fit_day(db, person["input"])
+        target = person["input"]["day_target"]["protein_g"]
+        for day in out["days"]:
+            if day["ok"]:
+                ok_days += 1
+                below += _protein_on_screen(day) < target
+    assert ok_days >= 43
+    # Sem a margem eram 15 dias "ok" abaixo da meta na tela; com ela, no máximo 2.
+    assert below <= 2
+
+
+def test_protein_aim_can_be_disabled(db):
+    data = json.loads(FIXTURE.read_text())
+    inp = json.loads(json.dumps(data["pessoas"][0]["input"]))
+    inp["day_target"]["tolerance"] = {"protein_aim_g_per_meal": 0}
+    out = fit_day(db, inp)
+    assert len(out["days"]) == 3

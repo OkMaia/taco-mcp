@@ -36,6 +36,11 @@ from .fit_meals import (
 DEFAULT_MEAL_KCAL_CAP = 650.0
 DEFAULT_MAX_EGGS_PER_DAY = 2
 DEFAULT_TOLERANCE = {"kcal_pct": 5.0, "protein_min_pct": 0.0, "protein_max_pct": 10.0}
+# A tela do app mostra a proteína de cada refeição arredondada para baixo, e a soma
+# pode perder até ~1 g por refeição. Por isso a busca prefere ficar este tanto acima
+# do piso (preferência, não regra: o "ok" continua sendo a régua da tolerância).
+DEFAULT_PROTEIN_AIM_G_PER_MEAL = 1.0
+PROTEIN_AIM_WEIGHT = 3.0
 DEFAULT_CARB_SIMILARITY_PCT = 10.0
 MAX_DAYS = 3
 MAX_MEALS = 6
@@ -100,6 +105,8 @@ def _parse_day_target(arguments: dict[str, Any]) -> dict[str, float]:
     for key in tol:
         if tol_raw.get(key) is not None:
             tol[key] = float(tol_raw[key])
+    aim = tol_raw.get("protein_aim_g_per_meal")
+    tol["protein_aim_g_per_meal"] = DEFAULT_PROTEIN_AIM_G_PER_MEAL if aim is None else max(0.0, float(aim))
     return {
         "kcal": kcal,
         "protein_g": protein,
@@ -320,6 +327,9 @@ def _search_day(meal_cands: list[list[tuple]], dt: dict[str, float], max_eggs: i
 
     p_min = dt["protein_g"] * (1 + dt["protein_min_pct"] / 100.0)
     p_max = dt["protein_g"] * (1 + dt["protein_max_pct"] / 100.0)
+    # Alvo de proteína um pouco acima do piso (ver DEFAULT_PROTEIN_AIM_G_PER_MEAL),
+    # sem passar do teto.
+    p_aim = min(p_min + dt.get("protein_aim_g_per_meal", 0.0) * len(meal_cands), p_max)
     best = None
     for s, K, P, C, F, E, path in states.values():
         day_k = K + dt["sweet_kcal"]
@@ -334,6 +344,7 @@ def _search_day(meal_cands: list[list[tuple]], dt: dict[str, float], max_eggs: i
             + abs(dk)
             + max(0.0, p_min - P)
             + max(0.0, P - p_max)
+            + (max(0.0, p_aim - P) * PROTEIN_AIM_WEIGHT if ok else 0.0)
             + s * 5
             + carb_pen
         )
