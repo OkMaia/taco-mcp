@@ -504,6 +504,9 @@ def _meal_label(mid: str) -> str:
 
 # Proteína "magra" de referência (g de proteína por kcal), perto do frango grelhado.
 LEAN_P_PER_KCAL = 0.21
+# Proteína "fraca" (g de proteína por 100 g): tofu, iogurte. Abaixo disso,
+# a dica pede troca por fonte mais concentrada em vez de porção maior.
+WEAK_PROTEIN_G_PER_100G = 10.0
 MAIN_MEALS = ("almoco", "almoço", "jantar")
 
 
@@ -575,10 +578,24 @@ def _tip(dt, chosen, ok, dk, P) -> Optional[str]:
         if not tips:
             mx = at_max("protein")
             if mx:
-                t = f"falta proteína (~{falta:.0f} g): aumente o máximo de {where(mx[0])}"
+                # Nunca sugerir passar do máximo da tabela: porção exagerada
+                # (tofu 450 g, merluza 400 g) é pior que proteína um pouco abaixo.
+                weak = sorted(
+                    [x for x in mx if x[2]["p"] * 100 < WEAK_PROTEIN_G_PER_100G], key=lambda x: x[2]["p"]
+                )
                 x = fatty_protein()
-                if x is not None and x[1] is not mx[0][1]:
-                    t += f" ou troque {where(x)} por {_lean_swap(x[0]['id'], x[2])}"
+                if weak:
+                    t = (
+                        f"falta proteína (~{falta:.0f} g): troque {where(weak[0])} por uma proteína mais "
+                        "concentrada que a pessoa coma (frango, peixe, carne, ovo, queijo ou whey)"
+                    )
+                elif x is not None:
+                    t = f"falta proteína (~{falta:.0f} g): troque {where(x)} por {_lean_swap(x[0]['id'], x[2])}"
+                else:
+                    t = (
+                        f"falta proteína (~{falta:.0f} g) com as porções no máximo da tabela: "
+                        "mantenha o resultado, não aumente porções"
+                    )
                 tips.append(t)
             else:
                 t = swap_fatty(f"falta proteína (~{falta:.0f} g)")
@@ -628,7 +645,7 @@ def _tip(dt, chosen, ok, dk, P) -> Optional[str]:
         parts = []
         mx = at_max("carb")
         if mx:
-            parts.append(f"aumente o máximo de {where(mx[0])}")
+            parts.append(f"acrescente outro carboidrato na refeição de {where(mx[0])} (sem aumentar o máximo dele)")
         fruits = [x for x in used if x[1]["role"] == "fruit"]
         if fruits:
             parts.append(f"troque {where(fruits[0])} por pão ou outro carboidrato")
