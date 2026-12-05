@@ -500,3 +500,26 @@ def test_food_outside_table_uses_role_measure(db):
     for day in out["days"]:
         carne = [it for it in day["meals"][0]["items"] if it["food"] == "fraldinha grelhada"][0]
         assert carne["g"] % 50 == 0 and carne["g"] >= 100
+
+
+# --- Dica nunca manda passar do máximo da tabela ------------------------------
+
+def test_dica_troca_proteina_fraca_em_vez_de_aumentar_maximo(db):
+    """Plano de 2 refeições com tofu: a dica pede troca, não porção maior."""
+    it = lambda f, r: {"food": f, "role": r}
+    almoco = [it("tofu", "protein"), it("batata inglesa cozida", "carb"), it("lentilha cozida", "carb"),
+              it("brócolis cozido", "veg"), it("azeite", "fat")]
+    jantar = [it("tofu", "protein"), it("arroz integral cozido", "carb"), it("brócolis cozido", "veg")]
+    out = fit_day(db, day_input(1235, 130, [
+        meal("almoco", 617, 65, [almoco, almoco, almoco]),
+        meal("jantar", 617, 65, [jantar, jantar, jantar]),
+    ]))
+    tips = [d.get("tip") or "" for d in out["days"]]
+    assert all(not d["ok"] for d in out["days"])
+    assert all("aumente o máximo" not in t for t in tips)
+    assert any("troque tofu" in t for t in tips)
+    for d in out["days"]:
+        for m in d["meals"]:
+            for i in m["items"]:
+                if i["food"].lower().startswith("tofu"):
+                    assert i["g"] <= 300
