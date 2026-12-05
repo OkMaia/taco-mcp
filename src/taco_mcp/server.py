@@ -259,8 +259,9 @@ async def list_tools() -> list[Tool]:
             description=(
                 "Calcula as porções do DIA inteiro em medidas caseiras inteiras, fechando calorias e proteína do dia "
                 "(não de cada refeição sozinha). Dia N = opção N de cada refeição (até 3 dias). Faça UMA chamada com "
-                "todas as refeições e as 3 opções de cada uma, no formato de itens da fit_meals (food, role, step_g, "
-                "min_g, max_g). A ferramenta prefere cada refeição perto da sua meta de referência, carboidrato parecido "
+                "todas as refeições e as 3 opções de cada uma, com itens {food, role}. step_g, min_g e max_g são "
+                "opcionais: os que faltarem vêm da tabela de medidas da ferramenta (mande só as exceções, como o "
+                "mínimo de 100 g da proteína de quem usa caneta). A ferramenta prefere cada refeição perto da sua meta de referência, carboidrato parecido "
                 "entre os dias e nenhuma refeição acima do teto (650 kcal), e faz sozinha uma segunda rodada com margem "
                 "extra quando o dia não fecha. Use os gramas, medidas e totais devolvidos, sem recalcular. Dia com "
                 "ok=false traz 'tip' com o alimento a trocar; numa segunda chamada, troque só esse alimento."

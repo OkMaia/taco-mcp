@@ -168,11 +168,78 @@ def _parse_meals(arguments: dict[str, Any], default_cap: float) -> list[dict[str
 # ---------------------------------------------------------------------------
 
 
+# Limites padrão por alimento (a mesma tabela que o prompt "Dimensionar porções"
+# mandava copiar em cada item). Quem chama pode mandar só food e role: os campos
+# que faltarem saem daqui. Campo enviado na chamada sempre vale mais.
+# nome: (step_g, min_g, max_g); max_g None = teto padrão do papel (role).
+PORTION_DEFAULTS: dict[str, tuple[float, float, Optional[float]]] = {
+    "arroz cozido": (25, 50, 150),
+    "arroz integral cozido": (25, 50, 150),
+    "feijão carioca cozido": (65, 65, 195),
+    "macarrão cozido": (70, 70, 210),
+    "batata inglesa cozida": (140, 140, 280),
+    "batata doce cozida": (50, 100, 200),
+    "mandioca cozida": (100, 100, 200),
+    "pão de forma": (25, 25, 100),
+    "pão francês": (50, 50, 100),
+    "cuscuz de milho cozido": (80, 80, 160),
+    "tapioca": (20, 40, 80),
+    "aveia": (15, 15, 30),
+    "ovo de galinha inteiro cozido": (50, 50, 100),
+    "queijo minas frescal": (30, 30, 90),
+    "ricota": (30, 30, 60),
+    "queijo cottage": (30, 60, 120),
+    "iogurte natural": (170, 170, 170),
+    "whey protein concentrado": (30, 30, 30),
+    "whey protein isolado": (30, 30, 30),
+    "peito de frango grelhado": (100, 100, 200),
+    "peito de frango desfiado": (50, 50, 150),
+    "patinho grelhado": (100, 100, 200),
+    "merluza assada": (100, 100, 200),
+    "sardinha assada": (50, 100, 200),
+    "atum em conserva": (20, 60, 120),
+    "brócolis cozido": (30, 60, 150),
+    "abobrinha cozida": (25, 50, 150),
+    "vagem cozida": (20, 40, 120),
+    "azeite": (10, 0, 10),
+    # Legumes e carnes fora da tabela do prompt: passo de 1 medida, sem teto próprio.
+    "cenoura cozida": (25, 25, None),
+    "couve-flor cozida": (30, 30, None),
+    "chuchu cozido": (25, 25, None),
+    "músculo cozido": (100, 100, None),
+    # Frutas: sempre a unidade (ou fatia) inteira.
+    "maçã": (130, 130, 130),
+    "laranja": (130, 130, 130),
+    "pera": (130, 130, 130),
+    "tangerina": (100, 100, 100),
+    "banana nanica": (70, 70, 70),
+    "morango": (120, 120, 120),
+    "melão": (100, 100, 100),
+    "abacaxi": (80, 80, 80),
+    "melancia": (200, 200, 200),
+    "pitaya": (100, 100, 100),
+    "mamão papaia": (140, 140, 140),
+    "kiwi": (100, 100, 100),
+}
+
+
 class _FoodCache:
     def __init__(self, db: TacoDB):
         self.db = db
         self.hm = load_household_measures()
         self._cache: dict[str, Optional[dict[str, Any]]] = {}
+        self._defaults_by_id: Optional[dict[int, tuple[float, float, Optional[float]]]] = None
+
+    def defaults_for(self, food_id: int) -> Optional[tuple[float, float, Optional[float]]]:
+        """Limites padrão do alimento (PORTION_DEFAULTS), achados pelo mesmo id da TACO."""
+        if self._defaults_by_id is None:
+            by_id: dict[int, tuple[float, float, Optional[float]]] = {}
+            for name, limits in PORTION_DEFAULTS.items():
+                fid, _, per100, _, _ = resolve_food(self.db, name)
+                if fid is not None and per100 is not None and fid not in by_id:
+                    by_id[fid] = limits
+            self._defaults_by_id = by_id
+        return self._defaults_by_id.get(food_id)
 
     def get(self, food: Any) -> Optional[dict[str, Any]]:
         key = str(food).strip().lower()
@@ -353,6 +420,30 @@ def _search_day(meal_cands: list[list[tuple]], dt: dict[str, float], max_eggs: i
     return best
 
 
+def _with_defaults(item: dict[str, Any], food: dict[str, Any], cache: "_FoodCache") -> dict[str, Any]:
+    """Completa step_g, min_g e max_g que faltarem com PORTION_DEFAULTS.
+
+    O que veio na chamada vale mais. Item com min_g e sem max_g (proteína
+    "min 100 g" de quem usa caneta) fica sem teto, como antes.
+    """
+    if item["role"] == "free":
+        return item
+    limits = cache.defaults_for(food["id"])
+    if not limits:
+        return item
+    step, lo, hi = limits
+    merged = dict(item)
+    if merged.get("step_g") is None:
+        merged["step_g"] = step
+    has_min = merged.get("min_g") is not None
+    has_max = merged.get("max_g") is not None
+    if not has_min:
+        merged["min_g"] = lo
+    if not has_max and not has_min and hi is not None:
+        merged["max_g"] = hi
+    return merged
+
+
 def _fit_one_day(day_meals, dt, cache, hm, max_eggs, carb_ref, extra):
     meal_cands = []
     meal_info = []
@@ -364,7 +455,7 @@ def _fit_one_day(day_meals, dt, cache, hm, max_eggs, carb_ref, extra):
             food = cache.get(it["food"])
             if food is None or food["missing"]:
                 continue
-            prepared.append((it, food, _grid(it, food, hm, extra)))
+            prepared.append((it, food, _grid(_with_defaults(it, food, cache), food, hm, extra)))
         cands, over_cap = _meal_candidates(prepared, meal["target_kcal"], meal["cap"])
         meal_cands.append(cands)
         meal_info.append((meal, items, prepared, over_cap))
