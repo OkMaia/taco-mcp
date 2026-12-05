@@ -437,3 +437,55 @@ def test_protein_aim_can_be_disabled(db):
     inp["day_target"]["tolerance"] = {"protein_aim_g_per_meal": 0}
     out = fit_day(db, inp)
     assert len(out["days"]) == 3
+
+
+# --- Limites padrão por alimento (entrada curta) ----------------------------
+
+def _short_input(inp):
+    # O que o prompt curto manda: só food e role, com as exceções que continuam
+    # na chamada (mínimo de caneta, máximo de ovo/whey, pão de forma 50 g).
+    inp = json.loads(json.dumps(inp))
+    for meal in inp["meals"]:
+        for opt in meal["options"]:
+            for it in opt:
+                food = str(it["food"]).lower()
+                if it.get("min_g") is not None and it.get("max_g") is None:
+                    continue
+                if "ovo" in food or "whey" in food:
+                    it.pop("step_g", None)
+                    it.pop("min_g", None)
+                    continue
+                if food.startswith("pão de forma") and it.get("min_g") == 50:
+                    it.pop("step_g", None)
+                    it.pop("max_g", None)
+                    continue
+                if it.get("role") == "protein" and it.get("min_g") == 100 and food in ("atum em conserva", "peito de frango desfiado"):
+                    it.pop("step_g", None)
+                    continue
+                for key in ("step_g", "min_g", "max_g"):
+                    it.pop(key, None)
+    return inp
+
+
+def test_short_input_gives_same_portions_as_full_input(db):
+    data = json.loads(FIXTURE.read_text())
+    for person in data["pessoas"]:
+        full = fit_day(db, person["input"])
+        short = fit_day(db, _short_input(person["input"]))
+        for d_full, d_short in zip(full["days"], short["days"]):
+            assert d_full["ok"] == d_short["ok"]
+            grams_full = [(it["food"], it.get("g")) for m in d_full["meals"] for it in m["items"]]
+            grams_short = [(it["food"], it.get("g")) for m in d_short["meals"] for it in m["items"]]
+            assert grams_full == grams_short, person["pessoa"]
+
+
+def test_item_limits_override_defaults(db):
+    out = fit_day(db, day_input(1000, 95, [
+        meal("almoco", 500, 47, [[{"food": "peito de frango grelhado", "role": "protein"},
+                                  {"food": "arroz cozido", "role": "carb", "max_g": 50},
+                                  {"food": "salada", "role": "free"}]] * 3),
+        meal("jantar", 500, 47, JANTARES),
+    ]))
+    for day in out["days"]:
+        arroz = [it for it in day["meals"][0]["items"] if it["food"] == "arroz cozido"][0]
+        assert arroz["g"] <= 50
