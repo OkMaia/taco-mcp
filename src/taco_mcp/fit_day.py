@@ -223,6 +223,18 @@ PORTION_DEFAULTS: dict[str, tuple[float, float, Optional[float]]] = {
 }
 
 
+# Alimento fora de PORTION_DEFAULTS e sem medida caseira na base: passo de
+# "1 medida comum" por papel (o prompt antigo mandava isso em cada item).
+# papel: (step_g, min_g, max_g)
+FALLBACK_BY_ROLE: dict[str, tuple[float, float, Optional[float]]] = {
+    "protein": (50, 100, 200),
+    "carb": (25, 25, 150),
+    "veg": (25, 25, None),
+    "fruit": (100, 100, 100),
+    "fat": (10, 0, 10),
+}
+
+
 class _FoodCache:
     def __init__(self, db: TacoDB):
         self.db = db
@@ -430,7 +442,9 @@ def _with_defaults(item: dict[str, Any], food: dict[str, Any], cache: "_FoodCach
         return item
     limits = cache.defaults_for(food["id"])
     if not limits:
-        return item
+        if food.get("unit_g") or food.get("egg") or item["role"] not in FALLBACK_BY_ROLE:
+            return item
+        limits = FALLBACK_BY_ROLE[item["role"]]
     step, lo, hi = limits
     merged = dict(item)
     if merged.get("step_g") is None:
