@@ -489,3 +489,14 @@ def test_item_limits_override_defaults(db):
     for day in out["days"]:
         arroz = [it for it in day["meals"][0]["items"] if it["food"] == "arroz cozido"][0]
         assert arroz["g"] <= 50
+
+
+def test_food_outside_table_uses_role_measure(db):
+    # Carne fora da tabela (ex.: fraldinha) não pode sair em gramas quebradas.
+    opts = [[{"food": "fraldinha grelhada", "role": "protein"},
+             {"food": "arroz cozido", "role": "carb"},
+             {"food": "salada", "role": "free"}]] * 3
+    out = fit_day(db, day_input(1000, 95, [meal("almoco", 500, 47, opts), meal("jantar", 500, 47, JANTARES)]))
+    for day in out["days"]:
+        carne = [it for it in day["meals"][0]["items"] if it["food"] == "fraldinha grelhada"][0]
+        assert carne["g"] % 50 == 0 and carne["g"] >= 100
